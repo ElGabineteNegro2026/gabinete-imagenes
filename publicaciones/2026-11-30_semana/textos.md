@@ -99,3 +99,17 @@ Imagen: `2026-12-06_voces.jpg` · Bio: https://elgabinetenegro.com/categoria-pro
 > #bécquer #pardobazán #literaturaespañola #cuentosdeterror #leyendas
 
 Alt: Título: El miedo también se escribe en español. Portadas de La cruz del diablo, de Gustavo Adolfo Bécquer, y La resucitada, de Emilia Pardo Bazán, colección Cámara Sellada. Debajo: Gustavo Adolfo Bécquer, Sevilla, 1836, Madrid, 1870; Emilia Pardo Bazán, La Coruña, 1851, Madrid, 1921. Pregunta: ¿Qué autor o autora en español añadirías tú?
+
+---
+**Actualización del 26-11-2026:** el responsable aprobó las publicaciones del 3 y el 5 de diciembre, que ya están programadas. También se ha cambiado el texto del 27-11 (813) a «Ya en el Gabinete. Enlace en la bio».
+
+## Viernes 4 · Reel: El peligro azul · HABITUAL (lanzamiento ya aprobado)
+Vídeo: `2026-12-04_reel_peligro_azul.mp4` (16 s, 1080×1920; generado con `scripts/reels.py`; la música es un drone generado, sin derechos de terceros) · Bio: ficha de El peligro azul
+
+> Tres rastros suben por la nieve hasta la cruz. Ninguno baja. Arriba no hay nadie.
+>
+> El croquis es de la edición original de 1911 de El peligro azul, de Maurice Renard, una novela en la que el terror no viene de abajo, sino de encima. Ya está en Límite Abisal, en su primera traducción al español, hasta donde sabemos. Enlace en la bio.
+>
+> ¿Qué crees que pasó en la cumbre? Con una palabra basta.
+>
+> #elpeligroazul #mauricerenard #misterio #cienciaficciónclásica #límiteabisal

@@ -23,6 +23,8 @@ Literario, oscuro y elegante, como la web, pero algo más cercano y cálido. Nad
 
 ## Forma de trabajar
 - Ritmo: 4-5 publicaciones por semana, de lunes a domingo, a las **19:00 hora de Madrid**, publicación automática. Tipo de publicación en Buffer: Instagram `post` (carrusel cuando convenga), siempre con texto alternativo en cada imagen.
+- **Reels**: 1-2 por semana (el responsable lo pidió el 26-11). Se generan con `scripts/reels.py` (1080×1920, 15-20 s, MP4 H.264, drone ambiental generado, sin música de terceros): añade una función de escenas por reel. En Buffer: Instagram `reel` con `shouldShareToFeed` true y el enlace raw del .mp4 fijado al commit. Revisa los fotogramas antes de programar. Ya programado: reel de Archivo Arcano el lunes 7-12 (cuenta para esa semana).
+- Perfil: auditoría y propuestas en `perfil/auditoria_2026-11-26.md`; portadas de destacados en `perfil/destacadas/`.
 - Mezcla semanal orientativa: un libro concreto (venta), una curiosidad de autor o época (comunidad), una pieza de catálogo o colección, una lista o recomendación con pregunta, y el podcast cuando haya episodio nuevo.
 - Antes de afirmar un dato histórico o literario, verifícalo (por ejemplo, en Wikipedia). Si no puedes, no lo afirmes.
 - Imágenes: se suben a este repositorio público y en Buffer se usa el enlace raw **fijado al commit**: `https://raw.githubusercontent.com/ElGabineteNegro2026/gabinete-imagenes/<SHA>/publicaciones/...`. Comprueba con curl que cada enlace devuelve 200 `image/jpeg` antes de programar.

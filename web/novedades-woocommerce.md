@@ -22,3 +22,9 @@ Hecho en cada ficha: producto externo, botón «Tapa blanda | precio», descripc
 ## Ficha de El Horla (432), 20-11-2026, aprobada por el responsable
 - Añadido a la descripción larga un párrafo sobre las dos versiones del relato (Gil Blas, 1886; versión definitiva en forma de diario, 1887).
 - Nueva meta descripción de Yoast. Copia del estado anterior en `web/copias/432_el-horla_antes_2026-11-20.json`.
+
+## Ficha de El mar de las tinieblas (1321), 26-11-2026, aprobada por el responsable
+- Nueva meta descripción de Yoast: «Doce relatos de horror marítimo de William Hope Hodgson, marino antes que escritor: barcos abandonados, el mar de los Sargazos y voces en la noche. Límite Abisal.» Comprobada en la web. Copia del estado anterior en `web/copias/1321_el-mar-de-las-tinieblas_antes_2026-11-26.json`.
+
+## Observado el 26-11-2026
+- 813 (1303) y El peligro azul (1307) aparecen publicados en la tienda, con precio de 16,49 € (las notas del Editor Jefe dicen 13,95 € y 14,49 €). Pendiente de que el responsable lo confirme.

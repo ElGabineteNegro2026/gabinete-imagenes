@@ -55,7 +55,7 @@ Alt 3: Lector 2 de 4: Para quien quiere a Lovecraft en un solo libro. Portada de
 Alt 4: Lector 3 de 4: Para quien busca lo raro de verdad. Portada de El Rey de Amarillo, de Robert W. Chambers, Límite Abisal. Texto: Una obra de teatro que nadie debería leer hasta el final.
 Alt 5: Lector 4 de 4: Para quien siente que el bosque lo mira. Portada de Los sauces / El wendigo, de Algernon Blackwood, Límite Abisal. Texto: Dos relatos de Blackwood en la frontera de lo desconocido.
 
-## Viernes 11 · El libro de los licántropos · CONSULTA (lanzamiento)
+## Viernes 11 · El libro de los licántropos · APROBADA el 1-12 (pendiente de hueco en Buffer)
 Imagen: `2026-12-11_licantropos.jpg` · Bio: https://elgabinetenegro.com/tienda/el-libro-de-los-licantropos/
 Ojo: la ficha 1349 está publicada (tapa dura B0HTFB3YCF), pero para-redes.md sigue diciendo «envío a KDP la semana del 20 al 26 de diciembre». Confirmar que se puede comprar ya. No se nombra al autor de la ilustración.
 
@@ -87,7 +87,7 @@ Datos verificados en Wikipedia (inglés, «The Turn of the Screw»): serial en C
 
 Alt: Cámara Sellada, Henry James, 1898. Título: En Nochebuena, junto al fuego. Portada de Otra vuelta de tuerca, de Henry James, Cámara Sellada vol. II. Debajo: Un manuscrito. Una institutriz, dos niños y una casa en el campo que no está vacía. Una historia de fantasmas para esta época.
 
-## Domingo 13 · Noche de difuntos, ya disponible · CONSULTA (lanzamiento no aprobado aún en redes)
+## Domingo 13 · Noche de difuntos, ya disponible · APROBADA el 1-12 (pendiente de hueco en Buffer)
 Imagen: `2026-12-13_noche_difuntos.jpg` · Bio: https://elgabinetenegro.com/tienda/noche-de-difuntos/
 Cuidado: reúne traducciones de la casa revisadas; no es traducción nueva.
 
@@ -108,7 +108,7 @@ Alt: Cámara Sellada, edición especial. Título: Diecisiete puertas que no debe
 Episodio publicado en iVoox el 1-12-2026 a las 19:00 (14:28): https://www.ivoox.com/ep-vi-hombres-lobo-procesos-reales-audios-mp3_rf_184673935_1.html
 Script: `scripts/podcast_ep06.py`. Datos verificados en `podcast/ep06_hombres-lobo/notas.md` (Wikipedia, «Werewolf» y «Manuel Blanco Romasanta»).
 
-## Jueves 10 · Podcast VI: el muchacho que decía ser lobo (imagen) · CONSULTA
+## Jueves 10 · Podcast VI: el muchacho que decía ser lobo (imagen) · APROBADA el 1-12 (pendiente de hueco en Buffer)
 Imagen: `2026-12-10_podcast_ep06.jpg` · Bio: enlace del episodio en iVoox (el viernes 11, si se aprueba Licántropos, pasa a la ficha del libro)
 
 > En 1603, en las dunas de las Landas, un pastor de trece años les dijo a unas muchachas que a veces se ponía una piel de lobo. Se llamaba Jean Grenier, y su caso acabó ante el Parlamento de Burdeos.
@@ -123,6 +123,6 @@ Imagen: `2026-12-10_podcast_ep06.jpg` · Bio: enlace del episodio en iVoox (el v
 
 Alt: Archivos Prohibidos, episodio VI. Título: El muchacho que decía ser lobo. Burdeos, 1603. Sobre un grabado antiguo en sepia, la portada de El libro de los licántropos, historias de hombres lobo de Petronio a Saki: una mujer de blanco camina por la nieve bajo la luna llena junto a una lápida. Debajo: Los procesos reales de licantropía, de las Landas a Allariz. Episodio ya disponible. Enlace en la bio.
 
-## Historia con enlace al episodio · CONSULTA
+## Historia con enlace al episodio · PROGRAMADA (1-12, 21:00, Buffer 6b0f0cca32ecba1ae673eb86)
 Imagen: `2026-12-10_historia_podcast_ep06.jpg` (1080×1920; franja libre para la pegatina) · `metadata.instagram.link`: enlace del episodio en iVoox. Encuesta «¿Monstruo, loco o niño abandonado?»: Buffer no la pone; se añade a mano si se quiere.
 Alt: Archivos Prohibidos, episodio VI. Hombres lobo: los procesos reales. Portada de El libro de los licántropos. Pregunta: ¿Monstruo, loco o niño abandonado?

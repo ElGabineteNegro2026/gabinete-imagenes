@@ -44,3 +44,7 @@ Hecho en cada ficha: producto externo, botón «Tapa blanda | precio», descripc
 ## 1-12-2026 (mediodía): ASIN recibidos del responsable
 - **1342 Lo que yace eternamente** y **1344 Noche de difuntos**: **publicadas** el 1-12-2026 por indicación del responsable («publica ya las fichas»). Botones añadidos con el formato del resto del catálogo: eBook en amazon.es (B0H92HMQ91, 6,99 €; B0HCNGZXSW, 5,99 €) y Audio Libro en amazon.com (B0HT7QZWVF; B0HT7HLQDM), con la etiqueta «Audio Libro | 3,99€» de todas las fichas. Precios de las ediciones especiales confirmados por el responsable.
 - **1349 El libro de los licántropos** (Archivo Arcano V): ficha **en borrador**, completa: tapa dura B0HTFB3YCF, 24,95 €, 288 páginas, 13 láminas; galería con la portada y dos láminas de dominio público (Cranach y el Gévaudan). Falta: confirmar que se publica y el ASIN del ebook (5,99 €). No se atribuye la cubierta a ningún artista.
+
+## 1-12-2026 (tarde)
+- **1349 El libro de los licántropos**: **publicada** por indicación del responsable. Falta el ASIN del ebook (5,99 €).
+- **1342 Lo que yace eternamente**: añadido el botón «Tapa dura | 29,95€» (B0HTFDNL52, precio aprobado según `gabinete-editorial/proyectos/lo-que-yace-eternamente/estado.md`), una línea sobre la tapa dura ilustrada en la descripción corta y su ficha técnica (548 páginas, una lámina por texto) en la larga. El botón principal sigue siendo la tapa blanda.

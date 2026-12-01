@@ -109,7 +109,7 @@ Una confesión así, en 1603… Me imagino cómo acaba.
 <break time="0.8s" />
 
 **NARRADOR**
-Eso es lo que esperaba todo el mundo. En 1603, a un acusado de licantropía que había confesado ataques contra niños se le podía esperar una sola sentencia: la hoguera. Es lo que había ocurrido en Dôle, en el Jura, en Bedburg.
+Eso es lo que esperaba todo el mundo. En 1603, a un acusado de licantropía que había confesado ataques contra niños solo le aguardaba una sentencia: la hoguera. Es lo que había ocurrido en Dôle, en el Jura, en Bedburg.
 <break time="0.8s" />
 Pero en Burdeos ocurre algo distinto. Ante el tribunal se aparta la brujería, el pacto con el diablo y la transformación en bestia. La pregunta ya no es qué poder le dio el Señor del Bosque, sino quién es ese muchacho. Y lo que ven es un chico de trece o catorce años, abandonado, sin ninguna educación, de entendimiento muy escaso.
 <break time="0.6s" />

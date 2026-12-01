@@ -1,0 +1,40 @@
+{
+ "name": "El libro de los licántropos: Historias de hombres lobo, de Petronio a Saki",
+ "slug": "el-libro-de-los-licantropos",
+ "type": "external",
+ "status": "draft",
+ "regular_price": "24.95",
+ "external_url": "https://www.amazon.es/dp/B0HTFB3YCF",
+ "button_text": "Tapa dura | 24,95€",
+ "categories": [
+  {
+   "id": 24
+  }
+ ],
+ "description": "<p><strong>Antes de la luna llena y de la bala de plata, el hombre lobo era el vecino, el marido, la esposa.</strong></p>\n<p>Un soldado que se desnuda en un cementerio a la luz de la luna. Un caballero bretón al que su esposa roba la ropa. Un pastor de trece años que confiesa ante el Parlamento de Burdeos. Una madrastra hermosa que sale de noche en camisón y vuelve con las manos sucias. Una vieja que aúlla en la nieve de la Selva Negra. Un muchacho que toma el sol desnudo junto al río y que, cuando le preguntan de qué se alimenta, responde con toda naturalidad.</p>\n<p><strong><em>El libro de los licántropos</em></strong> reúne trece textos, de la Roma de Nerón a la Inglaterra eduardiana, que recorren la gran tradición literaria del hombre lobo: leyendas medievales, actas reales de los procesos de licantropía, cuentos góticos victorianos y relatos de Marryat, Erckmann-Chatrian, Bierce y Saki.</p>\n<p><strong>Este volumen incluye:</strong> Petronio, «El soldado lobo» · Marie de France, «Bisclavret» · Sabine Baring-Gould, «Documentos del archivo» (los procesos del Franco Condado y de Jean Grenier) · Sutherland Menzies, «Hugues, el hombre lobo» · Frederick Marryat, «La loba blanca de las montañas del Harz» · Catherine Crowe, «La mujer loba de Auvernia» · Erckmann-Chatrian, <em>Hugo el lobo</em> · Eric Stenbock, «La otra orilla» · Eugene Field, «El hombre lobo» · Ambrose Bierce, «Los ojos de la pantera» · Honoré Beaugrand, «Correr el lobo» · Saki, «Gabriel-Ernest».</p>\n<p>Este quinto volumen de <strong>Archivo Arcano</strong> se presenta en <strong>tapa dura</strong>, en nueva traducción de El Gabinete Negro, con una lámina a página completa frente a cada texto, prólogo sobre la historia literaria del hombre lobo y un apéndice con cronología, guía de cada texto, el mito en la Antigüedad, los procesos de los siglos XVI y XVII, los nombres del lobo y su paso al cine.</p>\n<p>Hay algo en el bosque que no termina de ser un animal.</p>\n<p><strong>Ficha:</strong> Colección Archivo Arcano, vol. V · 288 páginas · 15,24 × 22,86 cm · tapa dura, papel crema · 13 láminas · Traducción: El Gabinete Negro.</p>",
+ "short_description": "<p>Un soldado que se desnuda en un cementerio a la luz de la luna. Un pastor de trece años que confiesa ante el Parlamento de Burdeos. Una vieja que aúlla en la nieve de la Selva Negra.</p>\n<p><strong><em>El libro de los licántropos</em></strong> reúne trece textos, de Petronio a Saki, que recorren la gran tradición literaria del hombre lobo: leyendas medievales, actas reales de los procesos de licantropía, cuentos góticos victorianos y relatos de Marryat, Erckmann-Chatrian y Bierce.</p>\n<p>Tapa dura, una lámina frente a cada texto, prólogo y apéndice. Nueva traducción de El Gabinete Negro.</p>",
+ "images": [
+  {
+   "src": "https://raw.githubusercontent.com/ElGabineteNegro2026/gabinete-imagenes/cd4138fdbe387c520e4f005aac5f0e6439329b4d/recursos/novedades/el-libro-de-los-licantropos_portada.jpg",
+   "alt": "Cubierta de El libro de los licántropos (El Gabinete Negro, Colección Archivo Arcano)"
+  },
+  {
+   "src": "https://raw.githubusercontent.com/ElGabineteNegro2026/gabinete-imagenes/cd4138fdbe387c520e4f005aac5f0e6439329b4d/recursos/novedades/el-libro-de-los-licantropos_lamina_cranach.jpg",
+   "alt": "Lámina interior: El hombre lobo, xilografía de Lucas Cranach el Viejo, hacia 1512"
+  },
+  {
+   "src": "https://raw.githubusercontent.com/ElGabineteNegro2026/gabinete-imagenes/cd4138fdbe387c520e4f005aac5f0e6439329b4d/recursos/novedades/el-libro-de-los-licantropos_lamina_gevaudan.jpg",
+   "alt": "Lámina interior: la Bestia del Gévaudan, grabado de Johann Martin Will, 1764"
+  }
+ ],
+ "meta_data": [
+  {
+   "key": "_yoast_wpseo_metadesc",
+   "value": "Trece historias clásicas de hombres lobo, de Petronio a Saki, con láminas y actas de procesos reales. Archivo Arcano V, tapa dura."
+  },
+  {
+   "key": "_yoast_wpseo_focuskw",
+   "value": "relatos de hombres lobo"
+  }
+ ]
+}

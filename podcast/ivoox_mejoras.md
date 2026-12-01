@@ -10,6 +10,9 @@ Ahora: `EL GABINETE NEGRO: ARCHIVOS PROHIBIDOS`. Todo en mayúsculas, y ninguna 
 
 Propuesta: **Archivos Prohibidos: terror, misterio y libros malditos · El Gabinete Negro**
 
+## 2b. Etiquetas del canal (5)
+terror, misterio, literatura de terror, Lovecraft, literatura gótica
+
 ## 3. Descripción del canal
 Qué falla ahora:
 - «Bienvenid@» y «sumergirte» no encajan con el tono de la marca.

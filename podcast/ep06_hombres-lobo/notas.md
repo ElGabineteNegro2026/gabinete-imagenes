@@ -7,7 +7,8 @@
 ## ElevenLabs
 - Voces del podcast (indicadas por el responsable el 1-12-2026):
   - **Beatriz** (`gJlzF5JxsCvM5hQAoRyD`): presenta, conduce y despide.
-  - **Salva** (`hyKxCTlAqtnW188CgltM`): narración. También lee las citas (DOCUMENTO), con más estabilidad.
+  - **Salva** (`hyKxCTlAqtnW188CgltM`): narración.
+  - **DOCUMENTO** (citas de las actas): tercera voz por elegir en la biblioteca de ElevenLabs (autorizado el 1-12); criterio en `guion.md`.
 - Modelo multilingüe; estabilidad media-alta para el narrador (unos 0,5) y algo más alta para DOCUMENTO.
 - Pronunciación (si falla, añadir alias en un diccionario de pronunciación):
   - Grenier → «grenié»

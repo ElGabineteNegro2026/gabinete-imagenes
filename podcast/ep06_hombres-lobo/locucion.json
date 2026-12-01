@@ -10,8 +10,8 @@
    "voice_id": "hyKxCTlAqtnW188CgltM"
   },
   "DOCUMENTO": {
-   "nombre": "por elegir",
-   "voice_id": "",
+   "nombre": "Spanish Narrator - Warm, Mature & Trustworthy",
+   "voice_id": "dabBScGPxrhZRE621vIm",
    "criterio": "masculina, madura, grave y sobria, acento de España, sin dramatizar; si no convence ninguna, Salva con estabilidad ≈0,7"
   }
  },
@@ -26,8 +26,8 @@
   {
    "n": 2,
    "papel": "DOCUMENTO",
-   "voz": "por elegir",
-   "voice_id": "",
+   "voz": "Spanish Narrator",
+   "voice_id": "dabBScGPxrhZRE621vIm",
    "texto": "—Bueno, mozas, me gustaría saber cuál de vosotras es la más bonita.\n<break time=\"1.2s\" />"
   },
   {
@@ -89,8 +89,8 @@
   {
    "n": 11,
    "papel": "DOCUMENTO",
-   "voz": "por elegir",
-   "voice_id": "",
+   "voz": "Spanish Narrator",
+   "voice_id": "dabBScGPxrhZRE621vIm",
    "texto": "«Cuando tenía diez u once años, mi vecino Duthillaire me presentó, en lo más hondo del bosque, a un tal señor de la Forêt, un hombre negro, que me marcó con la uña y luego nos dio a Duthillaire y a mí un ungüento y una piel de lobo. Desde entonces he corrido por la comarca como lobo.»\n<break time=\"1.0s\" />"
   },
   {
@@ -103,8 +103,8 @@
   {
    "n": 13,
    "papel": "DOCUMENTO",
-   "voz": "por elegir",
-   "voice_id": "",
+   "voz": "Spanish Narrator",
+   "voice_id": "dabBScGPxrhZRE621vIm",
    "texto": "«Ya te cogeré luego.»\n<break time=\"1.2s\" />"
   },
   {
@@ -131,8 +131,8 @@
   {
    "n": 17,
    "papel": "DOCUMENTO",
-   "voz": "por elegir",
-   "voice_id": "",
+   "voz": "Spanish Narrator",
+   "voice_id": "dabBScGPxrhZRE621vIm",
    "texto": "«El tribunal condenó a Grenier a prisión perpetua dentro de los muros de un monasterio de Burdeos, donde pudiera ser instruido en sus deberes cristianos y morales; pero cualquier intento de fuga se castigaría con la muerte.»\n<break time=\"1.2s\" />"
   },
   {

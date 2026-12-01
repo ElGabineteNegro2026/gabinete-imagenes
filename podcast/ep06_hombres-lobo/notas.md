@@ -40,3 +40,11 @@
 - Wikipedia (español, «Manuel Blanco Romasanta»): trece asesinatos confesados y nueve probados; juicio en Allariz y sentencia del 6-4-1853; pena de muerte conmutada por Isabel II tras la carta de un hipnólogo francés; muerte en la prisión de Ceuta en 1863.
 - El resto sale del capítulo VII de Baring-Gould (en el libro) y de su apéndice (visita de De Lancre en 1610, recogida en su *Tableau de l'inconstance…*, 1612).
 - **Discrepancia interna del libro:** Baring-Gould atribuye el discurso al «primer presidente» del Parlamento; el apéndice, al «fiscal». El guion no lo atribuye a nadie («en la sala se dice…»). Convendría unificarlo en el libro.
+
+## Locución generada (1-12-2026)
+- Flujo de ElevenLabs: «Archivos Prohibidos VI · Hombres lobo» (https://elevenlabs.io/app/flows/LNRXMujOPK9mXLiu3kEN). Un nodo por segmento (25) y, al final, el montaje **`archivos-prohibidos-06_hombres-lobo_voz.mp3`** (nodo `MI0qn6a9lcq8K7lu7a00`): 13 min 39 s, mono, 128 kbps, −16,6 LUFS integrados.
+- Modelo `eleven_multilingual_v2`, una toma por segmento, ajustes de voz por defecto. Coste: unos 11 700 créditos (plan Starter, 30 231 al mes).
+- DOCUMENTO: **Spanish Narrator – Warm, Mature & Trustworthy** (`dabBScGPxrhZRE621vIm`), masculina, madura, castellana.
+- Montaje: segmentos en orden con 0,35 s de silencio entre ellos (las pausas `<break>` del guion van dentro de cada segmento) y normalización a −16 LUFS / −1,5 dBTP. **Sin sintonía ni cortinillas**: hay que añadirlas en la edición final.
+- Los alias de pronunciación de arriba se aplicaron directamente al texto enviado (Grenié, Dutiyér, Foré, Santantuán de Pisón, Pier de Lancr, Béring Gúld, Marí de Frans, Bisclavré, lobisóme, Allaríz, Dol). `locucion.json` conserva la grafía correcta. En el cierre, «@elgabinetenegro» se locutó como «arroba el gabinete negro».
+- Pendiente: escucharlo entero (sobre todo nombres franceses y el paso entre voces) y regenerar el segmento que falle; cada nodo se puede repetir solo.

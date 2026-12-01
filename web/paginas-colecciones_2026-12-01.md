@@ -87,3 +87,9 @@ El resto de botones de esta página son correctos.
 2. Banda de Archivo Arcano: «*El libro de las casas encantadas* y *El libro de los cultos prohibidos*: dos expedientes independientes, dos formas de acercarse a lo inquietante.» →
    `Cinco expedientes independientes, de las casas encantadas a los hombres lobo: cinco formas de acercarse a lo inquietante.`
 3. Los botones de «Una selección del Gabinete» son correctos.
+
+---
+## Comprobación (1-12-2026, después de los cambios del responsable)
+Aplicado todo, verificado en la web con `scripts/revisar_web.py` y búsqueda de textos. Queda:
+- Límite Abisal, tarjeta de *El que susurra en la oscuridad*: el autor sigue como «H.P. Lovecraft» (falta el espacio: `H. P. Lovecraft`).
+- Pendiente sin urgencia: enlaces `amzn.to` de Kipling, Chambers y Poe, y comprobar que B0HN2PTQ1T (*Contra Herlock Sholmès*) es la tapa blanda.

@@ -30,7 +30,7 @@ def get(url, auth=False):
 
 def main():
     prods = json.loads(get(f"{BASE}/wp-json/wc/v3/products?per_page=100&status=publish"
-                           "&_fields=id,name,categories,external_url,short_description", auth=True))
+                           "&_fields=id,name,slug,categories,external_url,short_description", auth=True))
     tapa, otros, por_cat = {}, {}, {}
     for p in prods:
         nombre = html.unescape(p["name"])
@@ -40,14 +40,14 @@ def main():
         for a in re.findall(r"dp/(B0[A-Z0-9]+)", p["short_description"]):
             otros.setdefault(a, nombre)
         for c in p["categories"]:
-            por_cat.setdefault(c["name"], []).append((nombre, tb[0] if tb else None, p["short_description"]))
+            por_cat.setdefault(c["name"], []).append((nombre, tb[0] if tb else None, p["short_description"], p["slug"]))
     for slug, cat in PAGINAS.items():
         t = get(f"{BASE}/{slug}/")
         asins = re.findall(r'href="https://www\.amazon\.es/dp/(B0[A-Z0-9]+)', t)
         print(f"\n## {slug}")
-        for nombre, tb, corto in por_cat.get(cat, []):
+        for nombre, tb, corto, slug_p in por_cat.get(cat, []):
             alternativas = {tb} | set(re.findall(r"amazon\.es/dp/(B0[A-Z0-9]+)", corto))
-            if tb and not (alternativas & set(asins)):
+            if tb and not (alternativas & set(asins)) and f"/tienda/{slug_p}/" not in t:
                 print(f"- FALTA en la página: {nombre} (tapa {tb})")
         for a, n in Counter(asins).items():
             if n > 1:

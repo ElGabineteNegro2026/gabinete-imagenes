@@ -5,7 +5,9 @@
 - Publicación en iVoox: **jueves 17-12-2026**. Da tiempo a que llegue el pedido para Reyes y a hacer la promoción del 17 al 20.
 
 ## ElevenLabs
-- Narrador: la voz habitual del podcast. Segunda voz (DOCUMENTO): masculina, grave y sobria, solo para las citas.
+- Voces del podcast (indicadas por el responsable el 1-12-2026):
+  - **Beatriz** (`gJlzF5JxsCvM5hQAoRyD`): presenta, conduce y despide.
+  - **Salva** (`hyKxCTlAqtnW188CgltM`): narración. También lee las citas (DOCUMENTO), con más estabilidad.
 - Modelo multilingüe; estabilidad media-alta para el narrador (unos 0,5) y algo más alta para DOCUMENTO.
 - Pronunciación (si falla, añadir alias en un diccionario de pronunciación):
   - Grenier → «grenié»

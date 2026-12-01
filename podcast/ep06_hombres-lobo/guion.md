@@ -2,7 +2,10 @@
 # Hombres lobo: los procesos reales
 
 Duración prevista: 15-17 minutos (unas 2.300 palabras de locución).
-Voces (ElevenLabs): **NARRADOR** (voz habitual del podcast) y **DOCUMENTO** (segunda voz, más seca y grave, solo para las citas de actas y testimonios).
+Voces (ElevenLabs):
+- **PRESENTADORA**: Beatriz (`gJlzF5JxsCvM5hQAoRyD`). Presenta, conduce y despide el programa.
+- **NARRADOR**: Salva (`hyKxCTlAqtnW188CgltM`). Narra la historia.
+- **DOCUMENTO**: las citas de actas y testimonios. De momento las lee Salva, con algo más de estabilidad para que suenen más secas; cambiar si el responsable prefiere otra voz.
 Las pausas van marcadas como `<break time="1.0s" />`, que ElevenLabs respeta (máximo 3 s por etiqueta).
 Fuente principal: los «Documentos del archivo» de *El libro de los licántropos* (Baring-Gould, *The Book of Were-Wolves*, 1865, cap. VII, en traducción de la casa) y su apéndice. Datos contrastados en Wikipedia (Werewolf; Manuel Blanco Romasanta).
 
@@ -27,7 +30,7 @@ El muchacho se llama Jean Grenier. Estamos en 1603. Y lo que empieza como una br
 
 ## 2. Presentación
 
-**NARRADOR**
+**PRESENTADORA**
 Bienvenidos a Archivos Prohibidos, el podcast de El Gabinete Negro. Aquí abrimos los expedientes que la literatura de terror prefiere dejar cerrados.
 <break time="0.6s" />
 En los últimos episodios hemos hablado de libros prohibidos, de casas malditas y de los manuscritos perdidos de Drácula. Hoy no vamos a hablar de ficción. O no solo. Hoy hablamos de hombres lobo que existieron: personas con nombre, fecha y sentencia, a las que un tribunal juzgó por haberse convertido en lobos.
@@ -138,7 +141,7 @@ La literatura del siglo XIX recogió esos expedientes y los convirtió en cuento
 
 ## 9. Cierre y libro
 
-**NARRADOR**
+**PRESENTADORA**
 Si esta historia te ha atrapado, el expediente completo está en *El libro de los licántropos. Historias de hombres lobo, de Petronio a Saki*, el volumen V de Archivo Arcano, nuestra colección en tapa dura.
 <break time="0.6s" />
 Son trece textos en nueva traducción de El Gabinete Negro, de la Roma de Nerón a la Inglaterra eduardiana: el soldado lobo de Petronio, el *Bisclavret* de Marie de France, «La loba blanca de las montañas del Harz», de Marryat, «Gabriel-Ernest», de Saki, y los dos «Documentos del archivo» con los procesos reales, el de Jean Grenier incluido. Con un apéndice de cronología, nombres y procesos.

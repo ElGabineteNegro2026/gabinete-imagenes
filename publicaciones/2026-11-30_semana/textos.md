@@ -79,11 +79,11 @@ Imagen: `2026-12-05_lo_que_yace.jpg` · Si el libro ya estuviera a la venta el s
 >
 > Los nueve textos de Lovecraft que hemos publicado en Límite Abisal se reúnen en un solo volumen, ordenados según fueron escritos: de «Dagón» y «La llamada de Cthulhu» a En las montañas de la locura y La sombra sobre Innsmouth. Con prólogo y un apéndice con cronología, geografía, libros prohibidos y Grandes Antiguos.
 >
-> Lo que yace eternamente. Lovecraft esencial, edición especial de Límite Abisal. Muy pronto, a tiempo para Navidad.
+> Lo que yace eternamente. Lovecraft esencial, edición especial de Límite Abisal. Ya disponible. Enlace en la bio.
 >
 > #lovecraft #mitosdecthulhu #horrorcósmico #límiteabisal #regalosdenavidad
 
-Alt: Título: No está muerto lo que yace eternamente… Portada de Lo que yace eternamente, de H. P. Lovecraft, Lovecraft esencial: los Mitos de Cthulhu en nueve relatos y novelas; una criatura con tentáculos tras una costa rocosa bajo la luna. Debajo: Completa el verso en los comentarios. Lovecraft esencial, muy pronto.
+Alt: Título: No está muerto lo que yace eternamente… Portada de Lo que yace eternamente, de H. P. Lovecraft, Lovecraft esencial: los Mitos de Cthulhu en nueve relatos y novelas; una criatura con tentáculos tras una costa rocosa bajo la luna. Debajo: Completa el verso en los comentarios. Lovecraft esencial, ya disponible.
 
 ## Domingo 6 · Bécquer y Pardo Bazán · HABITUAL
 Imagen: `2026-12-06_voces.jpg` · Bio: https://elgabinetenegro.com/categoria-producto/coleccion-camara-sellada/

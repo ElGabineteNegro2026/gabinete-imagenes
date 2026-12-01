@@ -133,7 +133,7 @@ def lo_que_yace():
     separador(img, W / 2, 356)
     portada(img, N / "lo-que-yace-eternamente_portada.jpg", (W / 2, 705), 600)
     parrafo(img, W / 2, 1040, "Completa el verso en los comentarios.", fuente("cursiva", 42), color=DORADO_CLARO)
-    rotulo(img, (W / 2, 1140), "Lovecraft esencial  ·  Muy pronto", 21, color=CREMA, espaciado=5)
+    rotulo(img, (W / 2, 1140), "Lovecraft esencial  ·  Ya disponible", 21, color=CREMA, espaciado=5)
     logo_pie(img, y=1262, ancho=210)
     return img
 

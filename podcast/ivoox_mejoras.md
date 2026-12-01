@@ -8,7 +8,7 @@ Pasar de «Arte y literatura» a **«Misterio y otras realidades»** durante cua
 ## 2. Título del canal
 Ahora: `EL GABINETE NEGRO: ARCHIVOS PROHIBIDOS`. Todo en mayúsculas, y ninguna palabra que alguien buscaría.
 
-Propuesta: **Archivos Prohibidos: terror, misterio y libros malditos · El Gabinete Negro**
+Propuesta (máximo 50 caracteres en iVoox): **Archivos Prohibidos: terror y libros malditos** (45). El nombre de la editorial ya aparece como autor del canal.
 
 ## 2b. Etiquetas del canal (5)
 terror, misterio, literatura de terror, Lovecraft, literatura gótica

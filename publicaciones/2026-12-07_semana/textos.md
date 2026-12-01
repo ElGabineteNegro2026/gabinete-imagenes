@@ -102,3 +102,27 @@ Cuidado: reúne traducciones de la casa revisadas; no es traducción nueva.
 > #relatosdefantasmas #terrorgótico #antología #cámarasellada #regalosdenavidad
 
 Alt: Cámara Sellada, edición especial. Título: Diecisiete puertas que no deberían abrirse. Portada de Noche de difuntos, antología esencial del relato gótico y de fantasmas: un pasillo en penumbra con una puerta entreabierta iluminada por velas. Debajo: De Hoffmann a Gilman, 1816-1893: el gran siglo del relato de fantasmas. Ya disponible.
+
+---
+# Añadido el 1-12 (tarde): promoción del podcast, episodio VI · CONSULTA (va ligada al lanzamiento de El libro de los licántropos)
+Episodio publicado en iVoox el 1-12-2026 a las 19:00 (14:28): https://www.ivoox.com/ep-vi-hombres-lobo-procesos-reales-audios-mp3_rf_184673935_1.html
+Script: `scripts/podcast_ep06.py`. Datos verificados en `podcast/ep06_hombres-lobo/notas.md` (Wikipedia, «Werewolf» y «Manuel Blanco Romasanta»).
+
+## Jueves 10 · Podcast VI: el muchacho que decía ser lobo (imagen) · CONSULTA
+Imagen: `2026-12-10_podcast_ep06.jpg` · Bio: enlace del episodio en iVoox (el viernes 11, si se aprueba Licántropos, pasa a la ficha del libro)
+
+> En 1603, en las dunas de las Landas, un pastor de trece años les dijo a unas muchachas que a veces se ponía una piel de lobo. Se llamaba Jean Grenier, y su caso acabó ante el Parlamento de Burdeos.
+>
+> En el sexto episodio de Archivos Prohibidos abrimos los procesos reales de licantropía: Grenier, los hombres lobo juzgados en Francia y Alemania y, en España, Manuel Blanco Romasanta, juzgado en Allariz en 1853. Personas con nombre, fecha y sentencia, mucho antes de la luna llena y la bala de plata.
+>
+> El expediente completo está en El libro de los licántropos, volumen V de Archivo Arcano. El episodio, en iVoox: enlace en la bio.
+>
+> Si hubieras sido juez en Burdeos, ¿qué habrías visto en él: un monstruo, un loco o un niño abandonado?
+>
+> #hombreslobo #licantropía #podcastdeterror #archivosprohibidos #archivoarcano
+
+Alt: Archivos Prohibidos, episodio VI. Título: El muchacho que decía ser lobo. Burdeos, 1603. Sobre un grabado antiguo en sepia, la portada de El libro de los licántropos, historias de hombres lobo de Petronio a Saki: una mujer de blanco camina por la nieve bajo la luna llena junto a una lápida. Debajo: Los procesos reales de licantropía, de las Landas a Allariz. Episodio ya disponible. Enlace en la bio.
+
+## Historia con enlace al episodio · CONSULTA
+Imagen: `2026-12-10_historia_podcast_ep06.jpg` (1080×1920; franja libre para la pegatina) · `metadata.instagram.link`: enlace del episodio en iVoox. Encuesta «¿Monstruo, loco o niño abandonado?»: Buffer no la pone; se añade a mano si se quiere.
+Alt: Archivos Prohibidos, episodio VI. Hombres lobo: los procesos reales. Portada de El libro de los licántropos. Pregunta: ¿Monstruo, loco o niño abandonado?

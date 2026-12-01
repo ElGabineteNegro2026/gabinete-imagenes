@@ -10,3 +10,95 @@ Vídeo: `2026-12-07_reel_arcano.mp4` (17 s, 1080×1920; `scripts/reels.py`) · B
 > ¿Con cuál te quedarías: casas, cultos, objetos o Drácula?
 >
 > #regalosdenavidad #archivoarcano #librosderegalo #terrorgótico #tapadura
+
+---
+# Revisión semanal del 1-12-2026 · resto de la semana del 7 al 13 de diciembre
+
+Imágenes en esta carpeta; script `scripts/semana_2026_12_07.py`. Todas a las 19:00 (Madrid).
+Las de CONSULTA están preparadas pero **no programadas**, pendientes de aprobación del responsable.
+
+## Martes 8 · Carmilla, 25 años antes que Drácula · HABITUAL (curiosidad)
+Imagen: `2026-12-08_carmilla.jpg` · Bio: https://elgabinetenegro.com/tienda/carmilla/
+Datos verificados en Wikipedia (inglés, «Carmilla»): por entregas en The Dark Blue (finales de 1871 y principios de 1872), recogida en In a Glass Darkly (1872); narra Laura; Estiria; Carmilla y Millarca son anagramas de Mircalla, condesa Karnstein; precede a Drácula (1897) en 25 años.
+
+> Veinticinco años antes de que Drácula llegara a Londres, ya había una vampira en un castillo de Estiria.
+>
+> Sheridan Le Fanu publicó Carmilla por entregas entre 1871 y 1872. La cuenta Laura, una joven que vive aislada con su padre y que un día acoge en casa a una desconocida tras un accidente de carruaje. Carmilla es bella, lánguida, cariñosa en exceso, y nunca dice de dónde viene. Su nombre guarda la pista: Carmilla, Millarca, Mircalla. Las mismas letras, ordenadas de otra manera.
+>
+> Es el volumen I de Cámara Sellada. Enlace en la bio.
+>
+> ¿La has leído? ¿Te quedas con Carmilla o con el conde?
+>
+> #carmilla #sheridanlefanu #vampiros #novelagótica #cámarasellada
+
+Alt: Título: Veinticinco años antes que Drácula. Portada de Carmilla, de Sheridan Le Fanu, Cámara Sellada vol. I. A la derecha: Sheridan Le Fanu, Dublín, 1814-1873; por entregas en The Dark Blue, 1871-1872; un castillo aislado en Estiria; la cuenta Laura, la joven que la acoge; Carmilla, Millarca, Mircalla: el mismo nombre. Debajo: La vampira que llegó antes que el conde.
+
+## Miércoles 9 · Guía de regalos: un libro para cada lector (carrusel de 5) · HABITUAL (lista/regalo, pensada para guardados)
+Imágenes: `2026-12-09_regalos_1.jpg` … `_5.jpg` · Bio: https://elgabinetenegro.com/tienda/ (o la colección Límite Abisal)
+
+> Un libro para cada lector. Guárdala para cuando no sepas qué regalar.
+>
+> Para quien echa de menos a Sherlock Holmes: Arsène Lupin contra Herlock Sholmès. Leblanc enfrentó a su ladrón con un detective inglés que, tras la protesta de Conan Doyle, tuvo que cambiar de nombre.
+> Para quien quiere a Lovecraft en un solo libro: Lo que yace eternamente, nueve textos de «Dagón» a La sombra sobre Innsmouth.
+> Para quien busca lo raro de verdad: El Rey de Amarillo, de Robert W. Chambers, y la obra de teatro que nadie debería leer hasta el final.
+> Para quien siente que el bosque lo mira: Los sauces y El wendigo, de Algernon Blackwood.
+>
+> Todos, en el enlace de la bio.
+>
+> ¿Qué lector falta en la lista? Dínoslo y te proponemos su libro.
+>
+> #regalosdenavidad #librosderegalo #bookstagramespañol #lovecraft #arsènelupin
+
+Alt 1: Guía de regalos del Gabinete. Título: Un libro para cada lector. Abanico con cuatro portadas: Arsène Lupin contra Herlock Sholmès, Lo que yace eternamente, El Rey de Amarillo y Los sauces / El wendigo. Texto: Cuatro lectores, cuatro piezas. Guárdala para cuando no sepas qué regalar.
+Alt 2: Lector 1 de 4: Para quien echa de menos a Sherlock Holmes. Portada de Arsène Lupin contra Herlock Sholmès, El Archivo Lupin, Dossier II. Texto: Lupin frente al detective inglés que no podía llamarse Sherlock.
+Alt 3: Lector 2 de 4: Para quien quiere a Lovecraft en un solo libro. Portada de Lo que yace eternamente, Límite Abisal, edición especial. Texto: Nueve textos, de Dagón a La sombra sobre Innsmouth.
+Alt 4: Lector 3 de 4: Para quien busca lo raro de verdad. Portada de El Rey de Amarillo, de Robert W. Chambers, Límite Abisal. Texto: Una obra de teatro que nadie debería leer hasta el final.
+Alt 5: Lector 4 de 4: Para quien siente que el bosque lo mira. Portada de Los sauces / El wendigo, de Algernon Blackwood, Límite Abisal. Texto: Dos relatos de Blackwood en la frontera de lo desconocido.
+
+## Viernes 11 · El libro de los licántropos · CONSULTA (lanzamiento)
+Imagen: `2026-12-11_licantropos.jpg` · Bio: https://elgabinetenegro.com/tienda/el-libro-de-los-licantropos/
+Ojo: la ficha 1349 está publicada (tapa dura B0HTFB3YCF), pero para-redes.md sigue diciendo «envío a KDP la semana del 20 al 26 de diciembre». Confirmar que se puede comprar ya. No se nombra al autor de la ilustración.
+
+> Hay algo en el bosque que no termina de ser un animal.
+>
+> Antes de la luna llena y de la bala de plata, el hombre lobo era el vecino, el marido, la esposa: alguien que guardaba un secreto. El libro de los licántropos reúne trece textos, de la Roma de Nerón a la Inglaterra eduardiana: leyendas medievales, actas reales de procesos de licantropía, cuentos góticos victorianos y relatos de Marryat, Erckmann-Chatrian, Bierce y Saki.
+>
+> Archivo Arcano, volumen V, en tapa dura y en nueva traducción de El Gabinete Negro. Ya disponible: enlace en la bio.
+>
+> ¿Qué te da más miedo: la bestia o el secreto?
+>
+> #hombreslobo #licántropos #archivoarcano #terrorgótico #regalosdenavidad
+
+Alt: Archivo Arcano, vol. V, tapa dura. Título: Hay algo en el bosque que no termina de ser un animal. Portada de El libro de los licántropos, historias de hombres lobo de Petronio a Saki: una mujer de blanco camina por la nieve junto a una lápida, con huellas de sangre, bajo la luna llena. Debajo: Trece textos, de Petronio a Saki. Antes de la luna llena y de la bala de plata.
+
+## Sábado 12 · Otra vuelta de tuerca · HABITUAL (libro)
+Imagen: `2026-12-12_otra_vuelta.jpg` · Bio: https://elgabinetenegro.com/tienda/otra-vuelta-de-tuerca/
+Datos verificados en Wikipedia (inglés, «The Turn of the Screw»): serial en Collier's Weekly, enero-abril de 1898; empieza en Nochebuena, con un narrador y unos amigos junto al fuego; Douglas lee el manuscrito de la institutriz; Bly, Miles y Flora.
+
+> Nochebuena, una casa antigua, unos amigos junto al fuego. Uno de ellos, Douglas, tiene un manuscrito que guarda desde hace años: lo escribió la institutriz de su hermana.
+>
+> Así empieza Otra vuelta de tuerca, que Henry James publicó por entregas en 1898. Una joven institutriz llega a Bly para cuidar de dos niños, Miles y Flora, y empieza a ver a dos figuras que no deberían estar allí. Más de un siglo después, los lectores siguen discutiendo qué vio de verdad.
+>
+> Una historia de fantasmas para leer en estas fechas, en Cámara Sellada. Enlace en la bio.
+>
+> ¿Tú qué crees: fantasmas o institutriz?
+>
+> #otravueltadetuerca #henryjames #historiasdefantasmas #cuentosdenavidad #cámarasellada
+
+Alt: Cámara Sellada, Henry James, 1898. Título: En Nochebuena, junto al fuego. Portada de Otra vuelta de tuerca, de Henry James, Cámara Sellada vol. II. Debajo: Un manuscrito. Una institutriz, dos niños y una casa en el campo que no está vacía. Una historia de fantasmas para esta época.
+
+## Domingo 13 · Noche de difuntos, ya disponible · CONSULTA (lanzamiento no aprobado aún en redes)
+Imagen: `2026-12-13_noche_difuntos.jpg` · Bio: https://elgabinetenegro.com/tienda/noche-de-difuntos/
+Cuidado: reúne traducciones de la casa revisadas; no es traducción nueva.
+
+> Diecisiete puertas que no deberían abrirse.
+>
+> Noche de difuntos reúne dieciséis relatos y una novela breve, de 1816 a 1893, en el orden en que fueron apareciendo: de «El hombre de arena» de Hoffmann a «El papel amarillo» de Gilman, pasando por Carmilla, las leyendas de Bécquer, «El Horla» y «La cosa maldita». Casas que nadie habita, cuartos prohibidos y monstruos que no se ven.
+>
+> Es la antología esencial del relato gótico y de fantasmas de Cámara Sellada, y ya está disponible. Enlace en la bio.
+>
+> ¿Qué puerta abrirías primero?
+>
+> #relatosdefantasmas #terrorgótico #antología #cámarasellada #regalosdenavidad
+
+Alt: Cámara Sellada, edición especial. Título: Diecisiete puertas que no deberían abrirse. Portada de Noche de difuntos, antología esencial del relato gótico y de fantasmas: un pasillo en penumbra con una puerta entreabierta iluminada por velas. Debajo: De Hoffmann a Gilman, 1816-1893: el gran siglo del relato de fantasmas. Ya disponible.

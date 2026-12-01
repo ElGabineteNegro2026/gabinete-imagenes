@@ -28,3 +28,15 @@ Hecho en cada ficha: producto externo, botón «Tapa blanda | precio», descripc
 
 ## Observado el 26-11-2026
 - 813 (1303) y El peligro azul (1307) aparecen publicados en la tienda, con precio de 16,49 € (las notas del Editor Jefe dicen 13,95 € y 14,49 €). Pendiente de que el responsable lo confirme.
+
+## Alta de Lo que yace eternamente y Noche de difuntos (1-12-2026, encargo del responsable)
+| ID | Producto | Colección | Precio | Estado | Falta |
+|---|---|---|---|---|---|
+| 1342 | Lo que yace eternamente: Lovecraft esencial | Límite Abisal (edición especial) | 21,95 € | **programada**: se publica sola el 4-12-2026 a las 10:00 | ASIN del ebook (botón de eBook) |
+| 1344 | Noche de difuntos: Antología esencial del relato gótico y de fantasmas | Cámara Sellada (edición especial) | 19,95 € | **programada**: se publica sola el 4-12-2026 a las 10:00 | ASIN del ebook; la tapa dura con láminas, cuando tenga ISBN y precio |
+
+- Datos: `gabinete-editorial/novedades/para-redes.md` y `proyectos/*/kdp.md` (ASIN de la tapa blanda B0HTBNNZQK y B0HTC54NYS; 532 y 404 páginas).
+- Hecho: producto externo con botón «Tapa blanda | precio» a amazon.es/dp/ASIN, descripción larga con ficha técnica, descripción corta, categoría, portada con texto alternativo, meta descripción y frase clave de Yoast. Copia de lo enviado en `web/fichas/`.
+- Sin contracubierta en la galería: la única que hay es la cubierta completa de KDP con las guías de impresión.
+- Sin botón de eBook: no hay ASIN del ebook. No se inventa.
+- Si la página de Amazon ya funciona antes del 4-12, se puede adelantar la publicación (estado `publish`).

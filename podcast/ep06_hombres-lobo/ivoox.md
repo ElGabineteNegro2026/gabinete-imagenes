@@ -6,7 +6,7 @@
 - **Categoría:** la misma de los episodios anteriores (en el feed figura «Arts»)
 - **Imagen:** la portada del canal, como en los episodios I-V
 - **Publicación prevista:** jueves 17-12-2026, solo cuando *El libro de los licántropos* ya se pueda comprar en Amazon
-- **Etiquetas:** hombres lobo, licantropía, Jean Grenier, Romasanta, hombre lobo de Allariz, procesos históricos, caza de brujas, terror gótico, historia oscura, literatura de terror, El libro de los licántropos, Archivo Arcano, El Gabinete Negro, Archivos Prohibidos
+- **Etiquetas:** hombres lobo, licantropía, Romasanta, terror gótico, Archivos Prohibidos
 
 ## Descripción
 

@@ -87,7 +87,7 @@ Datos verificados en Wikipedia (inglés, «The Turn of the Screw»): serial en C
 
 Alt: Cámara Sellada, Henry James, 1898. Título: En Nochebuena, junto al fuego. Portada de Otra vuelta de tuerca, de Henry James, Cámara Sellada vol. II. Debajo: Un manuscrito. Una institutriz, dos niños y una casa en el campo que no está vacía. Una historia de fantasmas para esta época.
 
-## Domingo 13 · Noche de difuntos, ya disponible · APROBADA el 1-12 (pendiente de hueco en Buffer)
+## Domingo 13 · Noche de difuntos, ya disponible · PROGRAMADA el 3-12 (Buffer 6b11b054ea6f57c61f2f60b1)
 Imagen: `2026-12-13_noche_difuntos.jpg` · Bio: https://elgabinetenegro.com/tienda/noche-de-difuntos/
 Cuidado: reúne traducciones de la casa revisadas; no es traducción nueva.
 

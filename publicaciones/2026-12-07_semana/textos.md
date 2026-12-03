@@ -55,7 +55,7 @@ Alt 3: Lector 2 de 4: Para quien quiere a Lovecraft en un solo libro. Portada de
 Alt 4: Lector 3 de 4: Para quien busca lo raro de verdad. Portada de El Rey de Amarillo, de Robert W. Chambers, Límite Abisal. Texto: Una obra de teatro que nadie debería leer hasta el final.
 Alt 5: Lector 4 de 4: Para quien siente que el bosque lo mira. Portada de Los sauces / El wendigo, de Algernon Blackwood, Límite Abisal. Texto: Dos relatos de Blackwood en la frontera de lo desconocido.
 
-## Viernes 11 · El libro de los licántropos · APROBADA el 1-12 (pendiente de hueco en Buffer)
+## Viernes 11 · El libro de los licántropos · PROGRAMADA el 3-12 (Buffer 6b11abe32e1af4351945a208)
 Imagen: `2026-12-11_licantropos.jpg` · Bio: https://elgabinetenegro.com/tienda/el-libro-de-los-licantropos/
 Ojo: la ficha 1349 está publicada (tapa dura B0HTFB3YCF), pero para-redes.md sigue diciendo «envío a KDP la semana del 20 al 26 de diciembre». Confirmar que se puede comprar ya. No se nombra al autor de la ilustración.
 
@@ -108,7 +108,7 @@ Alt: Cámara Sellada, edición especial. Título: Diecisiete puertas que no debe
 Episodio publicado en iVoox el 1-12-2026 a las 19:00 (14:28): https://www.ivoox.com/ep-vi-hombres-lobo-procesos-reales-audios-mp3_rf_184673935_1.html
 Script: `scripts/podcast_ep06.py`. Datos verificados en `podcast/ep06_hombres-lobo/notas.md` (Wikipedia, «Werewolf» y «Manuel Blanco Romasanta»).
 
-## Jueves 10 · Podcast VI: el muchacho que decía ser lobo (imagen) · APROBADA el 1-12 (pendiente de hueco en Buffer)
+## Jueves 10 · Podcast VI: el muchacho que decía ser lobo (imagen) · PROGRAMADA el 3-12 (Buffer 6b11abe23293f6dc48d6cd8c)
 Imagen: `2026-12-10_podcast_ep06.jpg` · Bio: enlace del episodio en iVoox (el viernes 11, si se aprueba Licántropos, pasa a la ficha del libro)
 
 > En 1603, en las dunas de las Landas, un pastor de trece años les dijo a unas muchachas que a veces se ponía una piel de lobo. Se llamaba Jean Grenier, y su caso acabó ante el Parlamento de Burdeos.

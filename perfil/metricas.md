@@ -8,6 +8,7 @@ Lo que Buffer **no** da y hay que pedir al responsable (Instagram > Panel profes
 |---|---|---|---|---|---|---|---|---|---|
 | 19-26 nov (base) | 7 | 87 | 57 | 9 | 0 | 0 | 0 | 1 | ¿? (pedir) |
 | 24 nov-1 dic | 12 (6 publicaciones + 6 historias) | 109 | 60 | 8 | 0 | 1 | 0 | 0 | ¿? (pedir) |
+| 26 nov-3 dic | 14 (6 publicaciones, 1 reel publicado a mano, 7 historias) | 166 | 110 | 9 | 0 | 4 | 0 | 0 | ¿? (pedir) |
 
 ## Por publicación (datos a 26-11)
 | Fecha | Publicación | Formato | Vistas | Alcance | Reacciones | Notas |
@@ -34,10 +35,22 @@ Lo que Buffer **no** da y hay que pedir al responsable (Instagram > Panel profes
 | 28-11 | Los cuatro maestros de Lovecraft | imagen | 17 | 9 | 3 | 33 % de interacción |
 | 30-11 | Reseñas en Amazon | imagen | 12 | 6 | 0 | la peor; datos de solo 1 día |
 
+## Por publicación (datos a 3-12, Buffer)
+| Fecha | Publicación | Formato | Vistas | Alcance | Reacciones | Notas |
+|---|---|---|---|---|---|---|
+| 26-11 | Drácula vs. Makt myrkranna | imagen | 18 | 12 | 3 | 25 % de interacción |
+| 27-11 | 813 | imagen | 14 | 9 | 0 | 1 guardado |
+| 28-11 | Los cuatro maestros de Lovecraft | imagen | 21 | 12 | 3 | mejor imagen de la semana |
+| 30-11 | Reseñas en Amazon | imagen | 15 | 8 | 0 | la peor: 0 interacciones |
+| 1-12 | **Reel publicado a mano en Instagram (13:17, 17 s)** | reel | **52** | **42** | 3 | 1 guardado; 6,4 s de media vista. Récord de la cuenta |
+| 1-12 | Archivo Arcano para regalar | imagen | 14 | 10 | 0 | 1 guardado |
+| 1-12 | Historia del podcast VI | historia | 9 | 8 | 0 | la mejor historia hasta ahora (las de destacados: 0-5) |
+| 2-12 | Hodgson | imagen | 5 | 4 | 0 | 1 guardado; solo 1 día de datos |
+
 ## Pruebas en marcha (diciembre)
 | Prueba | Qué comparamos | Dónde | Resultado |
 |---|---|---|---|
-| Reel frente a imagen | alcance de los reels del 4-12 y 7-12 frente a la media de imágenes (≈7) | Buffer | pendiente |
+| Reel frente a imagen | alcance de los reels del 4-12 y 7-12 frente a la media de imágenes (≈7) | Buffer | primer dato (3-12): el reel subido a mano el 1-12 alcanzó a 42 cuentas, unas 4 veces la mejor imagen (12) |
 | Pregunta cerrada | comentarios con «¿el ladrón o el cielo?», «una palabra basta» frente a preguntas abiertas | Buffer | pendiente |
 | Gancho conocido | Drácula/Lovecraft frente a autores menos conocidos (Hodgson, Bécquer, Pardo Bazán) | Buffer | primeros datos a favor: Drácula/Makt y Lovecraft, 3 reacciones cada una; Horla y Renard, 1 |
-| Carrusel guardable | guardados de la guía de regalos del 9-12 frente a la media (≈0) | Buffer | pendiente |
+| Carrusel guardable | guardados de la guía de regalos del 9-12 frente a la media (≈0) | Buffer | pendiente; los guardados ya suben (4 en la semana del 26-11 al 3-12, frente a 1) |

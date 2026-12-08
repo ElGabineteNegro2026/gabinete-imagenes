@@ -62,13 +62,10 @@ def regalos_portada():
     rotulo(img, (W / 2, 112), "Guía de regalos del Gabinete", 22, color=DORADO_CLARO)
     titulo_legible(img, (W / 2, 205), "Un libro", fuente("titulo", 92))
     titulo_legible(img, (W / 2, 300), "para cada lector", fuente("titulo", 84))
-    # cuatro libros en pie, en fila, de los laterales al centro
-    pos = [(W / 2 - 330, 700, -30), (W / 2 + 330, 700, 30), (W / 2 - 112, 690, -14), (W / 2 + 112, 690, 14)]
-    orden = [0, 3, 1, 2]
-    for k, i in enumerate(orden):
-        fr, lo = REGALOS[i][0], REGALOS[i][1]
-        x, y, a = pos[k]
-        libro_3d_en(img, fr, lo, (x, y), 400, angulo=a, grosor_rel=0.07)
+    # cuatro libros en pie, en fila, todos con el mismo giro; se dibujan de derecha a izquierda
+    xs = [W / 2 - 345, W / 2 - 115, W / 2 + 115, W / 2 + 345]
+    for i in (3, 2, 1, 0):
+        libro_3d_en(img, REGALOS[i][0], REGALOS[i][1], (xs[i] + 10, 700), 350, angulo=-22, grosor_rel=0.07)
     parrafo(img, W / 2, 960, "Cuatro lectores, cuatro piezas.", fuente("texto_bold", 44), ancho_max=900)
     parrafo(img, W / 2, 1030, "Guárdala para cuando no sepas qué regalar.", fuente("cursiva", 40),
             color=DORADO_CLARO, ancho_max=900)
@@ -77,9 +74,12 @@ def regalos_portada():
     return acabado(img, semilla=22)
 
 
+ARTE = [(0, 330, 625, 860), (170, 440, 770, 1150), (210, 760, 1200, 1740), (210, 700, 1200, 1640)]
+
+
 def regalo_lector(i):
     fr, lo, lector, titulo, linea, coleccion = REGALOS[i]
-    img = fondo_ilustrado(fr, caja=None, foco=(0.5, 0.6), desenfoque=12, color=True, oscuridad=0.6,
+    img = fondo_ilustrado(fr, caja=ARTE[i], foco=(0.5, 0.6), desenfoque=12, color=True, oscuridad=0.6,
                           arriba=0.85, abajo=0.85)
     halo(img, (W / 2, 660), 520, fuerza=0.18)
     marco(img)
@@ -105,7 +105,7 @@ def podcast_ep06():
     titulo_legible(img, (W / 2, 290), "decía ser lobo", fuente("titulo", 84))
     rotulo(img, (W / 2, 362), "Burdeos  ·  1603", 24, color=CREMA, espaciado=8)
     libro_3d_en(img, R3 / "el-libro-de-los-licantropos_frente.jpg", R3 / "el-libro-de-los-licantropos_lomo.jpg",
-                (W / 2 + 8, 740), 600, angulo=-24)
+                (W / 2 + 8, 760), 580, angulo=-24)
     parrafo(img, W / 2, 1090, "Los procesos reales de licantropía, de las Landas a Allariz.",
             fuente("texto_bold", 36), ancho_max=900)
     parrafo(img, W / 2, 1150, "Episodio ya disponible. Enlace en la bio.", fuente("cursiva", 36), color=DORADO_CLARO)
@@ -114,8 +114,7 @@ def podcast_ep06():
 
 
 def otra_vuelta():
-    img = fondo_ilustrado(R / "otravuelta.jpg", caja=(150, 700, 1260, 1900), desenfoque=8, color=True,
-                          oscuridad=0.55, arriba=0.85, abajo=0.85)
+    img = lienzo(brillo_verde=(0.5, 0.5), intensidad=0.6, semilla=88)  # la portada no tiene ilustración que usar
     halo(img, (W / 2, 700), 560, color=(232, 170, 90), fuerza=0.2)
     marco(img)
     rotulo(img, (W / 2, 112), "Cámara Sellada  ·  Henry James, 1898", 22, color=DORADO_CLARO)

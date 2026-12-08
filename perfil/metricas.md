@@ -47,10 +47,24 @@ Lo que Buffer **no** da y hay que pedir al responsable (Instagram > Panel profes
 | 1-12 | Historia del podcast VI | historia | 9 | 8 | 0 | la mejor historia hasta ahora (las de destacados: 0-5) |
 | 2-12 | Hodgson | imagen | 5 | 4 | 0 | 1 guardado; solo 1 día de datos |
 
+## Panel profesional de Instagram (capturas del responsable, 8-12-2026; últimos 30 días)
+| Dato | Valor |
+|---|---|
+| Seguidores totales | **40** |
+| Visualizaciones | 567 (59,8 % seguidores, 40,2 % no seguidores); 112 cuentas espectadoras |
+| Por tipo | publicaciones 71,2 %, reels 21,6 %, historias 7,3 % |
+| Interacciones | 52, de 14 cuentas (65,4 % seguidores); publicaciones 69,2 %, reels 30,8 % |
+| Actividad en el perfil | 79: **75 visitas al perfil** y **4 toques en el enlace externo** |
+
+Más vistas: reel «Un regalo que se guarda» (7-12, 75), reel «Cuatro piezas para quien lee de noche» (1-12, 54), reel de El peligro azul (4-12, 37), carrusel «Cuatro salas» (16-11, 32) y «Sus cuatro maestros» (28-11, 26).
+Más interacciones: reel del 7-12 (9), reel del 1-12 (5), «El expediente Drácula» (22-11, 4), «Sus cuatro maestros» (28-11, 3) y «Dos novelas, un conde» (26-11, 3).
+
+Lectura: los tres contenidos más vistos del mes son reels, aunque los reels solo sean el 21,6 % de las visualizaciones totales. Solo 4 de 75 visitas al perfil acaban en el enlace (5 %): el enlace de la bio no convierte.
+
 ## Pruebas en marcha (diciembre)
 | Prueba | Qué comparamos | Dónde | Resultado |
 |---|---|---|---|
-| Reel frente a imagen | alcance de los reels del 4-12 y 7-12 frente a la media de imágenes (≈7) | Buffer | primer dato (3-12): el reel subido a mano el 1-12 alcanzó a 42 cuentas, unas 4 veces la mejor imagen (12) |
+| Reel frente a imagen | alcance de los reels del 4-12 y 7-12 frente a la media de imágenes (≈7) | Buffer | primer dato (3-12): el reel subido a mano el 1-12 alcanzó a 42 cuentas, unas 4 veces la mejor imagen (12). Confirmado en el Panel (8-12): los 3 contenidos más vistos del mes son reels (75, 54 y 37) |
 | Pregunta cerrada | comentarios con «¿el ladrón o el cielo?», «una palabra basta» frente a preguntas abiertas | Buffer | pendiente |
 | Gancho conocido | Drácula/Lovecraft frente a autores menos conocidos (Hodgson, Bécquer, Pardo Bazán) | Buffer | primeros datos a favor: Drácula/Makt y Lovecraft, 3 reacciones cada una; Horla y Renard, 1 |
 | Carrusel guardable | guardados de la guía de regalos del 9-12 frente a la media (≈0) | Buffer | pendiente; los guardados ya suben (4 en la semana del 26-11 al 3-12, frente a 1) |

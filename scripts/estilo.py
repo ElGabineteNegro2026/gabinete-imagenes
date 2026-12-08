@@ -375,3 +375,144 @@ def guardar_hq(img, ruta):
     ruta.parent.mkdir(parents=True, exist_ok=True)
     img.convert("RGB").save(ruta, "JPEG", quality=95, subsampling=0, optimize=True, progressive=True)
     print("guardado", ruta.relative_to(RAIZ))
+
+
+# ================================================================ v3 (8-12-2026): el libro en 3D, también en las imágenes fijas
+import math  # noqa: E402
+
+# ------------------------------------------------------------ libro en 3D (firma del Gabinete)
+def _coef_perspectiva(dst, src):
+    """Coeficientes de Image.PERSPECTIVE que llevan el cuadrilátero dst (salida) al src (entrada)."""
+    A, b = [], []
+    for (x, y), (u, v) in zip(dst, src):
+        A.append([x, y, 1, 0, 0, 0, -u * x, -u * y]); b.append(u)
+        A.append([0, 0, 0, x, y, 1, -v * x, -v * y]); b.append(v)
+    return np.linalg.solve(np.array(A, float), np.array(b, float))
+
+
+def _cara(textura, quad, tam, luz):
+    w, h = textura.size
+    c = _coef_perspectiva(quad, [(0, 0), (w, 0), (w, h), (0, h)])
+    im = textura.transform(tam, Image.PERSPECTIVE, tuple(c), Image.BICUBIC)
+    m = Image.new("L", tam, 0)
+    ImageDraw.Draw(m).polygon(quad, fill=255)
+    if luz != 1:
+        im = Image.eval(im.convert("RGB"), lambda v: int(min(255, v * luz))).convert("RGBA")
+    im.putalpha(m)
+    return im
+
+
+_TEX = {}
+
+
+def libro_3d(frente, lomo, angulo, alto=1100, grosor=None, ss=1.5):
+    """Tapa dura en 3D girando sobre su eje vertical. angulo < 0 enseña el lomo; > 0, el canto de las páginas.
+    frente y lomo: rutas a las caras (la del lomo sale de la cubierta completa de KDP). Devuelve RGBA recortada."""
+    clave = (str(frente), str(lomo), alto)
+    if clave not in _TEX:
+        F = Image.open(frente).convert("RGBA")
+        L = Image.open(lomo).convert("RGBA")
+        H = int(alto * ss); Wf = int(F.width * H / F.height)
+        F = F.resize((Wf, H), Image.LANCZOS)
+        D = grosor or int(L.width * H / L.height)
+        L = L.resize((D, H), Image.LANCZOS)
+        P = Image.new("RGBA", (D, H), (214, 202, 172, 255))  # canto de las páginas, con rayado
+        dp = ImageDraw.Draw(P)
+        for x in range(0, D, 3):
+            dp.line([(x, 0), (x, H)], fill=(178, 166, 138, 255))
+        _TEX[clave] = (F, L, P, Wf, H, D)
+    F, L, P, w, h, d = _TEX[clave]
+    th = math.radians(angulo)
+    foco = h * 3.2
+    lado = int(max(w, d) * 1.6 + h * 0.2)
+    tam = (lado, int(h * 1.25))
+    cx, cy = tam[0] / 2, tam[1] / 2
+
+    def proy(x, y, z):
+        xr = x * math.cos(th) + z * math.sin(th)
+        zr = -x * math.sin(th) + z * math.cos(th)
+        s = foco / (foco + zr)
+        return (cx + xr * s, cy + y * s), zr
+
+    def esquinas(pts):
+        return [proy(*p)[0] for p in pts]
+
+    hy = h / 2
+    caras = []
+    # frente (z = -d/2), normal (0,0,-1)
+    caras.append((F, esquinas([(-w / 2, -hy, -d / 2), (w / 2, -hy, -d / 2), (w / 2, hy, -d / 2), (-w / 2, hy, -d / 2)]),
+                  -math.cos(th), 1.0))
+    # lomo (x = -w/2), normal (-1,0,0) -> z' = sin(th)
+    caras.append((L, esquinas([(-w / 2, -hy, d / 2), (-w / 2, -hy, -d / 2), (-w / 2, hy, -d / 2), (-w / 2, hy, d / 2)]),
+                  math.sin(th), 0.78))
+    # canto de páginas (x = +w/2), normal (1,0,0) -> z' = -sin(th)
+    caras.append((P, esquinas([(w / 2, -hy, -d / 2), (w / 2, -hy, d / 2), (w / 2, hy, d / 2), (w / 2, hy, -d / 2)]),
+                  -math.sin(th), 0.9))
+    out = Image.new("RGBA", tam, (0, 0, 0, 0))
+    # sombra en el suelo
+    sombra = Image.new("L", tam, 0)
+    ImageDraw.Draw(sombra).ellipse([cx - w * 0.55, cy + hy * 0.93, cx + w * 0.55, cy + hy * 1.07], fill=190)
+    sombra = sombra.filter(ImageFilter.GaussianBlur(h * 0.03))
+    capa = Image.new("RGBA", tam, (0, 0, 0, 255)); capa.putalpha(sombra)
+    out.alpha_composite(capa)
+    for tex, quad, nz, base in sorted(caras, key=lambda c: c[2], reverse=True):
+        if nz >= -0.02:   # de espaldas a la cámara
+            continue
+        luz = base * (0.82 + 0.18 * min(1, -nz))
+        out.alpha_composite(_cara(tex, [(x, y) for x, y in quad], tam, luz))
+    # brillo que barre la tapa según el giro
+    fq = caras[0][1]
+    if caras[0][2] < 0:
+        m = Image.new("L", tam, 0)
+        ImageDraw.Draw(m).polygon(fq, fill=255)
+        xs = np.arange(tam[0], dtype=np.float32)[None, :]
+        centro = cx + (angulo / 40) * w * 0.9
+        banda = np.exp(-((xs - centro) / (w * 0.22)) ** 2) * 34
+        brillo = Image.fromarray(np.repeat(banda, tam[1], 0).astype(np.uint8), "L")
+        brillo = Image.fromarray(np.minimum(np.asarray(brillo), np.asarray(m)).astype(np.uint8))
+        luzc = Image.new("RGBA", tam, (255, 240, 210, 0)); luzc.putalpha(brillo)
+        out.alpha_composite(luzc)
+    out = out.crop(out.getbbox())
+    return out.resize((int(out.width / ss), int(out.height / ss)), Image.LANCZOS)
+
+
+def sello_lacre(diam=200):
+    """Sello de lacre con el monograma: la firma de cierre de cada reel («Rescatamos piezas»)."""
+    s = diam * 2
+    r = np.random.default_rng(4)
+    yy, xx = np.mgrid[0:s, 0:s].astype(np.float32)
+    ang = np.arctan2(yy - s / 2, xx - s / 2)
+    rad = np.hypot(xx - s / 2, yy - s / 2)
+    borde = s * 0.45 + s * 0.018 * np.sin(ang * 7 + 1) + s * 0.01 * np.sin(ang * 13)
+    a = np.clip((borde - rad) / 3, 0, 1)
+    rel = np.clip(1 - rad / borde, 0, 1)
+    base = np.stack([96 + 70 * rel, 14 + 16 * rel, 16 + 14 * rel], -1)
+    anillo = np.exp(-((rad - s * 0.33) / (s * 0.012)) ** 2)[..., None] * 40
+    base = base - anillo + r.normal(0, 3, (s, s, 1))
+    img = Image.fromarray(np.clip(np.concatenate([base, a[..., None] * 255], -1), 0, 255).astype(np.uint8), "RGBA")
+    mono = Image.open(MARCA / "monograma.png").convert("RGBA").resize((int(s * 0.46),) * 2, Image.LANCZOS)
+    alfa = mono.getchannel("A")
+    oro = Image.new("RGBA", mono.size, DORADO_CLARO + (255,)); oro.putalpha(alfa.point(lambda v: int(v * 0.85)))
+    sombra = Image.new("RGBA", mono.size, (40, 0, 0, 255)); sombra.putalpha(alfa.point(lambda v: int(v * 0.7)))
+    o = (s - mono.width) // 2
+    img.alpha_composite(sombra, (o + 3, o + 4)); img.alpha_composite(oro, (o, o))
+    sh = Image.new("RGBA", (s + 40, s + 40), (0, 0, 0, 0))
+    sm = Image.new("L", sh.size, 0); sm.paste(img.getchannel("A"), (26, 30))
+    sh.putalpha(sm.filter(ImageFilter.GaussianBlur(10)).point(lambda v: int(v * 0.7)))
+    sh.alpha_composite(img, (20, 20))
+    return sh.resize((diam + 20, diam + 20), Image.LANCZOS)
+
+
+
+
+def libro_3d_en(img, frente, lomo, centro, alto, angulo=-24):
+    """Coloca el libro en 3D (con su sombra en el suelo) centrado en `centro`. angulo -20/-28: se ve el lomo."""
+    lib = libro_3d(frente, lomo, angulo, alto=alto)
+    img.alpha_composite(lib, (int(centro[0] - lib.width / 2), int(centro[1] - lib.height / 2)))
+    return lib.size
+
+
+def sello_en(img, centro, diam=150):
+    """El sello de lacre del Gabinete, fijo (para la esquina del libro)."""
+    s = sello_lacre(diam)
+    img.alpha_composite(s, (int(centro[0] - s.width / 2), int(centro[1] - s.height / 2)))

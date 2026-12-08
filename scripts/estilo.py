@@ -233,3 +233,145 @@ def guardar(img, ruta):
     ruta.parent.mkdir(parents=True, exist_ok=True)
     img.convert("RGB").save(ruta, "JPEG", quality=93, optimize=True, progressive=True)
     print("guardado", ruta.relative_to(RAIZ))
+
+
+# ================================================================ v2 (8-12-2026): más calidad
+# Fondos ilustrados a sangre, portadas con volumen, grano unificado y JPG sin submuestreo de color.
+
+def duotono(im_l, sombras=(8, 12, 10), medios=(74, 56, 34), luces=(226, 210, 176), gamma=1.0):
+    """Luminancia (L) -> tres tonos: negro verdoso, sepia y crema de grabado."""
+    a = (np.asarray(im_l).astype(np.float32) / 255) ** gamma
+    s, m, l = (np.array(c, np.float32) for c in (sombras, medios, luces))
+    t1 = np.clip(a * 2, 0, 1)[..., None]
+    t2 = np.clip(a * 2 - 1, 0, 1)[..., None]
+    out = np.where(a[..., None] < 0.5, s + (m - s) * t1, m + (l - m) * t2)
+    return Image.fromarray(out.astype(np.uint8)).convert("RGBA")
+
+
+def fondo_ilustrado(ruta, tam=None, caja=None, foco=(0.5, 0.5), oscuridad=0.62, desenfoque=0,
+                    color=False, zoom=1.0, arriba=0.55, abajo=0.65):
+    """Ilustración a sangre como fondo: recorte al formato, duotono (o color apagado), oscurecida,
+    con degradados arriba y abajo para que el texto se lea y viñeta. tam=(ancho, alto)."""
+    tw, th = tam or (W, H)
+    im = Image.open(ruta)
+    if caja:
+        im = im.crop(caja)
+    im = ImageOps.fit(im.convert("RGB"), (int(tw * zoom), int(th * zoom)), Image.LANCZOS, centering=foco)
+    if zoom != 1.0:
+        x = int((im.width - tw) * foco[0]); y = int((im.height - th) * foco[1])
+        im = im.crop((x, y, x + tw, y + th))
+    if desenfoque:
+        im = im.filter(ImageFilter.GaussianBlur(desenfoque))
+    if color:
+        base = ImageOps.autocontrast(im, cutoff=1)
+        a = np.asarray(base).astype(np.float32)
+        gris = a.mean(axis=2, keepdims=True)
+        a = gris + (a - gris) * 0.55          # color apagado
+        a = a * np.array([1.0, 0.95, 0.86])   # calidez de sepia
+        capa = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)).convert("RGBA")
+    else:
+        capa = duotono(ImageOps.autocontrast(im.convert("L"), cutoff=1))
+    a = np.asarray(capa).astype(np.float32)[..., :3]
+    yy, xx = np.mgrid[0:th, 0:tw].astype(np.float32)
+    v = 1 - oscuridad
+    # degradados verticales: arriba y abajo casi negros para los textos
+    g = np.ones((th, tw), np.float32) * v
+    g *= 1 - np.clip(1 - yy / (th * 0.38), 0, 1) ** 1.6 * arriba
+    g *= 1 - np.clip((yy - th * 0.58) / (th * 0.42), 0, 1) ** 1.4 * abajo
+    dv = np.sqrt(((xx - tw / 2) / tw) ** 2 + ((yy - th / 2) / th) ** 2)
+    g *= 1 - np.clip(dv - 0.28, 0, 1) * 1.3
+    a = a * g[..., None] + np.array(NEGRO, np.float32) * (1 - g[..., None]) * 0.0
+    # toque de verde botella en las sombras
+    a += np.array(VERDE, np.float32) * (1 - np.clip(a.mean(axis=2, keepdims=True) / 60, 0, 1)) * 0.35
+    return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)).convert("RGBA")
+
+
+def portada_volumen(img, ruta, centro, alto, angulo=0, brillo=True):
+    """Portada como objeto: lomo con relieve, cantos de página, sombra de contacto y sombra larga.
+    Mucho más cercana a una foto de producto que la portada plana."""
+    p = Image.open(ruta).convert("RGBA")
+    ancho = int(p.width * alto / p.height)
+    p = p.resize((ancho, alto), Image.LANCZOS)
+    a = np.asarray(p).astype(np.float32)
+    x = np.arange(ancho, dtype=np.float32)[None, :, None]
+    # lomo: banda oscura + línea de luz (la bisagra de la tapa dura)
+    lomo = np.clip(1 - x / (ancho * 0.045), 0, 1)
+    a[..., :3] *= 1 - lomo * 0.45
+    bisagra = np.exp(-((x - ancho * 0.052) / (ancho * 0.006)) ** 2)
+    a[..., :3] += bisagra * 38
+    if brillo:  # reflejo diagonal muy suave
+        yy = np.arange(alto, dtype=np.float32)[:, None, None]
+        diag = (x / ancho + yy / alto * 0.6)
+        a[..., :3] += np.exp(-((diag - 0.55) / 0.22) ** 2) * 14
+    p = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
+    # cantos de página (derecha y abajo), color crema con rayado
+    canto = 9
+    lib = Image.new("RGBA", (ancho + canto, alto + canto), (0, 0, 0, 0))
+    d = ImageDraw.Draw(lib)
+    d.polygon([(ancho, 3), (ancho + canto, canto), (ancho + canto, alto + canto - 2), (ancho, alto - 1)],
+              fill=(206, 194, 166, 255))
+    d.polygon([(3, alto), (ancho, alto), (ancho + canto, alto + canto), (canto, alto + canto)],
+              fill=(186, 174, 146, 255))
+    for k in range(2, canto, 2):
+        d.line([(ancho + k, k + 2), (ancho + k, alto + k - 3)], fill=(160, 148, 122, 255), width=1)
+    lib.alpha_composite(p, (0, 0))
+    # sombras: contacto (corta, densa) + ambiente (larga, difusa)
+    pad = 120
+    cap = Image.new("RGBA", (lib.width + 2 * pad, lib.height + 2 * pad), (0, 0, 0, 0))
+    amb = Image.new("RGBA", cap.size, (0, 0, 0, 0))
+    ImageDraw.Draw(amb).rectangle([pad + 20, pad + 40, pad + lib.width + 24, pad + lib.height + 46], fill=(0, 0, 0, 200))
+    amb = amb.filter(ImageFilter.GaussianBlur(42))
+    con = Image.new("RGBA", cap.size, (0, 0, 0, 0))
+    ImageDraw.Draw(con).rectangle([pad + 4, pad + 8, pad + lib.width + 4, pad + lib.height + 8], fill=(0, 0, 0, 235))
+    con = con.filter(ImageFilter.GaussianBlur(8))
+    cap.alpha_composite(amb)
+    cap.alpha_composite(con)
+    cap.alpha_composite(lib, (pad, pad))
+    if angulo:
+        cap = cap.rotate(angulo, resample=Image.BICUBIC, expand=True)
+    img.alpha_composite(cap, (int(centro[0] - cap.width / 2), int(centro[1] - cap.height / 2)))
+    return ancho, alto
+
+
+def halo(img, centro, radio, color=DORADO, fuerza=0.22):
+    """Luz cálida detrás de un objeto (como una vela fuera de cuadro)."""
+    w, h = img.size
+    yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
+    d = np.sqrt((xx - centro[0]) ** 2 + (yy - centro[1]) ** 2) / radio
+    g = np.clip(1 - d, 0, 1) ** 2.2 * fuerza
+    capa = np.zeros((h, w, 4), np.uint8)
+    capa[..., :3] = color
+    capa[..., 3] = (g * 255).astype(np.uint8)
+    img.alpha_composite(Image.fromarray(capa, "RGBA"))
+
+
+def titulo_legible(img, xy, texto, f, anchor="mm"):
+    """Título dorado con un velo oscuro difuso detrás: se lee sobre cualquier ilustración."""
+    velo = Image.new("L", img.size, 0)
+    ImageDraw.Draw(velo).text(xy, texto, font=f, fill=255, anchor=anchor)
+    velo = velo.filter(ImageFilter.MaxFilter(9)).filter(ImageFilter.GaussianBlur(22))
+    capa = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    capa.putalpha(velo.point(lambda v: int(v * 0.75)))
+    img.alpha_composite(capa)
+    texto_dorado(img, xy, texto, f, anchor=anchor)
+
+
+def acabado(img, grano=4.5, semilla=3, motas=10):
+    """Pasada final común: grano de película sobre todo (une fondo, portada y texto) y motas de polvo."""
+    rng = np.random.default_rng(semilla)
+    a = np.asarray(img.convert("RGB")).astype(np.float32)
+    h, w = a.shape[:2]
+    a += rng.normal(0, grano, (h, w, 1))
+    out = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)).convert("RGBA")
+    d = ImageDraw.Draw(out)
+    for _ in range(motas):
+        x, y, r = rng.uniform(0, w), rng.uniform(0, h), rng.uniform(0.5, 1.2)
+        d.ellipse([x - r, y - r, x + r, y + r], fill=CREMA + (int(rng.uniform(15, 40)),))
+    return out
+
+
+def guardar_hq(img, ruta):
+    """JPG a máxima calidad útil: 4:4:4 (sin submuestreo de color: el dorado fino no se emborrona)."""
+    ruta.parent.mkdir(parents=True, exist_ok=True)
+    img.convert("RGB").save(ruta, "JPEG", quality=95, subsampling=0, optimize=True, progressive=True)
+    print("guardado", ruta.relative_to(RAIZ))

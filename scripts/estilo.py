@@ -405,15 +405,15 @@ def _cara(textura, quad, tam, luz):
 _TEX = {}
 
 
-def libro_3d(frente, lomo, angulo, alto=1100, grosor=None, ss=1.5):
+def libro_3d(frente, lomo, angulo, alto=1100, grosor=None, ss=1.5, grosor_rel=None):
     """Tapa dura en 3D girando sobre su eje vertical. angulo < 0 enseña el lomo; > 0, el canto de las páginas.
     frente y lomo: rutas a las caras (la del lomo sale de la cubierta completa de KDP). Devuelve RGBA recortada."""
-    clave = (str(frente), str(lomo), alto)
+    clave = (str(frente), str(lomo), alto, grosor_rel)
     if clave not in _TEX:
         F = Image.open(frente).convert("RGBA")
-        L = Image.open(lomo).convert("RGBA")
         H = int(alto * ss); Wf = int(F.width * H / F.height)
         F = F.resize((Wf, H), Image.LANCZOS)
+        L = Image.open(lomo).convert("RGBA") if lomo else lomo_liso(F, int(Wf * (grosor_rel or 0.075)))
         D = grosor or int(L.width * H / L.height)
         L = L.resize((D, H), Image.LANCZOS)
         P = Image.new("RGBA", (D, H), (214, 202, 172, 255))  # canto de las páginas, con rayado
@@ -505,9 +505,10 @@ def sello_lacre(diam=200):
 
 
 
-def libro_3d_en(img, frente, lomo, centro, alto, angulo=-24):
-    """Coloca el libro en 3D (con su sombra en el suelo) centrado en `centro`. angulo -20/-28: se ve el lomo."""
-    lib = libro_3d(frente, lomo, angulo, alto=alto)
+def libro_3d_en(img, frente, lomo, centro, alto, angulo=-24, grosor_rel=None):
+    """Coloca el libro en 3D (con su sombra en el suelo) centrado en `centro`. angulo -20/-28: se ve el lomo.
+    lomo=None: lomo liso del color de la tapa (para libros sin cubierta completa)."""
+    lib = libro_3d(frente, lomo, angulo, alto=alto, grosor_rel=grosor_rel)
     img.alpha_composite(lib, (int(centro[0] - lib.width / 2), int(centro[1] - lib.height / 2)))
     return lib.size
 
@@ -516,3 +517,17 @@ def sello_en(img, centro, diam=150):
     """El sello de lacre del Gabinete, fijo (para la esquina del libro)."""
     s = sello_lacre(diam)
     img.alpha_composite(s, (int(centro[0] - s.width / 2), int(centro[1] - s.height / 2)))
+
+
+def lomo_liso(frente_rgba, ancho):
+    """Lomo sin texto, del color del borde izquierdo de la portada y con dos filetes dorados.
+    Para libros cuya cubierta completa no tenemos: no inventa un diseño de lomo que no existe."""
+    a = np.asarray(frente_rgba.convert("RGB")).astype(np.float32)
+    col = np.median(a[:, : max(4, a.shape[1] // 40)].reshape(-1, 3), axis=0) * 0.85
+    h = frente_rgba.height
+    L = Image.new("RGBA", (ancho, h), tuple(int(c) for c in col) + (255,))
+    d = ImageDraw.Draw(L)
+    for y in (int(h * 0.06), int(h * 0.94)):
+        d.line([(0, y), (ancho, y)], fill=DORADO + (200,), width=2)
+        d.line([(0, y + 6), (ancho, y + 6)], fill=DORADO + (120,), width=1)
+    return L

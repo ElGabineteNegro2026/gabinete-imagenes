@@ -1,5 +1,5 @@
-"""Versión 3 (8-12-2026): el libro en 3D (frente + lomo de la cubierta real) también en las imágenes fijas,
-con el sello de lacre del Gabinete. Mismo texto y mensaje que las versiones 1 y 2.
+"""Versión 3 (8-12-2026): el libro en 3D (frente + lomo de la cubierta real) también en las imágenes fijas
+(sin sello de lacre: el responsable lo quitó de las imágenes el 8-12; el sello queda solo en los reels). Mismo texto y mensaje que las versiones 1 y 2.
 """
 from estilo import *  # noqa: F401,F403
 
@@ -18,7 +18,6 @@ def licantropos_v3():
     titulo_legible(img, (W / 2, 284), "que no termina de ser un animal", fuente("titulo", 58))
     libro_3d_en(img, R3 / "el-libro-de-los-licantropos_frente.jpg", R3 / "el-libro-de-los-licantropos_lomo.jpg",
                 (W / 2 + 10, 722), 680, angulo=-26)
-    sello_en(img, (W / 2 + 225, 1000), 130)
     parrafo(img, W / 2, 1104, "Trece textos, de Petronio a Saki.", fuente("texto_bold", 44), ancho_max=900)
     parrafo(img, W / 2, 1170, "Antes de la luna llena y de la bala de plata.", fuente("cursiva", 38),
             color=DORADO_CLARO, ancho_max=900)
@@ -36,7 +35,6 @@ def noche_difuntos_v3():
     titulo_legible(img, (W / 2, 288), "que no deberían abrirse", fuente("titulo", 70))
     libro_3d_en(img, R3 / "noche-de-difuntos_frente.jpg", R3 / "noche-de-difuntos_lomo.jpg",
                 (W / 2 + 12, 718), 660, angulo=-26)
-    sello_en(img, (W / 2 + 222, 985), 130)
     parrafo(img, W / 2, 1082, "De Hoffmann a Gilman, 1816-1893:\nel gran siglo del relato de fantasmas.",
             fuente("texto_bold", 40), ancho_max=940)
     rotulo(img, (W / 2, 1222), "Ya disponible", 22, color=CREMA, espaciado=6)

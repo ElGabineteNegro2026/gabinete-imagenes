@@ -126,3 +126,12 @@ Alt: Archivos Prohibidos, episodio VI. Título: El muchacho que decía ser lobo.
 ## Historia con enlace al episodio · PROGRAMADA (1-12, 21:00, Buffer 6b0f0cca32ecba1ae673eb86)
 Imagen: `2026-12-10_historia_podcast_ep06.jpg` (1080×1920; franja libre para la pegatina) · `metadata.instagram.link`: enlace del episodio en iVoox. Encuesta «¿Monstruo, loco o niño abandonado?»: Buffer no la pone; se añade a mano si se quiere.
 Alt: Archivos Prohibidos, episodio VI. Hombres lobo: los procesos reales. Portada de El libro de los licántropos. Pregunta: ¿Monstruo, loco o niño abandonado?
+
+---
+# Cambios del 8-12 (aprobados por el responsable)
+- **Vie 11 · REEL de El libro de los licántropos** (formato «Piezas rescatadas», serie «Expediente real»): `2026-12-11_reel_licantropos.mp4`, mismo texto que la imagen. Buffer 6b182fc4aafd46801814d6e1, portada del reel en el segundo 15. Bio: ficha de Licántropos.
+- **Lun 14 · imagen de El libro de los licántropos** (movida desde el viernes): ahora `2026-12-11_licantropos_v3.jpg` (libro en 3D), mismo texto. Buffer 6b11abe32e1af4351945a208. Bio: ficha de Licántropos.
+- **Dom 13 · Noche de difuntos**: imagen cambiada por `2026-12-13_noche_difuntos_v3.jpg`, mismo texto. Buffer 6b11b054ea6f57c61f2f60b1.
+- **Mar 15 · REEL de Lo que yace eternamente** («La primera línea»): `publicaciones/2026-12-14_semana/2026-12-14_reel_lovecraft.mp4`. Buffer 6b182fc55f257031037b3506. Bio: https://elgabinetenegro.com/tienda/lo-que-yace-eternamente/
+  Texto: «No hay en el mundo fortuna mayor, creo, que la incapacidad de la mente humana para relacionar entre sí todo lo que hay en ella.» / Así empieza «La llamada de Cthulhu»: con alguien que une piezas que nunca debió unir. Lo que yace eternamente reúne en un solo volumen los nueve textos de Lovecraft de Límite Abisal, de «Dagón» a La sombra sobre Innsmouth, ordenados según fueron escritos. También en tapa dura ilustrada. Enlace en la bio. / ¿Cuál es para ti la mejor primera línea del terror? Y mándaselo a quien todavía no ha leído a Lovecraft. / #lovecraft #lallamadadecthulhu #horrorcósmico #límiteabisal #primeralínea
+Todos los enlaces fijados al commit 3063140.

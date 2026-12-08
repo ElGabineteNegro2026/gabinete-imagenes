@@ -162,7 +162,7 @@ def libro(ruta, alto):
 
 
 # ------------------------------------------------------------ sonido
-def sonido(ruta, total, cortes, sr=48000):
+def sonido(ruta, total, cortes, sr=48000, sellos=()):
     n = int(total * sr)
     t = np.arange(n) / sr
     r = np.random.default_rng(1)
@@ -185,6 +185,12 @@ def sonido(ruta, total, cortes, sr=48000):
             continue
         sop = np.convolve(r.normal(0, 1, i - j0), np.ones(8) / 8, "same") * np.linspace(0, 1, i - j0) ** 2 * 0.18
         pista[j0:i] += sop
+    for c in sellos:  # el sello de lacre: golpe seco y corto, con chasquido
+        i = int(c * sr)
+        k = np.arange(min(n - i, int(0.6 * sr))) / sr
+        seco = np.sin(2 * np.pi * (70 + 60 * np.exp(-k * 30)) * k) * np.exp(-k * 9) * 0.7
+        seco += r.normal(0, 1, len(k)) * np.exp(-k * 60) * 0.25
+        pista[i:i + len(k)] += seco
     fade = np.minimum(1, np.minimum(t / 0.05, (total - t) / 1.6))
     pista = np.tanh(pista * fade * 1.2) * 0.85
     est = np.stack([pista, np.roll(pista, 240)], axis=1)  # pequeño ensanche estéreo
@@ -194,7 +200,7 @@ def sonido(ruta, total, cortes, sr=48000):
 
 
 # ------------------------------------------------------------ render
-def render(escenas, salida, fundido=0.45, portada_seg=None):
+def render(escenas, salida, fundido=0.45, portada_seg=None, sellos=()):
     """escenas: lista de (duración, función(img, t_local_segundos, seg_global) -> img RGBA 'base' ya pintada).
     Las escenas se encadenan con un fundido cruzado de `fundido` segundos."""
     salida.parent.mkdir(parents=True, exist_ok=True)
@@ -225,7 +231,9 @@ def render(escenas, salida, fundido=0.45, portada_seg=None):
         if portada_seg is not None and abs(seg - portada_seg) < 0.5 / FPS:
             img.convert("RGB").save(salida.with_suffix(".portada.jpg"), quality=94, subsampling=0)
     ff.stdin.close(); ff.wait()
-    sonido(wav, total, [0.0] + [inicios[k] + fundido * 0.5 for k in range(1, len(escenas))])
+    # sellos: (índice de escena, segundo local) -> segundo global
+    sonido(wav, total, [0.0] + [inicios[k] + fundido * 0.5 for k in range(1, len(escenas))],
+           sellos=[inicios[k] + s for k, s in sellos])
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(mudo), "-i", str(wav), "-map", "0:v", "-map", "1:a",
                     "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest",
                     "-movflags", "+faststart", str(salida)], check=True)
@@ -309,11 +317,216 @@ def reel_licantropos():
     return [(4.2, e1), (4.6, e2), (4.0, e3), (6.0, e4)]
 
 
+# ------------------------------------------------------------ libro en 3D (firma del Gabinete)
+def _coef_perspectiva(dst, src):
+    """Coeficientes de Image.PERSPECTIVE que llevan el cuadrilátero dst (salida) al src (entrada)."""
+    A, b = [], []
+    for (x, y), (u, v) in zip(dst, src):
+        A.append([x, y, 1, 0, 0, 0, -u * x, -u * y]); b.append(u)
+        A.append([0, 0, 0, x, y, 1, -v * x, -v * y]); b.append(v)
+    return np.linalg.solve(np.array(A, float), np.array(b, float))
+
+
+def _cara(textura, quad, tam, luz):
+    w, h = textura.size
+    c = _coef_perspectiva(quad, [(0, 0), (w, 0), (w, h), (0, h)])
+    im = textura.transform(tam, Image.PERSPECTIVE, tuple(c), Image.BICUBIC)
+    m = Image.new("L", tam, 0)
+    ImageDraw.Draw(m).polygon(quad, fill=255)
+    if luz != 1:
+        im = Image.eval(im.convert("RGB"), lambda v: int(min(255, v * luz))).convert("RGBA")
+    im.putalpha(m)
+    return im
+
+
+_TEX = {}
+
+
+def libro_3d(frente, lomo, angulo, alto=1100, grosor=None, ss=1.5):
+    """Tapa dura en 3D girando sobre su eje vertical. angulo < 0 enseña el lomo; > 0, el canto de las páginas.
+    frente y lomo: rutas a las caras (la del lomo sale de la cubierta completa de KDP). Devuelve RGBA recortada."""
+    clave = (str(frente), str(lomo), alto)
+    if clave not in _TEX:
+        F = Image.open(frente).convert("RGBA")
+        L = Image.open(lomo).convert("RGBA")
+        H = int(alto * ss); Wf = int(F.width * H / F.height)
+        F = F.resize((Wf, H), Image.LANCZOS)
+        D = grosor or int(L.width * H / L.height)
+        L = L.resize((D, H), Image.LANCZOS)
+        P = Image.new("RGBA", (D, H), (214, 202, 172, 255))  # canto de las páginas, con rayado
+        dp = ImageDraw.Draw(P)
+        for x in range(0, D, 3):
+            dp.line([(x, 0), (x, H)], fill=(178, 166, 138, 255))
+        _TEX[clave] = (F, L, P, Wf, H, D)
+    F, L, P, w, h, d = _TEX[clave]
+    th = math.radians(angulo)
+    foco = h * 3.2
+    lado = int(max(w, d) * 1.6 + h * 0.2)
+    tam = (lado, int(h * 1.25))
+    cx, cy = tam[0] / 2, tam[1] / 2
+
+    def proy(x, y, z):
+        xr = x * math.cos(th) + z * math.sin(th)
+        zr = -x * math.sin(th) + z * math.cos(th)
+        s = foco / (foco + zr)
+        return (cx + xr * s, cy + y * s), zr
+
+    def esquinas(pts):
+        return [proy(*p)[0] for p in pts]
+
+    hy = h / 2
+    caras = []
+    # frente (z = -d/2), normal (0,0,-1)
+    caras.append((F, esquinas([(-w / 2, -hy, -d / 2), (w / 2, -hy, -d / 2), (w / 2, hy, -d / 2), (-w / 2, hy, -d / 2)]),
+                  -math.cos(th), 1.0))
+    # lomo (x = -w/2), normal (-1,0,0) -> z' = sin(th)
+    caras.append((L, esquinas([(-w / 2, -hy, d / 2), (-w / 2, -hy, -d / 2), (-w / 2, hy, -d / 2), (-w / 2, hy, d / 2)]),
+                  math.sin(th), 0.78))
+    # canto de páginas (x = +w/2), normal (1,0,0) -> z' = -sin(th)
+    caras.append((P, esquinas([(w / 2, -hy, -d / 2), (w / 2, -hy, d / 2), (w / 2, hy, d / 2), (w / 2, hy, -d / 2)]),
+                  -math.sin(th), 0.9))
+    out = Image.new("RGBA", tam, (0, 0, 0, 0))
+    # sombra en el suelo
+    sombra = Image.new("L", tam, 0)
+    ImageDraw.Draw(sombra).ellipse([cx - w * 0.55, cy + hy * 0.93, cx + w * 0.55, cy + hy * 1.07], fill=190)
+    sombra = sombra.filter(ImageFilter.GaussianBlur(h * 0.03))
+    capa = Image.new("RGBA", tam, (0, 0, 0, 255)); capa.putalpha(sombra)
+    out.alpha_composite(capa)
+    for tex, quad, nz, base in sorted(caras, key=lambda c: c[2], reverse=True):
+        if nz >= -0.02:   # de espaldas a la cámara
+            continue
+        luz = base * (0.82 + 0.18 * min(1, -nz))
+        out.alpha_composite(_cara(tex, [(x, y) for x, y in quad], tam, luz))
+    # brillo que barre la tapa según el giro
+    fq = caras[0][1]
+    if caras[0][2] < 0:
+        m = Image.new("L", tam, 0)
+        ImageDraw.Draw(m).polygon(fq, fill=255)
+        xs = np.arange(tam[0], dtype=np.float32)[None, :]
+        centro = cx + (angulo / 40) * w * 0.9
+        banda = np.exp(-((xs - centro) / (w * 0.22)) ** 2) * 34
+        brillo = Image.fromarray(np.repeat(banda, tam[1], 0).astype(np.uint8), "L")
+        brillo = Image.fromarray(np.minimum(np.asarray(brillo), np.asarray(m)).astype(np.uint8))
+        luzc = Image.new("RGBA", tam, (255, 240, 210, 0)); luzc.putalpha(brillo)
+        out.alpha_composite(luzc)
+    out = out.crop(out.getbbox())
+    return out.resize((int(out.width / ss), int(out.height / ss)), Image.LANCZOS)
+
+
+def sello_lacre(diam=200):
+    """Sello de lacre con el monograma: la firma de cierre de cada reel («Rescatamos piezas»)."""
+    s = diam * 2
+    r = np.random.default_rng(4)
+    yy, xx = np.mgrid[0:s, 0:s].astype(np.float32)
+    ang = np.arctan2(yy - s / 2, xx - s / 2)
+    rad = np.hypot(xx - s / 2, yy - s / 2)
+    borde = s * 0.45 + s * 0.018 * np.sin(ang * 7 + 1) + s * 0.01 * np.sin(ang * 13)
+    a = np.clip((borde - rad) / 3, 0, 1)
+    rel = np.clip(1 - rad / borde, 0, 1)
+    base = np.stack([96 + 70 * rel, 14 + 16 * rel, 16 + 14 * rel], -1)
+    anillo = np.exp(-((rad - s * 0.33) / (s * 0.012)) ** 2)[..., None] * 40
+    base = base - anillo + r.normal(0, 3, (s, s, 1))
+    img = Image.fromarray(np.clip(np.concatenate([base, a[..., None] * 255], -1), 0, 255).astype(np.uint8), "RGBA")
+    mono = Image.open(MARCA / "monograma.png").convert("RGBA").resize((int(s * 0.46),) * 2, Image.LANCZOS)
+    alfa = mono.getchannel("A")
+    oro = Image.new("RGBA", mono.size, DORADO_CLARO + (255,)); oro.putalpha(alfa.point(lambda v: int(v * 0.85)))
+    sombra = Image.new("RGBA", mono.size, (40, 0, 0, 255)); sombra.putalpha(alfa.point(lambda v: int(v * 0.7)))
+    o = (s - mono.width) // 2
+    img.alpha_composite(sombra, (o + 3, o + 4)); img.alpha_composite(oro, (o, o))
+    sh = Image.new("RGBA", (s + 40, s + 40), (0, 0, 0, 0))
+    sm = Image.new("L", sh.size, 0); sm.paste(img.getchannel("A"), (26, 30))
+    sh.putalpha(sm.filter(ImageFilter.GaussianBlur(10)).point(lambda v: int(v * 0.7)))
+    sh.alpha_composite(img, (20, 20))
+    return sh.resize((diam + 20, diam + 20), Image.LANCZOS)
+
+
+def estampar(img, sello, cx, cy, tl):
+    """El sello cae (escala 1.7 -> 1) en 0,18 s y se asienta. tl: segundos desde el golpe (puede ser < 0)."""
+    if tl < -0.18:
+        return
+    p = sale((tl + 0.18) / 0.18)
+    esc = 1.7 - 0.7 * p
+    s = sello.resize((int(sello.width * esc), int(sello.height * esc)), Image.BICUBIC)
+    if p < 1:
+        s.putalpha(s.getchannel("A").point(lambda v: int(v * p)))
+    img.alpha_composite(s, (int(cx - s.width / 2), int(cy - s.height / 2)))
+
+
+def cierre_gabinete(fondo, frente, lomo, titulo, linea1, linea2, alto_libro=1000, y_libro=900, dur=6.0, t_sello=2.3):
+    """Cierre común de todos los reels: el libro en 3D gira hasta quedar de frente (enseña el lomo de paso),
+    cae el sello de lacre y aparecen título, colección y llamada. Devuelve la función de escena."""
+    sello = sello_lacre(190)
+    l_t = capa_lineas([(titulo, fuente("titulo", 84 if len(titulo) < 24 else 70), "oro", 0)], 250)
+    l_b = capa_lineas([(linea1, fuente("rotulo", 34), DORADO_CLARO, 70), (linea2, fuente("cursiva", 56), CREMA, 0)], 1560)
+
+    def e(tl, seg):
+        img = base_rgba(acabar(encuadre(fondo, tl / dur, 1.0, 1.08), seg, int(seg * FPS)))
+        estilo.halo(img, (VW / 2, y_libro), 720, fuerza=0.15 + 0.03 * math.sin(seg * 6.1))
+        g = sale(tl / 3.0)
+        ang = -50 + 44 * g + 2.0 * math.sin(tl * 1.3) * g   # de -38º (lomo) a -6º, con un leve balanceo
+        lib = libro_3d(frente, lomo, ang, alto=alto_libro)
+        a = suave(tl / 0.4)
+        if a < 1:
+            lib.putalpha(lib.getchannel("A").point(lambda v: int(v * a)))
+        img.alpha_composite(lib, (int(VW / 2 - lib.width / 2), int(y_libro - lib.height / 2 + 50 * (1 - g))))
+        marco_v(img)
+        revelar(img, l_t, tl - 0.6)
+        estampar(img, sello, VW / 2 + alto_libro * 0.30, y_libro + alto_libro * 0.42, tl - t_sello)
+        revelar(img, l_b, tl - 1.3, retardo=0.3)
+        logo_v(img, alfa=suave((tl - 2.8) / 0.5))
+        return img
+    return e
+
+
+# ------------------------------------------------------------ reel: Lo que yace eternamente · formato «La primera línea»
+def reel_lovecraft():
+    R3 = RECURSOS / "3d"
+    martin = preparar_arte(R3 / "martin_satan_despierta_1825.jpg", 1300, 2300, caja=(200, 230, 1770, 2280), oscuridad=0.12)
+    lev = preparar_arte(R3 / "dore_destruccion_leviatan_1865.png", 1300, 2300, oscuridad=0.32)
+    lev_fondo = preparar_arte(R3 / "dore_destruccion_leviatan_1865.png", 1300, 2300, oscuridad=0.72, desenfoque=16)
+    R = fuente("rotulo", 34); Q = fuente("titulo", 74); C = fuente("cursiva", 54)
+    cab = capa_lineas([("La primera línea", R, DORADO_CLARO, 0)], 230)
+    l1 = capa_lineas([("«No hay en el mundo", Q, "oro", 98), ("fortuna mayor, creo,", Q, "oro", 98),
+                      ("que la incapacidad", Q, "oro", 98), ("de la mente humana", Q, "oro", 98),
+                      ("para relacionar entre sí", Q, "oro", 98), ("todo lo que hay en ella.»", Q, "oro", 0)], 600)
+    l2 = capa_lineas([("Vivimos en una isla", Q, "oro", 98), ("de plácida ignorancia,", Q, "oro", 120),
+                      ("rodeados por los negros", C, CREMA, 72), ("mares de lo infinito.", C, CREMA, 0)], 1180)
+    l3 = capa_lineas([("H. P. Lovecraft", fuente("titulo", 92), "oro", 110),
+                      ("«La llamada de Cthulhu»", C, CREMA, 0)], 880)
+
+    def e1(tl, seg):  # gancho: la frase ya está empezando en el fotograma 0
+        img = base_rgba(acabar(encuadre(martin, tl / 5.4, 1.0, 1.12, (0.5, 0.35), (0.5, 0.55)), seg, int(seg * FPS)))
+        marco_v(img)
+        img.alpha_composite(cab[0])
+        revelar(img, l1, tl + 0.5, retardo=0.42, dur=0.55)
+        return img
+
+    def e2(tl, seg):
+        img = base_rgba(acabar(encuadre(lev, tl / 4.4, 1.2, 1.35, (0.5, 0.22), (0.6, 0.62)), seg, int(seg * FPS)))
+        marco_v(img)
+        revelar(img, l2, tl - 0.2, retardo=0.35)
+        return img
+
+    def e3(tl, seg):
+        img = base_rgba(acabar(encuadre(lev_fondo, tl / 2.6, 1.0, 1.05), seg, int(seg * FPS)))
+        marco_v(img)
+        revelar(img, l3, tl - 0.2, retardo=0.4)
+        return img
+
+    e4 = cierre_gabinete(lev_fondo, R3 / "lo-que-yace-eternamente_frente.jpg", R3 / "lo-que-yace-eternamente_lomo.jpg",
+                         "Lo que yace eternamente", "Límite Abisal  ·  Tapa dura ilustrada",
+                         "Nueve textos. Enlace en la bio.")
+    return [(5.4, e1), (4.4, e2), (2.6, e3), (6.4, e4)], [(3, 2.3)]
+
+
 REELS = {
     "licantropos": (reel_licantropos, "publicaciones/2026-12-07_semana/2026-12-11_reel_licantropos.mp4", 15.0),
+    "lovecraft": (reel_lovecraft, "publicaciones/2026-12-14_semana/2026-12-14_reel_lovecraft.mp4", 16.5),
 }
 
 if __name__ == "__main__":
     for nombre in sys.argv[1:] or REELS:
         f, ruta, port = REELS[nombre]
-        render(f(), RAIZ / ruta, portada_seg=port)
+        r = f()
+        escenas, sellos = r if isinstance(r, tuple) else (r, ())
+        render(escenas, RAIZ / ruta, portada_seg=port, sellos=sellos)

@@ -396,9 +396,51 @@ def reel_lovecraft():
     return [(5.4, e1), (4.4, e2), (2.6, e3), (6.4, e4)], [(3, 2.3)]
 
 
+# ------------------------------------------------------------ reel: El hombre de arena · serie «Si te gustó…» (14-12-2026)
+def reel_hoffmann():
+    tapa = RECURSOS / "hoffmann.jpg"
+    caja = (231, 965, 1188, 1600)  # solo la ilustración de la portada (sin título, subtítulo ni autor)
+    arte = preparar_arte(tapa, 1300, 2300, caja=caja, oscuridad=0.28)
+    arte_ojos = preparar_arte(tapa, 1300, 2300, caja=(330, 965, 1080, 1320), oscuridad=0.3)
+    fondo = preparar_arte(tapa, 1300, 2300, caja=caja, oscuridad=0.72, desenfoque=16)
+    R = fuente("rotulo", 34); T = fuente("titulo", 92); T2 = fuente("titulo", 76); C = fuente("cursiva", 56)
+    cab = capa_lineas([("Si te gustó El cascanueces…", R, DORADO_CLARO, 0)], 230)
+    l1 = capa_lineas([("Cada diciembre", T, "oro", 110), ("vuelve El cascanueces.", T2, "oro", 120),
+                      ("Su autor guardaba", C, CREMA, 72), ("otra historia.", C, CREMA, 0)], 1250)
+    l2 = capa_lineas([("1816. E. T. A. Hoffmann", T2, "oro", 98), ("publica un cuento de Navidad.", C, CREMA, 120),
+                      ("Ese mismo año,", T2, "oro", 98), ("El hombre de arena:", T2, "oro", 98),
+                      ("ojos, autómatas, locura.", C, CREMA, 0)], 1180)
+    l3 = capa_lineas([("En 1919, Freud", T, "oro", 112), ("lo eligió para explicar", T2, "oro", 98),
+                      ("lo siniestro.", T2, "oro", 0)], 820)
+
+    def e1(tl, seg):  # gancho: los ojos de la portada, la frase ya en pantalla
+        img = base_rgba(acabar(encuadre(arte_ojos, tl / 5.0, 1.0, 1.1, (0.5, 0.45), (0.5, 0.5)), seg, int(seg * FPS)))
+        marco_v(img)
+        img.alpha_composite(cab[0])
+        revelar(img, l1, tl + 0.6, retardo=0.4)
+        return img
+
+    def e2(tl, seg):  # la muñeca y la figura: la cámara recorre la ilustración
+        img = base_rgba(acabar(encuadre(arte, tl / 5.2, 1.05, 1.2, (0.25, 0.55), (0.6, 0.45)), seg, int(seg * FPS)))
+        marco_v(img)
+        revelar(img, l2, tl - 0.2, retardo=0.38)
+        return img
+
+    def e3(tl, seg):
+        img = base_rgba(acabar(encuadre(fondo, tl / 3.4, 1.0, 1.06), seg, int(seg * FPS)))
+        marco_v(img)
+        revelar(img, l3, tl - 0.2, retardo=0.38)
+        return img
+
+    e4 = cierre_gabinete(fondo, tapa, None, "El hombre de arena", "Cámara Sellada  ·  Vol. VII",
+                         "Cinco relatos. Enlace en la bio.")
+    return [(5.0, e1), (5.2, e2), (3.4, e3), (6.4, e4)], [(3, 2.3)]
+
+
 REELS = {
     "licantropos": (reel_licantropos, "publicaciones/2026-12-07_semana/2026-12-11_reel_licantropos.mp4", 15.0),
     "lovecraft": (reel_lovecraft, "publicaciones/2026-12-14_semana/2026-12-14_reel_lovecraft.mp4", 16.5),
+    "hoffmann": (reel_hoffmann, "publicaciones/2026-12-14_semana/2026-12-17_reel_hoffmann.mp4", 17.8),
 }
 
 if __name__ == "__main__":

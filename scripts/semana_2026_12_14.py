@@ -94,12 +94,36 @@ def huesped():
     return acabado(img, semilla=43)
 
 
+def momias():
+    R3 = RECURSOS / "3d"
+    fr, lo = R3 / "el-libro-de-las-momias_frente.jpg", R3 / "el-libro-de-las-momias_lomo.jpg"
+    img = fondo_ilustrado(fr, caja=(100, 540, 860, 1250), foco=(0.5, 0.5), oscuridad=0.62, desenfoque=3,
+                          color=True, arriba=0.8, abajo=0.85)
+    halo(img, (330, 720), 460, fuerza=0.18)
+    marco(img)
+    rotulo(img, (W / 2, 112), "Archivo Arcano  ·  Vol. VI  ·  Tapa dura", 22, color=DORADO_CLARO)
+    titulo_legible(img, (W / 2, 200), "Antes de Tutankamón", fuente("titulo", 84))
+    titulo_legible(img, (W / 2, 290), "ya había maldiciones", fuente("titulo", 80))
+    libro_3d_en(img, fr, lo, (318, 740), 600, angulo=-24)
+    velo_columna(img, [560, 450, 1020, 980])
+    rotulo(img, (590, 490), "De Heródoto a Lovecraft", 24, color=DORADO, anchor="lm", espaciado=3)
+    lista_rombos(img, 600, 545, ["Heródoto y el arte de embalsamar", "Louisa May Alcott, la de Mujercitas, en 1869",
+                                 "Poe, Gautier, Conan Doyle y Rider Haggard", "Lovecraft, escribiendo para Houdini"],
+                 fuente("texto_bold", 34))
+    parrafo(img, W / 2, 1110, "Una lámina para cada texto. Ya disponible.", fuente("cursiva", 40), color=DORADO_CLARO,
+            ancho_max=900)
+    logo_pie(img, y=1266, ancho=210)
+    return acabado(img, semilla=44)
+
+
 if __name__ == "__main__":
     import sys
-    que = sys.argv[1:] or ["lupin", "canterville", "huesped"]
+    que = sys.argv[1:] or ["lupin", "canterville", "huesped", "momias"]
     if "lupin" in que:
         guardar_hq(lupin(), SALIDA / "2026-12-16_lupin_orden.jpg")
     if "canterville" in que:
         guardar_hq(canterville(), SALIDA / "2026-12-19_canterville.jpg")
     if "huesped" in que:
         guardar_hq(huesped(), SALIDA / "2026-12-20_huesped_dracula.jpg")
+    if "momias" in que:
+        guardar_hq(momias(), SALIDA / "2026-12-18_momias.jpg")

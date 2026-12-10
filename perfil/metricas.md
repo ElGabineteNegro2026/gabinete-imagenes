@@ -68,3 +68,20 @@ Lectura: los tres contenidos más vistos del mes son reels, aunque los reels sol
 | Pregunta cerrada | comentarios con «¿el ladrón o el cielo?», «una palabra basta» frente a preguntas abiertas | Buffer | pendiente |
 | Gancho conocido | Drácula/Lovecraft frente a autores menos conocidos (Hodgson, Bécquer, Pardo Bazán) | Buffer | primeros datos a favor: Drácula/Makt y Lovecraft, 3 reacciones cada una; Horla y Renard, 1 |
 | Carrusel guardable | guardados de la guía de regalos del 9-12 frente a la media (≈0) | Buffer | pendiente; los guardados ya suben (4 en la semana del 26-11 al 3-12, frente a 1) |
+
+
+## Por publicación (datos a 10-12, Buffer; semana del 3 al 10-12)
+Agregado del canal (3-10 dic): 7 publicaciones, **148 cuentas alcanzadas** (meta: 150), 193 vistas, 16 reacciones, **0 comentarios**, 2 guardados, 1 envío, 0 seguidores nuevos (según Buffer).
+
+| Fecha | Publicación | Formato | Vistas | Alcance | Reacciones | Notas |
+|---|---|---|---|---|---|---|
+| 3-12 | 813 y El peligro azul | carrusel 3 | 20 | 11 | 1 | |
+| 4-12 | El peligro azul | **reel** | 38 | 34 | 1 | 6,1 s de media vista |
+| 5-12 | Lo que yace eternamente (verso) | imagen | 9 | 7 | 0 | nadie completó el verso |
+| 6-12 | Bécquer y Pardo Bazán | imagen | 5 | 5 | 0 | la peor de la semana |
+| 7-12 | Archivo Arcano para regalar | **reel** | **99** | **78** | **8** | 2 guardados, 1 envío: récord de la cuenta |
+| 8-12 | Carmilla | imagen | 13 | 8 | 3 | 50 % de interacción |
+| 9-12 | Guía de regalos | carrusel 5 | 9 | 5 | 3 | solo 1 día de datos |
+
+Lectura: los reels alcanzan de 4 a 10 veces más que las imágenes (78 y 34 frente a 5-11). Las preguntas siguen sin dar comentarios.
+Cambios para la semana del 14: dos reels (Lovecraft el 15 y Hoffmann el 17, nueva serie «Si te gustó…»), y cierres que piden enviar el reel, no solo comentar.

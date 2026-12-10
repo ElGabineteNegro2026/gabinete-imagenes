@@ -76,3 +76,21 @@ Así empieza «El huésped de Drácula», que se publicó en 1914, dos años des
 #bramstoker #drácula #elhuéspeddedrácula #terrorgótico #cámarasellada
 
 Alt: Cámara Sellada, vol. XVII, próximamente. Título: ¿El capítulo que Stoker arrancó de Drácula? El libro El huésped de Drácula, de Bram Stoker, visto en tres dimensiones sobre su ilustración desenfocada: un hombre con chistera ante un mausoleo en un cementerio nevado. Debajo: Noche de Walpurgis, cerca de Múnich. Una tumba en la nieve, atravesada por una estaca. Seis relatos de Bram Stoker, más allá del conde.
+
+## Viernes 18 · El libro de las momias, ya a la venta · CONSULTA (lanzamiento no aprobado aún en redes)
+Imagen: `2026-12-18_momias.jpg`. Pendiente de aprobación; no programada. Publicado en Amazon el 9-12 (tapa dura B0HV9BKNDH, ebook B0HV95VDJC; repositorio editorial, `proyectos/el-libro-de-las-momias/estado.md`). Aún sin ficha en la tienda.
+
+Texto:
+Antes de Tutankamón, ya había maldiciones.
+
+En 1869, Louisa May Alcott, la autora de Mujercitas, publicó «Lost in a Pyramid», una de las primeras historias de la maldición de la momia, más de medio siglo antes de que Howard Carter abriera la tumba del faraón niño. El libro de las momias reúne ese relato con Heródoto explicando cómo se embalsamaba, Poe, Gautier, Conan Doyle, Rider Haggard y el relato que Lovecraft escribió para Houdini bajo la Gran Pirámide.
+
+Archivo Arcano, volumen VI: tapa dura, nueva traducción de El Gabinete Negro y una lámina para cada texto. Ya disponible: enlace en la bio.
+
+¿Momia o vampiro: a quién prefieres encontrarte de noche?
+
+#momias #antiguoegipto #archivoarcano #terrorgótico #regalosdenavidad
+
+Alt: Archivo Arcano, vol. VI, tapa dura. Título: Antes de Tutankamón ya había maldiciones. El libro de las momias, visto en tres dimensiones con su lomo; en la portada, un explorador con una antorcha ante una momia que se alza de su sarcófago. A la derecha, De Heródoto a Lovecraft: Heródoto y el arte de embalsamar; Louisa May Alcott, la de Mujercitas, en 1869; Poe, Gautier, Conan Doyle y Rider Haggard; Lovecraft, escribiendo para Houdini. Debajo: Una lámina para cada texto. Ya disponible.
+
+Enlace en la bio: https://www.amazon.es/dp/B0HV9BKNDH (hasta que tenga ficha en la tienda).

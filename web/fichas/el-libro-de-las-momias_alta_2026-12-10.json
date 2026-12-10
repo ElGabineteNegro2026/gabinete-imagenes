@@ -1,0 +1,40 @@
+{
+ "name": "El libro de las momias: Relatos de momias y maldiciones del antiguo Egipto, de Poe a Lovecraft",
+ "slug": "el-libro-de-las-momias",
+ "type": "external",
+ "status": "publish",
+ "regular_price": "24.95",
+ "external_url": "https://www.amazon.es/dp/B0HV9BKNDH",
+ "button_text": "Tapa dura | 24,95€",
+ "categories": [
+  {
+   "id": 24
+  }
+ ],
+ "short_description": "<p>Un joven que devuelve la vida a Keops con una pila galvánica. Un conde egipcio que, despertado por una descarga eléctrica, se burla de la vanidad de los modernos. Un egipcio inmortal que vaga por el Louvre en busca de su amada. Un estudiante de Oxford que guarda en su cuarto algo que sale de noche por los caminos.</p>\n<p><strong><em>El libro de las momias</em></strong> reúne doce textos, de Heródoto a Lovecraft, sobre el antiguo Egipto, sus tumbas y sus maldiciones: los documentos que describen el arte de embalsamar, las primeras resurrecciones y los cuentos de Poe, Louisa May Alcott, Gautier, Conan Doyle, Rider Haggard y Lovecraft.</p>\n<p>Tapa dura, una lámina para cada texto, prólogo y apéndice. Nueva traducción de El Gabinete Negro.</p>\n<p>&nbsp;</p>\n<p><a href=\"https://www.amazon.es/dp/B0HV95VDJC\" class=\"su-button su-button-style-ghost\" style=\"color:#ffcea5;background-color:#ffc89a;border-color:#cca07c;border-radius:0px\" target=\"_blank\" rel=\"noopener noreferrer\"><span style=\"color:#ffcea5;padding:0px 24px;font-size:18px;line-height:36px;border-color:#ffd9b9;border-radius:0px\"> eBook | 5,99€</span></a></p>\n",
+ "description": "<p><strong>Los muertos de Egipto fueron preparados para la eternidad. Alguien tenía que despertarlos.</strong></p>\n<p>Un joven que devuelve la vida a Keops con una pila galvánica. Un conde egipcio que, despertado por una descarga eléctrica, se burla de la vanidad de los modernos. Una tumba intacta que nadie había abierto en tres mil años. Unas semillas robadas a una momia que traen consigo una maldición. Un egipcio inmortal que vaga por el Louvre en busca de su amada. Un estudiante de Oxford que guarda en su cuarto algo que sale de noche por los caminos.</p>\n<p><strong><em>El libro de las momias</em></strong> es una antología de relatos clásicos de momias: doce textos, de Heródoto a Lovecraft, que reúnen un siglo de imaginación sobre el antiguo Egipto, sus tumbas y sus maldiciones, en nueva traducción de El Gabinete Negro.</p>\n<p><strong>Este volumen incluye:</strong> Heródoto y fray Alonso de Espinosa, «Documentos del archivo» (el embalsamamiento egipcio y las momias guanches de Tenerife) · Jane Webb Loudon, «La momia» (1827) · Edgar Allan Poe, «Conversación con una momia» · Théophile Gautier, «La tumba intacta», prólogo de <em>La novela de la momia</em> · Louisa May Alcott, «Perdidos en una pirámide, o la maldición de la momia» · Grant Allen, «Mi Nochevieja entre las momias» · Arthur Conan Doyle, «El anillo de Thoth» y «Lote n.º 249» · E. y H. Heron, «La historia de Baelbrow» · H. Rider Haggard, «Smith y los faraones» · H. P. Lovecraft y Harry Houdini, «Bajo las pirámides».</p>\n<p>Este sexto volumen de <strong>Archivo Arcano</strong> se presenta en <strong>tapa dura</strong>, con doce láminas (grabados de la <em>Description de l'Égypte</em>, litografías de David Roberts e ilustraciones originales de los relatos), un prólogo sobre la momia en la imaginación europea, de la <em>mumia</em> de las boticas a Tutankamón, y un apéndice con cronología y notas sobre cada texto.</p>\n<p><strong>Ficha:</strong> Colección Archivo Arcano, vol. VI · 290 páginas · 15,24 × 22,86 cm · tapa dura, papel crema · 12 láminas · Traducción: El Gabinete Negro.</p>",
+ "images": [
+  {
+   "src": "https://raw.githubusercontent.com/ElGabineteNegro2026/gabinete-imagenes/7ecd898f4ff9999cd04feea79e831eabe8479025/recursos/novedades/el-libro-de-las-momias_portada.jpg",
+   "alt": "Portada de El libro de las momias, Archivo Arcano VI: un explorador con una antorcha ante una momia que se alza de su sarcófago en una tumba egipcia."
+  },
+  {
+   "src": "https://raw.githubusercontent.com/ElGabineteNegro2026/gabinete-imagenes/7ecd898f4ff9999cd04feea79e831eabe8479025/recursos/novedades/el-libro-de-las-momias_lamina_gran-piramide.jpg",
+   "alt": "F.-C. Cécile, La Gran Pirámide al amanecer, grabado para la Description de l'Égypte, 1809. Una de las láminas del libro."
+  },
+  {
+   "src": "https://raw.githubusercontent.com/ElGabineteNegro2026/gabinete-imagenes/7ecd898f4ff9999cd04feea79e831eabe8479025/recursos/novedades/el-libro-de-las-momias_lamina_roberts.jpg",
+   "alt": "David Roberts, El Nilo, con las pirámides de Dahshur y Saqqara al fondo, litografía, 1846. Una de las láminas del libro."
+  }
+ ],
+ "meta_data": [
+  {
+   "key": "_yoast_wpseo_metadesc",
+   "value": "Doce relatos clásicos de momias y maldiciones del antiguo Egipto, de Heródoto a Lovecraft, con una lámina para cada texto. Archivo Arcano VI, tapa dura."
+  },
+  {
+   "key": "_yoast_wpseo_focuskw",
+   "value": "relatos de momias"
+  }
+ ]
+}

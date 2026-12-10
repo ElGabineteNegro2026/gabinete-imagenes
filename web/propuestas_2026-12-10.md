@@ -1,11 +1,13 @@
 # Contenidos web · propuestas del 10-12-2026 (nada publicado)
 
-## 1. Página de Archivo Arcano: enlace equivocado (revisar_web.py, 10-12)
+## 1. Página de Archivo Arcano: enlace equivocado (revisar_web.py, 10-12) · PARA HACER A MANO
+Pasos en Elementor: Páginas → «Colección Archivo Arcano» → Editar con Elementor → bloque de *El libro de los licántropos* → botón «Comprar en Amazon · Tapa dura» → Enlace: cambiar `https://www.amazon.es/dp/B0HV9BKNDH` por `https://www.amazon.es/dp/B0HTFB3YCF` → Actualizar. El botón de *El libro de las momias* debe quedarse con B0HV9BKNDH. Si se quiere, el título o la portada de Momias en esa página pueden enlazar ya a la ficha https://elgabinetenegro.com/tienda/el-libro-de-las-momias/. De paso, unificar «10 textos» → «12 textos» en el bloque de Momias.
+
 - El botón «Comprar en Amazon · Tapa dura» de **El libro de los licántropos** apunta a `https://www.amazon.es/dp/B0HV9BKNDH`, que es la tapa dura de **El libro de las momias** (repositorio editorial). Debe ser `https://www.amazon.es/dp/B0HTFB3YCF` (la misma que la ficha 1349 de la tienda).
 - El bloque de **El libro de las momias** sí debe llevar B0HV9BKNDH: ya está a la venta desde el 9-12.
 - Pendiente de antes: enlaces `amzn.to` de Kipling, Chambers y Poe en Límite Abisal, y B0HN2PTQ1T en Archivo Lupin (comprobar que es la tapa blanda de *Contra Herlock Sholmès*).
 
-## 2. Ficha de tienda para El libro de las momias (WooCommerce; necesita aprobación)
+## 2. Ficha de tienda para El libro de las momias · HECHA el 10-12 (id 1402, publicada)
 Nombre: El libro de las momias: Relatos de momias y maldiciones del antiguo Egipto, de Poe a Lovecraft
 Categoría: Colección Archivo Arcano · Precio: 24,95 € (tapa dura) · Enlace: amazon.es/dp/B0HV9BKNDH
 Descripción breve:

@@ -48,3 +48,14 @@ Hecho en cada ficha: producto externo, botón «Tapa blanda | precio», descripc
 ## 1-12-2026 (tarde)
 - **1349 El libro de los licántropos**: **publicada** por indicación del responsable. Falta el ASIN del ebook (5,99 €).
 - **1342 Lo que yace eternamente**: añadido el botón «Tapa dura | 29,95€» (B0HTFDNL52, precio aprobado según `gabinete-editorial/proyectos/lo-que-yace-eternamente/estado.md`), una línea sobre la tapa dura ilustrada en la descripción corta y su ficha técnica (548 páginas, una lámina por texto) en la larga. El botón principal sigue siendo la tapa blanda.
+
+## 10-12-2026: alta de El libro de las momias (encargo del responsable)
+| ID | Producto | Colección | Precio | Estado | Falta |
+|---|---|---|---|---|---|
+| 1402 | El libro de las momias: Relatos de momias y maldiciones del antiguo Egipto, de Poe a Lovecraft | Archivo Arcano VI | 24,95 € | **publicada** (10-12-2026): https://elgabinetenegro.com/tienda/el-libro-de-las-momias/ | — |
+
+- Producto externo; botón «Tapa dura | 24,95€» → amazon.es/dp/B0HV9BKNDH; botón «eBook | 5,99€» → amazon.es/dp/B0HV95VDJC (precio del ebook aprobado según `gabinete-editorial/proyectos/el-libro-de-las-momias/estado.md`). Sin audiolibro.
+- Descripción larga y corta a partir de la ficha KDP del Editor Jefe (doce textos, 290 páginas, 12 láminas), meta descripción y frase clave de Yoast, portada y dos láminas de dominio público (Cécile, 1809; David Roberts, 1846) con texto alternativo. No se atribuye la cubierta a ningún artista. Copia de lo enviado: `web/fichas/el-libro-de-las-momias_alta_2026-12-10.json`.
+
+## 10-12-2026: botón de Licántropos en la página de Archivo Arcano
+- No se puede corregir desde aquí: la página (id 1115) es de Elementor y la API de WordPress responde 401 (la clave de WooCommerce solo vale para la tienda). Lo tiene que hacer el responsable a mano (instrucciones en `web/propuestas_2026-12-10.md`).

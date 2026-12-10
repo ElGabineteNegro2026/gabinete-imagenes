@@ -96,4 +96,4 @@ Archivo Arcano, volumen VI: tapa dura, nueva traducción de El Gabinete Negro y 
 
 Alt: Archivo Arcano, vol. VI, tapa dura. Título: Antes de Tutankamón ya había maldiciones. El libro de las momias, visto en tres dimensiones con su lomo; en la portada, un explorador con una antorcha ante una momia que se alza de su sarcófago. A la derecha, De Heródoto a Lovecraft: Heródoto y el arte de embalsamar; Louisa May Alcott, la de Mujercitas, en 1869; Poe, Gautier, Conan Doyle y Rider Haggard; Lovecraft, escribiendo para Houdini. Debajo: Una lámina para cada texto. Ya disponible.
 
-Enlace en la bio: https://www.amazon.es/dp/B0HV9BKNDH (hasta que tenga ficha en la tienda).
+Enlace en la bio: https://elgabinetenegro.com/tienda/el-libro-de-las-momias/ (ficha 1402, publicada el 10-12).

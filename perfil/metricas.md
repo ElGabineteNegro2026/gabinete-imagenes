@@ -85,3 +85,25 @@ Agregado del canal (3-10 dic): 7 publicaciones, **148 cuentas alcanzadas** (meta
 
 Lectura: los reels alcanzan de 4 a 10 veces más que las imágenes (78 y 34 frente a 5-11). Las preguntas siguen sin dar comentarios.
 Cambios para la semana del 14: dos reels (Lovecraft el 15 y Hoffmann el 17, nueva serie «Si te gustó…»), y cierres que piden enviar el reel, no solo comentar.
+
+
+## Panel profesional de Instagram (capturas del responsable, 10-12-2026; últimos 30 días)
+| Dato | 8-12 | **10-12** | Cambio |
+|---|---|---|---|
+| Seguidores totales | 40 | **46** | +6 |
+| Visualizaciones | 567 | **688** (53,1 % seguidores, 46,9 % no seguidores) | +121 |
+| Espectadores (cuentas) | 112 | **183** | +71 |
+| Por tipo (todo) | publicaciones 71,2 %, reels 21,6 %, historias 7,3 % | publicaciones 60,8 %, **reels 33,3 %**, historias 5,9 % | los reels suben 12 puntos |
+| Por tipo (solo no seguidores) | — | **reels 57,0 %**, publicaciones 41,7 %, historias 1,3 % | |
+| Por tipo (solo seguidores) | — | publicaciones 79,4 %, reels 10,3 %, historias 10,3 % | |
+| Interacciones | 52, de 14 cuentas | **62, de 18 cuentas** (62,9 % seguidores); publicaciones 69,4 %, reels 30,6 % | +10 |
+| Visitas al perfil | 75 | **88** | +13 |
+| Toques en el enlace externo | 4 | **4** | **0** |
+
+Más vistas: reel «Un regalo que se guarda» (7-12, 97), reel «Cuatro piezas para quien lee de noche» (1-12, 54), reel de El peligro azul (4-12, 38), carrusel «Cuatro salas» (16-11, 33) y «Sus cuatro maestros» (28-11, 26).
+Más interacciones: reel del 7-12 (11), reel del 1-12 (5), Carmilla (8-12, 4), «El expediente Drácula» (22-11, 4) y la guía de regalos (9-12, 3).
+
+Lectura:
+1. **Los reels traen a quien no nos sigue** (57 % de lo que ven los no seguidores) y las publicaciones fijas cuidan a los seguidores (79 %). Las dos cosas hacen falta: se mantienen 2 reels por semana y 3 fijas.
+2. **El enlace de la bio no convierte**: 88 visitas al perfil y solo 4 toques, sin ninguno nuevo desde el 8-12. Cambios propuestos: que cada texto nombre el libro y diga «el primer enlace de la bio», mantener el enlace del libro del día en primer lugar, y usar historias con pegatina de enlace (que llevan directamente a la ficha) en cuanto haya hueco en Buffer.
+3. Imagen fija que funciona: Carmilla (libro 3D + datos del autor) ya entra entre las cinco con más interacciones; el formato v3 rinde mejor que las imágenes anteriores.

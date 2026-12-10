@@ -16,7 +16,7 @@ Cuatro dossiers, un solo ladrón. Si alguien te pregunta por dónde empezar con 
 
 I. Arsène Lupin, caballero ladrón (1907). Los nueve primeros relatos: un transatlántico, una prisión, una caja fuerte y un caballero que siempre llega antes que la policía.
 II. Arsène Lupin contra Herlock Sholmès. El duelo con el detective inglés que no podía llamarse Sherlock.
-III. Arsène Lupin y la Aguja Hueca (1909). Un estudiante de diecisiete años, Isidore Beautrelet, le sigue la pista hasta los acantilados de Étretat.
+III. Arsène Lupin y la Aguja Hueca (1909). Un joven estudiante, Isidore Beautrelet, le sigue la pista hasta los acantilados de Étretat.
 IV. 813 (1910). Un magnate asesinado, una cifra que nadie descifra y, por primera vez, un enemigo más rápido que Lupin.
 
 Los cuatro, en El Archivo Lupin. Enlace en la bio.
@@ -51,7 +51,7 @@ Imagen: `2026-12-19_canterville.jpg`
 Texto:
 Trescientos años asustando a todo el que entraba en Canterville Chase, y llegan los Otis.
 
-Oscar Wilde publicó en 1887 su primer relato, y fue una historia de fantasmas al revés. Un ministro americano compra la mansión con fantasma incluido, y su familia responde a las cadenas con aceite lubricante y a la mancha de sangre con un quitamanchas. Sir Simon lo intenta todo y fracasa en todo, hasta que Virginia, la hija pequeña, decide escucharlo. Ahí deja de ser una comedia.
+Oscar Wilde publicó en 1887 su primer relato, y fue una historia de fantasmas al revés. Un ministro americano compra la mansión con fantasma incluido, y su familia responde a las cadenas con aceite lubricante y a la mancha de sangre con un quitamanchas. Sir Simon lo intenta todo y fracasa en todo, hasta que Virginia, la hija de quince años, decide escucharlo. Ahí deja de ser una comedia.
 
 Para regalar a quien todavía no se atreve con el terror. En Cámara Sellada, enlace en la bio.
 

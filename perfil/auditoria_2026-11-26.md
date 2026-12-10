@@ -29,7 +29,7 @@ Fuentes: Buffer (canal, historial completo de publicaciones y métricas). Instag
 
 **Enlaces** (Instagram admite hasta 5; el primero es el que se ve):
 1. Tienda: https://elgabinetenegro.com/tienda/
-2. Novedad de la semana: se cambia cada vez que un texto diga «enlace en la bio».
+2. ~~Novedad de la semana~~: descartado el 10-12-2026; los enlaces de la bio quedan fijos (tienda, podcast, web).
 3. Podcast Archivos Prohibidos: el enlace de iVoox.
 4. Web: https://elgabinetenegro.com
 

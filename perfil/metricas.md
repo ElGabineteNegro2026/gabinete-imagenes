@@ -105,5 +105,5 @@ Más interacciones: reel del 7-12 (11), reel del 1-12 (5), Carmilla (8-12, 4), �
 
 Lectura:
 1. **Los reels traen a quien no nos sigue** (57 % de lo que ven los no seguidores) y las publicaciones fijas cuidan a los seguidores (79 %). Las dos cosas hacen falta: se mantienen 2 reels por semana y 3 fijas.
-2. **El enlace de la bio no convierte**: 88 visitas al perfil y solo 4 toques, sin ninguno nuevo desde el 8-12. Cambios propuestos: que cada texto nombre el libro y diga «el primer enlace de la bio», mantener el enlace del libro del día en primer lugar, y usar historias con pegatina de enlace (que llevan directamente a la ficha) en cuanto haya hueco en Buffer.
+2. **El enlace de la bio no convierte**: 88 visitas al perfil y solo 4 toques, sin ninguno nuevo desde el 8-12. Los enlaces de la bio quedan fijos (decisión del responsable, 10-12). Cambio: historias con pegatina de enlace programadas en Buffer, que llevan directamente a la ficha sin trabajo manual, y textos que dicen «en la tienda» y nombran la colección.
 3. Imagen fija que funciona: Carmilla (libro 3D + datos del autor) ya entra entre las cinco con más interacciones; el formato v3 rinde mejor que las imágenes anteriores.

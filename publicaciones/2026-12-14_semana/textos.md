@@ -63,8 +63,8 @@ Alt: Cámara Sellada, vol. VIII. Título: Un fantasma con muy mala suerte. El li
 
 Enlace en la bio: ficha de El fantasma de Canterville.
 
-## Domingo 20 · El huésped de Drácula, expectación · CONSULTA (novedad del Editor Jefe, aún no a la venta)
-Imagen: `2026-12-20_huesped_dracula.jpg`. Pendiente de aprobación; no programada.
+## El huésped de Drácula · APLAZADA (decisión del responsable, 10-12)
+Pasa a la semana del 21-12 como lanzamiento en cuanto esté a la venta en Amazon (el texto habrá que cambiarlo de «llega pronto» a «ya disponible»). Imagen: `2026-12-20_huesped_dracula.jpg` (quitar «Próximamente» del rótulo).
 
 Texto:
 Noche de Walpurgis, a las afueras de Múnich. Un viajero inglés desoye al cochero, se aleja solo por el camino y encuentra, en mitad de la nieve, una tumba atravesada por una estaca de hierro.
@@ -77,8 +77,11 @@ Así empieza «El huésped de Drácula», que se publicó en 1914, dos años des
 
 Alt: Cámara Sellada, vol. XVII, próximamente. Título: ¿El capítulo que Stoker arrancó de Drácula? El libro El huésped de Drácula, de Bram Stoker, visto en tres dimensiones sobre su ilustración desenfocada: un hombre con chistera ante un mausoleo en un cementerio nevado. Debajo: Noche de Walpurgis, cerca de Múnich. Una tumba en la nieve, atravesada por una estaca. Seis relatos de Bram Stoker, más allá del conde.
 
-## Viernes 18 · El libro de las momias, ya a la venta · CONSULTA (lanzamiento no aprobado aún en redes)
-Imagen: `2026-12-18_momias.jpg`. Pendiente de aprobación; no programada. Publicado en Amazon el 9-12 (tapa dura B0HV9BKNDH, ebook B0HV95VDJC; repositorio editorial, `proyectos/el-libro-de-las-momias/estado.md`). Aún sin ficha en la tienda.
+## Viernes 18 · Carrusel «Lectores de lo oscuro» (bookstagrammers) · PROGRAMADA el 10-12 (Buffer 6b1af9f0d77daad409d207f4)
+Texto, alt e imágenes en `publicaciones/campanas/2026-12-15_bookstagrammers/` (imágenes fijadas al commit 5b4a564). Enlace en la bio: sin cambio.
+
+## Domingo 20 · El libro de las momias, ya a la venta · APROBADA el 10-12 y PROGRAMADA (Buffer 6b1af9f1abecacc767af8328)
+Imagen: `2026-12-18_momias.jpg` (commit a4767c6). Movida del viernes 18 al domingo 20. Publicado en Amazon el 9-12 (tapa dura B0HV9BKNDH, ebook B0HV95VDJC; repositorio editorial, `proyectos/el-libro-de-las-momias/estado.md`). Aún sin ficha en la tienda.
 
 Texto:
 Antes de Tutankamón, ya había maldiciones.

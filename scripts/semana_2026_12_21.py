@@ -114,11 +114,12 @@ def guerra():
 
 
 NOCHE = [  # (portada, título corto, año)
-    (R / "sleepy_hollow.jpg", "Sleepy\nHollow", "1820"),
+    (R3 / "la-leyenda-de-sleepy-hollow_frente.jpg", "Sleepy\nHollow", "1820"),
     (R / "casa_cerebro.jpg", "La casa\ny el cerebro", "1859"),
     (R / "jekyll.jpg", "Jekyll\ny Hyde", "1886"),
-    (R / "granpan.jpg", "El gran\ndios Pan", "1894"),
+    (R3 / "el-gran-dios-pan_frente.jpg", "El gran\ndios Pan", "1894"),
 ]
+LOMOS = {0: R3 / "la-leyenda-de-sleepy-hollow_lomo.jpg", 3: R3 / "el-gran-dios-pan_lomo.jpg"}  # cubiertas del 17-12
 
 
 def noche():
@@ -131,7 +132,8 @@ def noche():
     titulo_legible(img, (W / 2, 298), "en una sola noche", fuente("titulo", 84))
     xs = [W / 2 - 345, W / 2 - 115, W / 2 + 115, W / 2 + 345]
     for i in (3, 2, 1, 0):
-        libro_3d_en(img, NOCHE[i][0], None, (xs[i] + 10, 660), 350, angulo=-22, grosor_rel=0.05)
+        libro_3d_en(img, NOCHE[i][0], LOMOS.get(i), (xs[i] + 10, 660), 350, angulo=-22,
+                    grosor_rel=None if i in LOMOS else 0.05)
     for i, (_, tit, anio) in enumerate(NOCHE):
         rotulo(img, (xs[i], 880), anio, 30, color=DORADO, espaciado=2)
         parrafo(img, xs[i], 912, tit, fuente("texto_bold", 32), ancho_max=210, interlinea=1.05)

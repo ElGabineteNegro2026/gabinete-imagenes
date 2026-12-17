@@ -437,10 +437,55 @@ def reel_hoffmann():
     return [(5.0, e1), (5.2, e2), (3.4, e3), (6.4, e4)], [(3, 2.3)]
 
 
+# ------------------------------------------------------------ reel: Makt myrkranna · serie «Tres ingredientes» (17-12-2026)
+def reel_makt():
+    R3 = RECURSOS / "3d"
+    tapa = N / "makt-myrkranna_portada.jpg"
+    caja = (300, 770, 1300, 2280)  # solo la ilustración de la portada
+    arte = preparar_arte(tapa, 1300, 2300, caja=caja, oscuridad=0.3)
+    arte_casa = preparar_arte(tapa, 1300, 2300, caja=(450, 1500, 1150, 2280), oscuridad=0.3)
+    fondo = preparar_arte(tapa, 1300, 2300, caja=caja, oscuridad=0.72, desenfoque=16)
+    R = fuente("rotulo", 34); T = fuente("titulo", 104); T2 = fuente("titulo", 76); C = fuente("cursiva", 56)
+    cab = capa_lineas([("Tres ingredientes", R, DORADO_CLARO, 0)], 230)
+    l1 = capa_lineas([("Creías conocer", T, "oro", 124), ("Drácula.", T, "oro", 130),
+                      ("En Islandia lo leyeron", C, CREMA, 72), ("de otra manera.", C, CREMA, 0)], 1180)
+    l2 = capa_lineas([("Reikiavik, 1900.", T2, "oro", 110), ("Un periódico publica", C, CREMA, 72),
+                      ("Drácula por entregas,", C, CREMA, 72), ("con un prólogo", C, CREMA, 72),
+                      ("firmado por Stoker.", C, CREMA, 0)], 1150)
+    l3 = capa_lineas([("I. Un pasante", T2, "oro", 90), ("llamado Thomas Harker.", C, CREMA, 130),
+                      ("II. Una mujer que ronda", T2, "oro", 90), ("al prisionero.", C, CREMA, 130),
+                      ("III. Un conde que quiere", T2, "oro", 90), ("mucho más que Londres.", C, CREMA, 0)], 640)
+
+    def e1(tl, seg):  # gancho: la figura en la niebla, la frase ya en pantalla
+        img = base_rgba(acabar(encuadre(arte, tl / 4.6, 1.0, 1.1, (0.5, 0.3), (0.5, 0.4)), seg, int(seg * FPS)))
+        marco_v(img)
+        img.alpha_composite(cab[0])
+        revelar(img, l1, tl + 0.6, retardo=0.4)
+        return img
+
+    def e2(tl, seg):  # la casa en la costa
+        img = base_rgba(acabar(encuadre(arte_casa, tl / 4.8, 1.05, 1.18, (0.5, 0.4), (0.5, 0.6)), seg, int(seg * FPS)))
+        marco_v(img)
+        revelar(img, l2, tl - 0.2, retardo=0.38)
+        return img
+
+    def e3(tl, seg):  # los tres ingredientes, uno a uno
+        img = base_rgba(acabar(encuadre(fondo, tl / 5.4, 1.0, 1.06), seg, int(seg * FPS)))
+        marco_v(img)
+        revelar(img, l3, tl - 0.2, retardo=0.62)
+        return img
+
+    e4 = cierre_gabinete(fondo, R3 / "makt-myrkranna_frente.jpg", R3 / "makt-myrkranna_lomo.jpg",
+                         "Makt myrkranna", "Límite Abisal  ·  Vol. XIX",
+                         "El Drácula islandés. Enlace en la bio.")
+    return [(4.6, e1), (4.8, e2), (5.4, e3), (6.4, e4)], [(3, 2.3)]
+
+
 REELS = {
     "licantropos": (reel_licantropos, "publicaciones/2026-12-07_semana/2026-12-11_reel_licantropos.mp4", 15.0),
     "lovecraft": (reel_lovecraft, "publicaciones/2026-12-14_semana/2026-12-14_reel_lovecraft.mp4", 16.5),
     "hoffmann": (reel_hoffmann, "publicaciones/2026-12-14_semana/2026-12-17_reel_hoffmann.mp4", 17.8),
+    "makt": (reel_makt, "publicaciones/2026-12-21_semana/2026-12-22_reel_makt.mp4", 18.6),
 }
 
 if __name__ == "__main__":

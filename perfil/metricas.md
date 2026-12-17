@@ -107,3 +107,21 @@ Lectura:
 1. **Los reels traen a quien no nos sigue** (57 % de lo que ven los no seguidores) y las publicaciones fijas cuidan a los seguidores (79 %). Las dos cosas hacen falta: se mantienen 2 reels por semana y 3 fijas.
 2. **El enlace de la bio no convierte**: 88 visitas al perfil y solo 4 toques, sin ninguno nuevo desde el 8-12. Los enlaces de la bio quedan fijos (decisión del responsable, 10-12). Cambio: historias con pegatina de enlace programadas en Buffer, que llevan directamente a la ficha sin trabajo manual, y textos que dicen «en la tienda» y nombran la colección.
 3. Imagen fija que funciona: Carmilla (libro 3D + datos del autor) ya entra entre las cinco con más interacciones; el formato v3 rinde mejor que las imágenes anteriores.
+
+
+## Por publicación (datos a 17-12, Buffer; semana del 10 al 17-12)
+Agregado del canal (10-17 dic): 7 publicaciones, **137 cuentas alcanzadas** (meta: 150; la semana anterior, 148), 199 vistas, 10 reacciones, **0 comentarios**, 3 guardados (meta: 3, cumplida), 0 envíos, 0 seguidores nuevos (según Buffer). Media de visionado en reels: 4,9 s.
+
+| Fecha | Publicación | Formato | Vistas | Alcance | Reacciones | Notas |
+|---|---|---|---|---|---|---|
+| 9-12 | Guía de regalos | carrusel 5 | 15 | 8 | 3 | 37,5 % de interacción, pero 0 guardados |
+| 10-12 | Podcast VI (Burdeos, 1603) | imagen | 21 | 8 | 1 | |
+| 11-12 | Licántropos | **reel** | 38 | 35 | 2 | 1 guardado, 3,9 s de media |
+| 12-12 | Otra vuelta de tuerca | imagen | 14 | 6 | 0 | |
+| 13-12 | Noche de difuntos | imagen | 18 | 8 | 0 | |
+| 14-12 | Licántropos (repetido) | imagen | 12 | 7 | 0 | el mismo texto que el reel del 11: la peor |
+| 15-12 | Lo que yace eternamente, «La primera línea» | **reel** | **90** | **70** | **7** | 2 guardados, 6,0 s de media: la mejor |
+| 16-12 | Lupin en orden | imagen | 6 | 3 | 0 | solo 1 día de datos |
+
+Lectura: los dos reels suman 105 de las 137 cuentas alcanzadas (77 %); las imágenes fijas se quedan en 3-8 cuentas, menos que los 46 seguidores. «La primera línea» es la serie que mejor retiene (6 s). Repetir el mismo libro y texto a los tres días (Licántropos) no suma nada.
+Cambios: (1) para la semana del 28-12, dos reels otra vez (esta semana va uno, el de Makt myrkranna, porque Nochebuena y Navidad bajan el uso) y otro «La primera línea» en cuanto haya libro con un arranque famoso; (2) no repetir un libro en menos de una semana, y en las fijas, una pregunta de respuesta en una palabra (elegir entre dos) en vez de preguntas abiertas: seguimos en 0 comentarios. El carrusel del 18 (comentar PIEZA) será la prueba de comentarios.

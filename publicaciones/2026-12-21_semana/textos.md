@@ -4,6 +4,10 @@ Todas a las 19:00 (Madrid). Script: `scripts/semana_2026_12_21.py` (fijas) y `sc
 Caras del libro en 3D nuevas en `recursos/3d/` (Makt myrkranna, El huésped de Drácula y La guerra de los mundos), sacadas de
 las cubiertas de KDP del repositorio editorial.
 
+Enlaces raw fijados al commit `ecec0bf` (comprobados: 200). Cubiertas actualizadas por el responsable el 17-12
+(Licántropos, Sleepy Hollow, El gran dios Pan y Carmilla) ya en `recursos/3d/`.
+En Buffer, `upload_asset` pide reconectar el conector; se programa pasando el enlace raw en el asset (funciona).
+
 Las de CONSULTA están preparadas pero **no programadas**, pendientes de aprobación del responsable.
 
 ## Lunes 21 · El huésped de Drácula, ya disponible · CONSULTA (lanzamiento; sin ficha en la tienda)
@@ -22,7 +26,7 @@ Así empieza «El huésped de Drácula», que se publicó en 1914, dos años des
 
 Alt: Cámara Sellada, vol. XVII, ya disponible. Título: ¿El capítulo que Stoker arrancó de Drácula? El libro El huésped de Drácula, de Bram Stoker, visto en tres dimensiones con su lomo, sobre su ilustración desenfocada: un hombre con chistera ante un mausoleo en un cementerio nevado. Debajo: Noche de Walpurgis, cerca de Múnich. Una tumba en la nieve, atravesada por una estaca. Seis relatos de Bram Stoker, más allá del conde.
 
-## Martes 22 · Reel: Makt myrkranna, serie «Tres ingredientes» · HABITUAL (libro ya lanzado; inéditos, encargo del 20-11)
+## Martes 22 · Reel: Makt myrkranna, serie «Tres ingredientes» · PROGRAMADA el 17-12 (Buffer 6b24150b5a8ac9a08dc562ce) · HABITUAL (libro ya lanzado; inéditos, encargo del 20-11)
 Vídeo: `2026-12-22_reel_makt.mp4`. Portada: `2026-12-22_reel_makt.portada.jpg`.
 
 Texto:
@@ -36,7 +40,7 @@ No es una obra inédita de Stoker: es una adaptación islandesa con material nue
 
 #drácula #maktmyrkranna #bramstoker #vampiros #límiteabisal
 
-## Miércoles 23 · Reseñas (encargo del 20-11, la de diciembre) · HABITUAL
+## Miércoles 23 · Reseñas (encargo del 20-11, la de diciembre) · PROGRAMADA el 17-12 (Buffer 6b2414f84e087acabf93a0da)
 Imagen: `2026-12-23_resenas.jpg`
 
 Texto:
@@ -52,7 +56,7 @@ No damos nada a cambio, y no lo haremos: una reseña vale porque es sincera.
 
 Alt: Una petición del Gabinete. Título: Cuando cierres el libro, cuéntalo. Cuatro libros en tapa dura, en pie y vistos en tres dimensiones: Noche de difuntos, Lo que yace eternamente, El libro de los licántropos y El libro de las momias. Texto: Unas líneas en Amazon bastan. A otro lector le sirven para encontrar su próxima pieza. Una opinión sincera, buena o mala.
 
-## Jueves 24 · Nochebuena: «Maese Pérez, el organista» (Bécquer) · HABITUAL (curiosidad + libro)
+## Jueves 24 · Nochebuena: «Maese Pérez, el organista» (Bécquer) · PROGRAMADA el 17-12 (Buffer 6b24150bf1bc1e2e4b0bc930)
 Imagen: `2026-12-24_maese_perez.jpg`. Datos comprobados: publicada en 1861 (Wikipedia); en Sevilla, en el convento de
 Santa Inés, durante la Misa del Gallo; maese Pérez es «ciego de nacimiento» (texto de la leyenda).
 
@@ -87,7 +91,7 @@ Archivo Arcano, volumen VII: tapa dura, traducción nueva de El Gabinete Negro, 
 
 Alt: Archivo Arcano, vol. VII, tapa dura. Título: «Nadie habría creído…» que este mundo estaba siendo observado. El libro La guerra de los mundos, de H. G. Wells, en tapa dura negra con marco de bronce, visto en tres dimensiones con su lomo; en la portada, trípodes marcianos entre el humo de una ciudad en llamas. Al fondo, desenfocada, una lámina de Warwick Goble con un marciano y sus tentáculos. Debajo: La guerra de los mundos, de H. G. Wells, con las dieciséis láminas de Warwick Goble (1897). Traducción nueva, texto íntegro.
 
-## Domingo 27 · Para leer en una sola noche · HABITUAL (lista/recomendación)
+## Domingo 27 · Para leer en una sola noche · PROGRAMADA el 17-12 (Buffer 6b24150c5a8ac9a08dc562d1)
 Imagen: `2026-12-27_una_noche.jpg`
 
 Texto:

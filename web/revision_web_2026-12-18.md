@@ -86,3 +86,9 @@ Pendiente: aviso legal, privacidad y cookies (A4, faltan los datos del titular);
 - **El libro de los objetos malditos** (1277): portada nueva en la ficha (media 1449) y en Archivo Arcano; quitada de la galería la cubierta completa antigua de KDP (media 1279, que mostraba el diseño anterior). Se conservan las dos ilustraciones interiores.
 - Caras para el libro en 3D en `recursos/3d/` (frente y lomo de las dos). Copias previas en `web/copias/*_portada_antes.json`.
 - La imagen para redes de Yoast (og:image) de esas páginas sigue mostrando la portada antigua hasta que Yoast refresque su caché.
+
+## Páginas legales, pie y Carmilla (18-12-2026, tarde; decisiones del responsable)
+- **Publicadas** (Elementor, estilos en línea): Aviso legal (1451, /aviso-legal/), Política de privacidad (1452), Política de cookies (1453) y Condiciones de venta y devoluciones (1454, /condiciones-de-venta/). Fuente: `web/legal/*.md`. Sin titular ni NIF por decisión del responsable (la LSSI los exige; avisado). Envíos: Correos, «Servicio Especial de Paquetería», entrega a domicilio, toda España.
+- **Pie** (789): Inicio · Librería · Podcast · Aviso legal · Privacidad · Cookies · Condiciones de venta. La página «Términos y condiciones» (385) queda sin enlazar: su contenido está ya en el aviso legal.
+- **CookieYes** instalado por el responsable: el aviso sale, pero en inglés, con el azul por defecto y **sin bloquear** iVoox (Google Analytics, Triton) ni las cookies `sbjs_*` antes del consentimiento. Hay que configurarlo (ver informe).
+- **Carmilla** (1404): montada en Elementor con la maqueta v2, **en borrador**, slug `carmilla-bibliotheca-arcana`, meta descripción de Yoast. Imágenes nuevas en la biblioteca: 1459-1462. El formulario está como `[sibwp_form id=1]`, que **todavía no se muestra**: falta crear el formulario en el plugin de Brevo.

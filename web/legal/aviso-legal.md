@@ -3,11 +3,9 @@
 > Borrador del 18-12-2026 para revisar antes de publicar. Los datos entre corchetes faltan. Ver la nota sobre el NIF al final.
 
 ## 1. Quién está detrás de esta web
-En cumplimiento del artículo 10 de la Ley 34/2002, de servicios de la sociedad de la información y de comercio electrónico (LSSI-CE), te informamos de los datos del titular de **elgabinetenegro.com**:
+En cumplimiento del artículo 10 de la Ley 34/2002, de servicios de la sociedad de la información y de comercio electrónico (LSSI-CE), te informamos de los datos de **elgabinetenegro.com**:
 
 - **Nombre comercial:** El Gabinete Negro
-- **Titular:** [nombre y apellidos o razón social]
-- **NIF:** [NIF]
 - **Domicilio:** Calle A, 27 · 41703 Sevilla (España)
 - **Correo electrónico:** info@elgabinetenegro.com
 - **Actividad:** edición y venta de libros y productos relacionados.
@@ -20,7 +18,7 @@ Te comprometes a usar la web de forma lícita, sin dañar su funcionamiento ni l
 Podemos modificar, ampliar o suspender los contenidos y servicios de la web sin previo aviso.
 
 ## 3. Propiedad intelectual e industrial
-Los textos, traducciones, prólogos, notas, diseños, cubiertas, ilustraciones, fotografías, logotipos y la marca El Gabinete Negro son propiedad del titular o se usan con autorización. Las obras literarias de dominio público que editamos son libres, pero nuestras traducciones, ediciones y materiales añadidos tienen derechos propios.
+Los textos, traducciones, prólogos, notas, diseños, cubiertas, ilustraciones, fotografías, logotipos y la marca El Gabinete Negro son propiedad de El Gabinete Negro o se usan con autorización. Las obras literarias de dominio público que editamos son libres, pero nuestras traducciones, ediciones y materiales añadidos tienen derechos propios.
 
 No está permitido reproducir, distribuir o transformar estos contenidos con fines comerciales sin autorización por escrito. Puedes citar fragmentos breves indicando la fuente y enlazando a esta web.
 
@@ -42,5 +40,3 @@ Este aviso legal se rige por la legislación española. Si eres consumidor, para
 
 Última actualización: [fecha de publicación].
 
----
-**Nota para el responsable (no publicar):** el artículo 10 de la LSSI-CE obliga a indicar el nombre o la denominación social y el NIF del prestador; el nombre comercial no lo sustituye. Si eres persona física (autónomo), tendrían que aparecer tu nombre y tu NIF. La única forma habitual de no mostrar el nombre personal es operar a través de una sociedad (por ejemplo, una S.L.), cuya razón social y CIF serían los que aparecerían. Conviene confirmarlo con tu gestoría. El código postal 41703 corresponde a Dos Hermanas (Sevilla): comprueba si la localidad debe ser Dos Hermanas.

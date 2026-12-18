@@ -3,8 +3,7 @@
 > Borrador del 18-12-2026 para revisar antes de publicar. Los datos entre corchetes faltan.
 
 ## 1. Responsable del tratamiento
-- **Responsable:** [nombre y apellidos o razón social], que actúa con el nombre comercial **El Gabinete Negro**
-- **NIF:** [NIF]
+- **Responsable:** El Gabinete Negro
 - **Domicilio:** Calle A, 27 · 41703 Sevilla (España)
 - **Contacto:** info@elgabinetenegro.com
 
@@ -23,8 +22,8 @@ No tomamos decisiones automatizadas ni elaboramos perfiles con tus datos. No ven
 Para prestar el servicio usamos proveedores que tratan datos por cuenta nuestra, con contrato y garantías del RGPD:
 - **Brevo (Sendinblue SAS, Francia):** gestión de las listas de correo y envío de los avisos.
 - **Hostinger:** alojamiento de la web.
-- **Stripe y, en su caso, PayPal:** procesamiento de pagos. No vemos ni guardamos los datos de tu tarjeta.
-- **Empresa de transporte (Correos u otra):** entrega de los pedidos.
+- **Stripe:** procesamiento de pagos. No vemos ni guardamos los datos de tu tarjeta.
+- **Correos:** entrega de los pedidos.
 - **Gestoría:** contabilidad y obligaciones fiscales.
 
 Algunos de estos proveedores pueden transferir datos fuera del Espacio Económico Europeo; en ese caso lo hacen con las garantías previstas en el RGPD (decisiones de adecuación o cláusulas contractuales tipo).

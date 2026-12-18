@@ -62,3 +62,21 @@ hero con el libro y doble llamada · gancho («se parece demasiado a un retrato 
 · el interior (doble página y portadilla) · el Archivo Hesselius (cuatro documentos) · **lista de espera con formulario y RGPD** ·
 preguntas frecuentes · cierre con el lema. Slug propuesto: `carmilla-bibliotheca-arcana`.
 Meta descripción: «Carmilla y los casos del doctor Hesselius, de Le Fanu, en edición ilustrada a color y en edición de coleccionista numerada (50 ejemplares). Bibliotheca Arcana I.»
+
+---
+
+## Arreglos aplicados el 18-12-2026 (autorizados por el responsable)
+Copias del estado anterior en `web/copias/*_2026-12-18_antes.json` (diseños de Elementor y productos) y del posterior en `*_despues.json`.
+
+- **A1-A2 · Inicio, «Las últimas piezas»** (una por colección): Lo que yace eternamente · **El huésped de Drácula** (sustituye a Noche de difuntos) · **La guerra de los mundos** (sustituye a Licántropos, cuya portada daba 404) · 813. Cada portada enlaza ya a su propia ficha; «ver libro» → «Ver libro».
+- **A3 · Pie**: el logotipo enlaza a la portada (antes, a wpmet.com).
+- **A5 · Precios**: Carmilla 10,95 € (y portada nueva de la reedición); El gran dios Pan 10,49 €. **Además**: el botón de tapa blanda de El gran dios Pan llevaba al ebook (B0GT54Z1HR); ahora va a la tapa blanda **B0GT8FCXKD**, en la ficha, en Límite Abisal y en el inicio.
+- **A6 · Archivo Arcano**: «Siete expedientes», «Siete piezas de colección», Momias «12 textos» y su portada enlazada a la ficha; tarjeta nueva del **vol. VII, La guerra de los mundos**.
+- **A7 · Inicio**: «Siete expedientes independientes, de las casas encantadas a la invasión marciana».
+- **Enlaces de portadas equivocados en las colecciones** (mismo fallo que en el inicio): Límite Abisal 6 (cinco portadas llevaban a En las montañas de la locura, y la de Montañas a Los perros de Tíndalos), Cámara Sellada 2 (La resucitada y Belfegor llevaban a Los muertos y los invisibles), Archivo Lupin 1 (813 llevaba a La Aguja Hueca).
+- **Fichas que faltaban**: El huésped de Drácula, añadido a la página de Cámara Sellada (`revisar_web.py` ya no da avisos de libros que falten).
+- **Meta descripciones**: Cámara Sellada, Límite Abisal, Archivo Arcano, Archivo Lupin, Podcast, Los archivos del Gabinete, Términos; fichas de Carmilla, Otra vuelta de tuerca, El gran dios Pan y Jekyll y Hyde.
+- **Textos alternativos**: 103 imágenes de la biblioteca de medios (portadas de todas las fichas y de las páginas de colección e inicio). Lista en `web/copias/alt_texts_2026-12-18.json`.
+- **Página 404**: creada la página 1444 «Página no encontrada» (https://elgabinetenegro.com/pagina-no-encontrada/), con el diseño de la web y enlaces a la librería, el inicio y las cuatro colecciones. Para que sustituya a la 404 del tema hace falta activar `web/snippets/gabinete-404.php` en Code Snippets (requiere administrador). El mismo fragmento la deja en noindex.
+
+Pendiente: aviso legal, privacidad y cookies (A4, faltan los datos del titular); curso 624 (A8); comentarios de spam (A9, requieren permiso de moderación); enlaces amzn.to; página de Carmilla (decisiones pendientes).

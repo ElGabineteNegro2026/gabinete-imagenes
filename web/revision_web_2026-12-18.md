@@ -80,3 +80,9 @@ Copias del estado anterior en `web/copias/*_2026-12-18_antes.json` (diseños de 
 - **Página 404**: creada la página 1444 «Página no encontrada» (https://elgabinetenegro.com/pagina-no-encontrada/), con el diseño de la web y enlaces a la librería, el inicio y las cuatro colecciones. Para que sustituya a la 404 del tema hace falta activar `web/snippets/gabinete-404.php` en Code Snippets (requiere administrador). El mismo fragmento la deja en noindex.
 
 Pendiente: aviso legal, privacidad y cookies (A4, faltan los datos del titular); curso 624 (A8); comentarios de spam (A9, requieren permiso de moderación); enlaces amzn.to; página de Carmilla (decisiones pendientes).
+
+## Portadas nuevas (18-12-2026, cubiertas del responsable)
+- **El gran dios Pan** (54): portada nueva en la ficha (media 1446), en el inicio (2 imágenes) y en Límite Abisal (2).
+- **El libro de los objetos malditos** (1277): portada nueva en la ficha (media 1449) y en Archivo Arcano; quitada de la galería la cubierta completa antigua de KDP (media 1279, que mostraba el diseño anterior). Se conservan las dos ilustraciones interiores.
+- Caras para el libro en 3D en `recursos/3d/` (frente y lomo de las dos). Copias previas en `web/copias/*_portada_antes.json`.
+- La imagen para redes de Yoast (og:image) de esas páginas sigue mostrando la portada antigua hasta que Yoast refresque su caché.

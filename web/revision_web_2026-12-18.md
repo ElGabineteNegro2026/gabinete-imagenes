@@ -92,3 +92,9 @@ Pendiente: aviso legal, privacidad y cookies (A4, faltan los datos del titular);
 - **Pie** (789): Inicio · Librería · Podcast · Aviso legal · Privacidad · Cookies · Condiciones de venta. La página «Términos y condiciones» (385) queda sin enlazar: su contenido está ya en el aviso legal.
 - **CookieYes** instalado por el responsable: el aviso sale, pero en inglés, con el azul por defecto y **sin bloquear** iVoox (Google Analytics, Triton) ni las cookies `sbjs_*` antes del consentimiento. Hay que configurarlo (ver informe).
 - **Carmilla** (1404): montada en Elementor con la maqueta v2, **en borrador**, slug `carmilla-bibliotheca-arcana`, meta descripción de Yoast. Imágenes nuevas en la biblioteca: 1459-1462. El formulario está como `[sibwp_form id=1]`, que **todavía no se muestra**: falta crear el formulario en el plugin de Brevo.
+
+## Podcast: reproductor de iVoox (18-12-2026)
+- Encargo: que el reproductor no cargue cookies de terceros antes de aceptar. Mi usuario no puede guardar `<iframe>` ni `onclick` (WordPress los filtra al mostrar la página), y al guardar la página **se dejó de ver el reproductor incrustado**, también al restaurar el original.
+- Solución puesta: bloque «Archivos Prohibidos · Escuchar en iVoox» con enlace (sin cookies de iVoox, comprobado), y textos de alrededor ajustados.
+- Para volver a tener el reproductor dentro de la página, cargándose solo al pulsar: pegar `web/snippets/podcast-reproductor-ivoox.html` en ese widget HTML con un usuario administrador (comprobado en navegador: cerrado, 0 peticiones a iVoox).
+- **Regla**: no editar con mi usuario páginas que tengan widgets HTML con iframes o scripts (antes, revisar con `grep`).

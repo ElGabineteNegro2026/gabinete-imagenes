@@ -98,3 +98,6 @@ Pendiente: aviso legal, privacidad y cookies (A4, faltan los datos del titular);
 - Solución puesta: bloque «Archivos Prohibidos · Escuchar en iVoox» con enlace (sin cookies de iVoox, comprobado), y textos de alrededor ajustados.
 - Para volver a tener el reproductor dentro de la página, cargándose solo al pulsar: pegar `web/snippets/podcast-reproductor-ivoox.html` en ese widget HTML con un usuario administrador (comprobado en navegador: cerrado, 0 peticiones a iVoox).
 - **Regla**: no editar con mi usuario páginas que tengan widgets HTML con iframes o scripts (antes, revisar con `grep`).
+
+## Cookies: comprobación final (18-12-2026)
+Complianz configurado por el responsable. Antes de aceptar: solo `__cf_bm` y las de Stripe (técnicas); nada de iVoox, Google Analytics ni Triton. El reproductor de iVoox (restaurado en Podcast) sale bloqueado con marcador y se carga al aceptar. El aviso enlaza a cookies, privacidad y aviso legal. Atribución de pedidos de WooCommerce desactivada.

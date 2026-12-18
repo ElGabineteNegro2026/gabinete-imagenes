@@ -13,3 +13,8 @@ function gabinete_fecha_es( $fecha, $formato, $post ) {
 }
 add_filter( 'get_the_date', 'gabinete_fecha_es', 10, 3 );
 add_filter( 'get_the_time', 'gabinete_fecha_es', 10, 3 );
+
+// «By » del tema → «Por ».
+add_filter( 'gettext', function ( $traduccion, $texto, $dominio ) {
+	return ( 'author-writer-wda' === $dominio && 'By ' === $texto ) ? 'Por ' : $traduccion;
+}, 10, 3 );

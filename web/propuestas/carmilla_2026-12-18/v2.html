@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carmilla · edición de coleccionista (maqueta v2)</title>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0B1612;--bg2:#0F1F1A;--card:#13251F;--line:#2A3B33;--oro:#C9A24B;--oro2:#E8CF8C;--crema:#EFE6D2;--txt:#D3CCBA;--burdeos:#7A1A2B;--btn:#C8BB5E}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:18px/1.6 Alegreya,Georgia,serif}
+img{max-width:100%;display:block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.rot{font:600 12px Cinzel,serif;letter-spacing:.22em;text-transform:uppercase;color:var(--oro)}
+h1,h2,h3{font-family:"Cormorant Garamond",serif;color:var(--crema);font-weight:600;line-height:1.08;margin:.25em 0 .35em}
+h1{font-size:clamp(38px,5.4vw,64px)}h2{font-size:clamp(30px,3.8vw,44px)}h3{font-size:25px}
+section{padding:80px 0}
+.nota{background:#3a2a10;color:#f4dfb0;font:13px Alegreya;padding:7px 14px;text-align:center}
+.top{background:#0E1A16;border-bottom:1px solid #1d2c25;padding:14px 0}.top .wrap{display:flex;justify-content:space-between;align-items:center}
+.top b{font:600 15px Cinzel;color:var(--crema)}.top a{font:600 12px Cinzel;letter-spacing:.12em;color:var(--btn);text-decoration:none;border:1px solid var(--btn);padding:8px 14px}
+/* formulario */
+.form{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+.form input[type=email]{flex:1 1 240px;padding:16px;background:#08110e;border:1px solid #3b4d44;color:var(--crema);font:17px Alegreya}
+.form button{flex:0 0 auto;padding:16px 22px;background:var(--btn);color:#14120a;border:0;font:700 13px Cinzel;letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
+.rgpd{display:flex;gap:8px;align-items:flex-start;font-size:13px;color:#a9a392;margin-top:10px}.rgpd a{color:var(--oro2)}
+.calma{font-size:14px;color:#b9b29f;margin-top:8px}
+/* hero */
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;padding-top:56px;padding-bottom:64px}
+.hero .lead{font-size:21px;color:var(--crema);margin:0 0 18px}
+.datos{display:flex;gap:22px;margin:20px 0 0;flex-wrap:wrap}.datos div{white-space:nowrap}.datos div{font:600 12px Cinzel;letter-spacing:.12em;color:#a99f86;text-transform:uppercase}.datos b{display:block;font:600 30px "Cormorant Garamond";color:var(--oro2);letter-spacing:0;text-transform:none}
+.foto{position:relative}.foto img{border:1px solid #2a3b33}.foto small{display:block;font-size:12px;color:#8d887a;font-style:italic;margin-top:6px}
+.sello{position:absolute;top:-14px;right:-10px;width:118px;height:118px;border-radius:50%;background:radial-gradient(#9b2337,#5d0f1c);color:#f3dcc0;display:flex;flex-direction:column;align-items:center;justify-content:center;font:600 11px Cinzel;letter-spacing:.1em;text-align:center;box-shadow:0 6px 18px rgba(0,0,0,.5)}.sello b{font:600 34px "Cormorant Garamond";letter-spacing:0;line-height:1}
+/* banda */
+.banda{background:var(--bg2);border-top:1px solid #1b2c25;border-bottom:1px solid #1b2c25;padding:30px 0}
+.banda .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.banda div{font-size:16px}.banda b{display:block;color:var(--crema);font:600 21px "Cormorant Garamond"}
+/* que recibes */
+.recibes{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+ol.items{list-style:none;padding:0;margin:18px 0;counter-reset:n}
+ol.items li{counter-increment:n;padding:10px 0 10px 46px;position:relative;border-bottom:1px solid var(--line)}
+ol.items li:before{content:counter(n);position:absolute;left:0;top:9px;width:30px;height:30px;border:1px solid var(--oro);border-radius:50%;text-align:center;font:600 15px/28px Cinzel;color:var(--oro)}
+ol.items b{color:var(--crema)}
+/* galeria */
+.gal{display:grid;grid-template-columns:1.6fr 1fr;gap:18px;margin-top:28px}.gal figcaption{font-size:13px;color:#8d887a;font-style:italic;margin-top:6px}.gal figure{margin:0}
+/* cita */
+.cita{text-align:center;background:#070d0b}
+.cita q{display:block;font:italic 500 clamp(26px,3.6vw,40px)/1.25 "Cormorant Garamond";color:var(--crema);max-width:820px;margin:8px auto 14px;quotes:"«" "»"}
+/* comparativa */
+table{width:100%;border-collapse:collapse;margin-top:24px;font-size:16px}
+th,td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font:600 12px Cinzel;letter-spacing:.12em;color:var(--oro);text-transform:uppercase}
+td.si{color:var(--crema)}td.no{color:#6f7a73}
+tr.p td{font:600 22px "Cormorant Garamond";color:var(--crema)}
+.col{background:rgba(201,162,75,.07)}
+/* cierre */
+.cierre{background:linear-gradient(180deg,#0F1F1A,#070d0b);text-align:center}
+.cierre .box{max-width:620px;margin:0 auto;border:1px solid var(--oro);padding:34px;background:var(--card);text-align:left}
+details{border-bottom:1px solid var(--line);padding:15px 0}summary{cursor:pointer;color:var(--crema);font:600 21px "Cormorant Garamond";list-style:none}
+summary:after{content:"+";float:right;color:var(--oro)}details[open] summary:after{content:"–"}details p{margin:8px 0 0}
+.gracias{border:1px dashed var(--oro);padding:20px;margin-top:26px;font-size:15px}
+.gracias b{color:var(--crema)}
+/* barra móvil */
+.barra{display:none}
+footer{padding:40px 0;font-size:13px;color:#7f8a83;text-align:center}footer a{color:#a9a392}
+@media(max-width:820px){.hero,.recibes,.gal{grid-template-columns:1fr}.hero{gap:22px;padding-top:24px;padding-bottom:40px}.hero .foto img{max-height:300px;width:100%;object-fit:cover}h1{font-size:34px}.hero .lead{font-size:18px}.datos{gap:18px}.datos b{font-size:24px}.form button{flex:1 1 100%}
+ .banda .wrap{grid-template-columns:1fr;gap:14px}section{padding:56px 0}.sello{width:92px;height:92px;right:6px;top:6px}.sello b{font-size:26px}
+ table{font-size:14px}th,td{padding:9px 6px}
+ .barra{display:flex;position:fixed;left:0;right:0;bottom:0;background:#0E1A16;border-top:1px solid var(--oro);padding:10px 14px;gap:10px;align-items:center;z-index:9}
+ .barra span{font-size:13px;color:var(--crema);flex:1}.barra a{background:var(--btn);color:#14120a;font:700 12px Cinzel;letter-spacing:.08em;padding:12px 14px;text-decoration:none}
+ body{padding-bottom:70px}}
+</style></head><body>
+<div class="nota">Maqueta v2 · aplicando la investigación sobre landing pages · no es la página publicada</div>
+<div class="top"><div class="wrap"><b>El Gabinete Negro</b><a href="#lista">Lista de espera</a></div></div>
+
+<!-- 1 · PRIMERA PANTALLA: promesa + formulario + prueba -->
+<div class="wrap hero">
+ <div>
+  <div class="rot">Bibliotheca Arcana · I · Edición de coleccionista</div>
+  <h1>Carmilla, en 50 ejemplares numerados y hechos a mano.</h1>
+  <p class="lead">Veinticinco años antes que Drácula, hubo Carmilla. Apúntate y te avisamos antes de abrir la preventa.</p>
+  <form class="form" onsubmit="return false" id="f1"><input type="email" placeholder="Tu correo electrónico" aria-label="Correo electrónico"><button>Avisadme</button></form>
+  <label class="rgpd"><input type="checkbox"><span>Acepto la <a href="#">política de privacidad</a>. Solo os escribiré sobre esta edición.</span></label>
+  <div class="calma">Sin compromiso de compra. Puedes darte de baja con un clic.</div>
+  <div class="datos"><div><b>50</b>ejemplares</div><div><b>+30</b>ilustraciones a color</div><div><b>4</b>documentos</div></div>
+ </div>
+ <div class="foto"><img src="img/carmilla_3d_hero.jpg" alt="Carmilla y los casos del doctor Hesselius en tapa dura: en la cubierta ilustrada, una muchacha con un chal rojo camina por un bosque hacia unas ruinas góticas, bajo una cartela con el título"><div class="sello"><b>Nº</b>de 50</div><small>Cubierta definitiva. La edición de coleccionista añade a mano el camafeo, los esquineros, los cantos tintados y el estuche.</small></div>
+</div>
+
+<!-- 2 · BANDA DE CONFIANZA -->
+<div class="banda"><div class="wrap">
+ <div><b>Traducción propia</b>Le Fanu traducido de nuevo por El Gabinete Negro, con prólogo y notas.</div>
+ <div><b>Hecho a mano, uno a uno</b>Camafeo, esquineros, cantos y estuche se montan en el taller.</div>
+ <div><b>Preventa solo en esta web</b>Envíos a España. La lista se entera la primera.</div>
+</div></div>
+
+<!-- 3 · QUÉ RECIBES -->
+<section><div class="wrap recibes">
+ <div><img src="img/documentos.jpg" alt="La carta del general Spielsdorf, cerrada con lacre rojo, y el amuleto contra el upiro, sobre una mesa de madera"><small style="display:block;font-size:12px;color:#8d887a;font-style:italic;margin-top:6px">La carta lacrada y el amuleto. Prototipo: el acabado final puede variar.</small></div>
+ <div><div class="rot">Qué hay en el estuche</div><h2>Un libro y un expediente</h2>
+  <ol class="items">
+   <li><b>El libro</b>, tapa dura ilustrada y a color, con camafeo de bronce, esquineros, cantos tintados y guardas ilustradas.</li>
+   <li><b>La carta del general Spielsdorf</b>, lacrada.</li>
+   <li><b>El informe confidencial</b> del doctor Hesselius.</li>
+   <li><b>Un amuleto contra el upiro</b>, como el que vende el buhonero en la novela.</li>
+   <li><b>Certificado</b> con tu número de ejemplar.</li>
+  </ol>
+  <a href="#lista" style="color:var(--btn);font:600 13px Cinzel;letter-spacing:.1em;text-transform:uppercase">Quiero uno de los 50 →</a>
+ </div>
+</div></section>
+
+<!-- 4 · CITA / OBRA, BREVE -->
+<section class="cita"><div class="wrap">
+ <div class="rot">La novela</div>
+ <q>Es bella, lánguida, imprevisible… y se parece demasiado a un retrato pintado en 1698.</q>
+ <p style="max-width:680px;margin:0 auto">Una invitada llega de noche a un castillo de Estiria y ya no se marcha. Con ella, los otros casos del doctor Hesselius: <em>Té verde</em>, <em>El familiar</em> y <em>El juez Harbottle</em>.</p>
+</div></section>
+
+<!-- 5 · INTERIOR -->
+<section><div class="wrap"><div class="rot">Por dentro</div><h2>Un libro para mirar despacio</h2>
+ <p style="max-width:640px">Más de treinta ilustraciones a color. Busca bien: hay un cuervo escondido en cada una.</p>
+ <div class="gal"><figure><img src="img/07_interior_doble_pagina.jpg" alt="Doble página ilustrada: Laura en la cama y Carmilla junto a la ventana, con un gran gato negro"><figcaption>La doble página de Carmilla.</figcaption></figure>
+ <figure><img src="img/08_interior_portada_ilustrada.jpg" alt="Portadilla ilustrada con orla de rosas y el retrato de Carmilla ante un espejo"><figcaption>Portadilla.</figcaption></figure></div>
+</div></section>
+
+<!-- 6 · COMPARATIVA -->
+<section style="background:var(--bg2)"><div class="wrap"><div class="rot">Dos ediciones</div><h2>¿Coleccionista o ilustrada?</h2>
+ <p style="max-width:640px">El libro es el mismo. La de coleccionista se termina a mano y solo existirá en 50 ejemplares.</p>
+ <table><tr><th></th><th class="col">Coleccionista</th><th>Ilustrada</th></tr>
+  <tr><td>Libro a color, +30 ilustraciones</td><td class="si col">Sí</td><td class="si">Sí</td></tr>
+  <tr><td>Camafeo y esquineros de bronce</td><td class="si col">Sí</td><td class="no">No</td></tr>
+  <tr><td>Cantos tintados y guardas</td><td class="si col">Sí</td><td class="no">No</td></tr>
+  <tr><td>Estuche y documentos</td><td class="si col">Sí</td><td class="no">No</td></tr>
+  <tr><td>Número de ejemplar</td><td class="si col">1 de 50</td><td class="no">Sin límite</td></tr>
+  <tr><td>Dónde</td><td class="si col">Solo en esta web</td><td class="si">Amazon (próximamente)</td></tr>
+  <tr class="p"><td style="font:16px Alegreya;color:var(--txt)">Precio</td><td class="col">79 € <small style="font:13px Alegreya;color:#9c9585">provisional</small></td><td>59,95 €</td></tr>
+ </table>
+</div></section>
+
+<!-- 7 · CIERRE CON FORMULARIO + PREGUNTAS -->
+<section class="cierre" id="lista"><div class="wrap">
+ <div class="box"><div class="rot">Lista de espera</div><h2 style="margin-top:.2em">Te avisamos antes que a nadie</h2>
+  <p>Cuando abramos la preventa de los 50 ejemplares, la lista recibe el aviso primero.</p>
+  <form class="form" onsubmit="return false"><input type="email" placeholder="Tu correo electrónico" aria-label="Correo electrónico"><button>Avisadme</button></form>
+  <label class="rgpd"><input type="checkbox"><span>Acepto la <a href="#">política de privacidad</a>.</span></label>
+  <div class="calma">Apuntarte no te compromete a comprar ni reserva un ejemplar.</div>
+  <div class="gracias"><b>Lo que verá quien se apunte:</b> «Ya estás en la lista. Te escribiremos en cuanto abramos la preventa. Mientras tanto, ¿conoces a alguien a quien le gustaría? Compártelo.» + botón para compartir por WhatsApp.</div>
+ </div>
+ <div style="max-width:760px;margin:44px auto 0;text-align:left">
+  <details open><summary>¿Cuándo se abre la preventa?</summary><p>Lo anunciaremos primero a la lista, con unos días de antelación.</p></details>
+  <details><summary>¿Cuánto costará?</summary><p>79 € (precio provisional), más gastos de envío. Se paga solo cuando se abra la preventa.</p></details>
+  <details><summary>¿Enviáis fuera de España?</summary><p>De momento, no. La edición ilustrada se podrá comprar en Amazon.</p></details>
+  <details><summary>¿Y si no me convence al recibirlo?</summary><p>[Por decidir: política de devoluciones de la preventa.]</p></details>
+  <details><summary>¿Cómo se han hecho las ilustraciones?</summary><p>[Por decidir.]</p></details>
+ </div>
+</div></section>
+
+<footer>El Gabinete Negro · <a href="#">Aviso legal</a> · <a href="#">Privacidad</a> · <a href="#">Cookies</a></footer>
+<div class="barra"><span>Carmilla · 50 ejemplares</span><a href="#lista">Avisadme</a></div>
+</body></html>

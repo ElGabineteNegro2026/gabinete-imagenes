@@ -67,6 +67,6 @@ Hecho en cada ficha: producto externo, botón «Tapa blanda | precio», descripc
 | ID | Producto | Colección | Precio | Estado | Falta |
 |---|---|---|---|---|---|
 | 1431 | El huésped de Drácula y otros relatos sobrenaturales | Cámara Sellada XVII | 12,99 € | **publicada**: https://elgabinetenegro.com/tienda/el-huesped-de-dracula/ (tapa blanda B0HWFS35JP) | ASIN del ebook (2,99 €) |
-| 1435 | La guerra de los mundos: Con las ilustraciones originales de Warwick Goble | Archivo Arcano VII | 27,95 € | **publicada**: https://elgabinetenegro.com/tienda/la-guerra-de-los-mundos/ (tapa dura B0HW7ZKGH9; botones eBook B0HW7ZM666 en amazon.es y Audio Libro B0HW91G7RN en amazon.com) | precios del ebook y del audiolibro para la etiqueta del botón |
+| 1435 | La guerra de los mundos: Con las ilustraciones originales de Warwick Goble | Archivo Arcano VII | 27,95 € | **publicada**: https://elgabinetenegro.com/tienda/la-guerra-de-los-mundos/ (tapa dura B0HW7ZKGH9; botones eBook B0HW7ZM666 en amazon.es y Audio Libro B0HW91G7RN en amazon.com) | — (botones «eBook | 4,99€» y «Audio Libro | 4,99€», precios del responsable, 18-12) |
 
 - Producto externo, descripción larga y corta a partir de las fichas KDP del Editor Jefe, meta descripción y frase clave de Yoast, portada (y dos láminas de Goble en La guerra de los mundos) con texto alternativo. Copia de lo enviado: `web/fichas/*_alta_2026-12-18.json`.

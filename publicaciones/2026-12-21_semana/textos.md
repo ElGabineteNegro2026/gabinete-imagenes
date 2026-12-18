@@ -10,7 +10,7 @@ En Buffer, `upload_asset` pide reconectar el conector; se programa pasando el en
 
 Las de CONSULTA están preparadas pero **no programadas**, pendientes de aprobación del responsable.
 
-## Lunes 21 · El huésped de Drácula, ya disponible · CONSULTA (lanzamiento; sin ficha en la tienda)
+## Lunes 21 · El huésped de Drácula, ya disponible · APROBADA y PROGRAMADA el 18-12 (Buffer 6b24f9bf4242b7afb63eef75); ficha 1431 publicada el 18-12
 Imagen: `2026-12-21_huesped_dracula.jpg`. Tapa blanda en Amazon desde el 16-12 (ASIN B0HWFS35JP; el ebook, aún sin ASIN).
 El 10-12 el responsable lo pasó a esta semana «en cuanto esté a la venta en Amazon», pero **no tiene ficha en la tienda**,
 y el texto manda a la bio: hace falta la ficha (o cambiar «enlace en la bio» por «en Amazon»).
@@ -73,7 +73,7 @@ Feliz Nochebuena desde el Gabinete. ¿Qué historia de miedo se cuenta en tu fam
 
 Alt: Bécquer, Sevilla, Nochebuena. Título: El órgano que tocó en la Misa del Gallo. El libro La cruz del diablo y otras leyendas sobrenaturales, de Gustavo Adolfo Bécquer, Cámara Sellada vol. XI, visto en tres dimensiones; en la portada, un castillo en ruinas y una cruz bajo la luna. A la derecha: Maese Pérez, el organista. Gustavo Adolfo Bécquer, 1861. El convento de Santa Inés, en Sevilla; un organista ciego que toca como nadie; un rival que quiere su sitio; y un órgano que no se calla. Debajo: Una historia de fantasmas para esta noche.
 
-## Sábado 26 · La guerra de los mundos, ya disponible · CONSULTA (novedad no anunciada; sin ficha en la tienda; Wells)
+## Viernes 1-1-2027 · La guerra de los mundos, ya disponible · APROBADA el 18-12 y PROGRAMADA para el 1-1 (Buffer 6b24f9bf53ff05cb2915a64d); ficha 1435 publicada el 18-12 (sale del sábado 26)
 Imagen: `2026-12-26_guerra_mundos.jpg`. Tapa dura en Amazon desde el 16-12 (ASIN B0HW7ZKGH9, 27,95 €).
 **Ojo**: Wells murió en 1946 y su obra es de dominio público en España desde el 1-1-2027. El responsable aceptó publicar antes
 (15-12), pero anunciarla en redes antes de esa fecha es decisión suya: alternativa, programarla el viernes 1-1-2027.
@@ -83,7 +83,7 @@ Texto:
 
 Así empieza La guerra de los mundos. H. G. Wells la publicó por entregas en Pearson's Magazine en 1897, con las ilustraciones de Warwick Goble: las primeras imágenes de los trípodes marcianos. Más de cuarenta años antes de la emisión de radio de Orson Welles, estuvo el libro.
 
-Archivo Arcano, volumen VII: tapa dura, traducción nueva de El Gabinete Negro, texto íntegro y las dieciséis láminas de Goble. Ya disponible: enlace en la bio.
+Archivo Arcano, volumen VII: tapa dura, traducción nueva de El Gabinete Negro, texto íntegro y las dieciséis láminas de Goble. También en ebook y audiolibro. Ya disponible: enlace en la bio.
 
 ¿La has leído, o solo conoces las películas?
 

@@ -59,3 +59,14 @@ Hecho en cada ficha: producto externo, botón «Tapa blanda | precio», descripc
 
 ## 10-12-2026: botón de Licántropos en la página de Archivo Arcano
 - No se puede corregir desde aquí: la página (id 1115) es de Elementor y la API de WordPress responde 401 (la clave de WooCommerce solo vale para la tienda). Lo tiene que hacer el responsable a mano (instrucciones en `web/propuestas_2026-12-10.md`).
+
+
+## 18-12-2026: Contra Herlock Sholmès y dos altas nuevas (aprobado por el responsable)
+- **905 Arsène Lupin contra Herlock Sholmès**: el botón de compra («Tapa blanda | 13,95€») no tenía enlace; ahora va a amazon.es/dp/B0HN2PTQ1T. Copia previa: `web/copias/producto_905_2026-12-18.json`.
+
+| ID | Producto | Colección | Precio | Estado | Falta |
+|---|---|---|---|---|---|
+| 1431 | El huésped de Drácula y otros relatos sobrenaturales | Cámara Sellada XVII | 12,99 € | **publicada**: https://elgabinetenegro.com/tienda/el-huesped-de-dracula/ (tapa blanda B0HWFS35JP) | ASIN del ebook (2,99 €) |
+| 1435 | La guerra de los mundos: Con las ilustraciones originales de Warwick Goble | Archivo Arcano VII | 27,95 € | **publicada**: https://elgabinetenegro.com/tienda/la-guerra-de-los-mundos/ (tapa dura B0HW7ZKGH9; botones eBook B0HW7ZM666 en amazon.es y Audio Libro B0HW91G7RN en amazon.com) | precios del ebook y del audiolibro para la etiqueta del botón |
+
+- Producto externo, descripción larga y corta a partir de las fichas KDP del Editor Jefe, meta descripción y frase clave de Yoast, portada (y dos láminas de Goble en La guerra de los mundos) con texto alternativo. Copia de lo enviado: `web/fichas/*_alta_2026-12-18.json`.

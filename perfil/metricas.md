@@ -125,3 +125,20 @@ Agregado del canal (10-17 dic): 7 publicaciones, **137 cuentas alcanzadas** (met
 
 Lectura: los dos reels suman 105 de las 137 cuentas alcanzadas (77 %); las imágenes fijas se quedan en 3-8 cuentas, menos que los 46 seguidores. «La primera línea» es la serie que mejor retiene (6 s). Repetir el mismo libro y texto a los tres días (Licántropos) no suma nada.
 Cambios: (1) para la semana del 28-12, dos reels otra vez (esta semana va uno, el de Makt myrkranna, porque Nochebuena y Navidad bajan el uso) y otro «La primera línea» en cuanto haya libro con un arranque famoso; (2) no repetir un libro en menos de una semana, y en las fijas, una pregunta de respuesta en una palabra (elegir entre dos) en vez de preguntas abiertas: seguimos en 0 comentarios. El carrusel del 18 (comentar PIEZA) será la prueba de comentarios.
+
+
+## Por publicación (datos a 24-12, Buffer; semana del 17 al 24-12)
+Agregado del canal (17-24 dic): 7 publicaciones, **149 cuentas alcanzadas** (meta: 150; la semana anterior, 137), 213 vistas, 16 reacciones, **0 comentarios**, 3 guardados (meta cumplida), 0 envíos, 0 seguidores nuevos (según Buffer). Media de visionado en reels: 5,0 s.
+
+| Fecha | Publicación | Formato | Vistas | Alcance | Reacciones | Notas |
+|---|---|---|---|---|---|---|
+| 17-12 | El hombre de arena, «Si te gustó…» | **reel** | 41 | 37 | 4 | 1 guardado; 4,1 s |
+| 18-12 | Lectores de lo oscuro (PIEZA) | carrusel 5 | 38 | 16 | 4 | la mejor fija; 0 comentarios PIEZA |
+| 19-12 | Canterville | imagen | 20 | 9 | 3 | 1 guardado; 44 % de interacción |
+| 20-12 | El libro de las momias | imagen | 6 | 5 | 1 | |
+| 21-12 | El huésped de Drácula | imagen | 10 | 8 | 2 | |
+| 22-12 | Makt myrkranna, «Tres ingredientes» | **reel** | **89** | **71** | 2 | 1 guardado; 5,9 s: la mejor |
+| 23-12 | Reseñas | imagen | 9 | 3 | 0 | solo 1 día de datos; la petición de reseñas ya fue la peor en noviembre |
+
+Lectura: los dos reels suman 108 de las 149 cuentas (72 %). Los lanzamientos en imagen fija alcanzan a 5-8 cuentas.
+Cambios: (1) los lanzamientos, en reel siempre que se pueda; (2) la petición de reseñas sale del muro y pasa a historias; (3) cierres de elección cerrada (I-IV, sí o no) para probar si llega el primer comentario.

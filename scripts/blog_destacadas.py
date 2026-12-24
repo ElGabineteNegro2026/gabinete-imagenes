@@ -39,6 +39,13 @@ def carmilla():
                      "Veinticinco años antes que el conde, hubo una huésped en Estiria.", 62)
 
 
+def guerra():
+    return destacada(N / "la-guerra-de-los-mundos_lamina_windsor.jpg", None,
+                     R3 / "la-guerra-de-los-mundos_frente.jpg", R3 / "la-guerra-de-los-mundos_lomo.jpg",
+                     "Piezas rescatadas  ·  H. G. Wells, 1897", "El dibujante que Wells", "corrigió en su novela",
+                     "Warwick Goble dibujó los primeros trípodes. Al autor no le convencieron.", 63)
+
+
 if __name__ == "__main__":
     SALIDA.mkdir(parents=True, exist_ok=True)
     for n in sys.argv[1:] or ["huesped", "carmilla"]:

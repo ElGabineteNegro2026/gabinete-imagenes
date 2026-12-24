@@ -18,6 +18,7 @@ EP = {
 }
 # id de entrada: (slug del producto o dict propio, episodio)
 MAPA = {
+    1500: ("la-guerra-de-los-mundos", None),
     1477: ("el-huesped-de-dracula", "V"),
     1478: ({"nombre": "Carmilla · Bibliotheca Arcana", "linea": "Edición de coleccionista · 50 ejemplares numerados",
             "url": "https://elgabinetenegro.com/carmilla-bibliotheca-arcana/", "boton": "Apúntate a la lista de espera",

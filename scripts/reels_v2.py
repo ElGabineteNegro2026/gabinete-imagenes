@@ -481,7 +481,117 @@ def reel_makt():
     return [(4.6, e1), (4.8, e2), (5.4, e3), (6.4, e4)], [(3, 2.3)]
 
 
+# ------------------------------------------------------------ reel: El Rey de Amarillo · serie «Si te gustó…» (28-12-2026)
+def reel_amarillo():
+    tapa = RECURSOS / "reyamarillo.jpg"
+    caja = (300, 670, 1140, 1560)  # la ilustración, sin el libro en inglés del pie
+    arte = preparar_arte(tapa, 1300, 2300, caja=(420, 690, 920, 1575), oscuridad=0.12, color=True)
+    arte2 = preparar_arte(tapa, 1300, 2300, caja=(620, 700, 1140, 1560), oscuridad=0.3, color=True)
+    fondo = preparar_arte(tapa, 1300, 2300, caja=caja, oscuridad=0.7, desenfoque=16, color=True)
+    R = fuente("rotulo", 34); T = fuente("titulo", 100); T2 = fuente("titulo", 76); C = fuente("cursiva", 56)
+    cab = capa_lineas([("Si te gustó True Detective…", R, DORADO_CLARO, 0)], 230)
+    l1 = capa_lineas([("Carcosa no nació", T2, "oro", 100), ("en la televisión.", T2, "oro", 120),
+                      ("Nació en el siglo XIX.", C, CREMA, 0)], 1330)
+    l2 = capa_lineas([("Ambrose Bierce", T2, "oro", 92), ("inventó el nombre.", C, CREMA, 130),
+                      ("Robert W. Chambers,", T2, "oro", 92), ("en 1895, lo encerró", C, CREMA, 72),
+                      ("en un libro maldito.", C, CREMA, 0)], 1180)
+    l3 = capa_lineas([("Una obra de teatro", T2, "oro", 100), ("que enloquece", T, "oro", 120),
+                      ("a quien la lee.", T2, "oro", 0)], 820)
+
+    def e1(tl, seg):  # gancho: la figura de amarillo, la frase ya en pantalla
+        img = base_rgba(acabar(encuadre(arte, tl / 4.6, 1.0, 1.1, (0.5, 0.35), (0.5, 0.4)), seg, int(seg * FPS)))
+        marco_v(img)
+        img.alpha_composite(cab[0])
+        revelar(img, l1, tl + 0.6, retardo=0.4)
+        return img
+
+    def e2(tl, seg):  # la ciudad en ruinas
+        img = base_rgba(acabar(encuadre(arte2, tl / 5.2, 1.05, 1.18, (0.4, 0.4), (0.6, 0.55)), seg, int(seg * FPS)))
+        marco_v(img)
+        revelar(img, l2, tl - 0.2, retardo=0.38)
+        return img
+
+    def e3(tl, seg):
+        img = base_rgba(acabar(encuadre(fondo, tl / 3.6, 1.0, 1.06), seg, int(seg * FPS)))
+        marco_v(img)
+        revelar(img, l3, tl - 0.2, retardo=0.38)
+        return img
+
+    e4 = cierre_gabinete(fondo, tapa, None, "El Rey de Amarillo", "Límite Abisal  ·  Vol. VI",
+                         "En la tienda, enlace en la bio.")
+    return [(4.6, e1), (5.2, e2), (3.6, e3), (6.4, e4)], [(3, 2.3)]
+
+
+# ------------------------------------------------------------ reel: cuatro tapas duras para Reyes · serie «¿Cuál abrirías?» (30-12-2026)
+def reel_puertas():
+    R3 = RECURSOS / "3d"
+    casas, drac = RECURSOS / "casas.png", RECURSOS / "dracula.jpg"
+    lic, mom = R3 / "el-libro-de-los-licantropos_frente.jpg", R3 / "el-libro-de-las-momias_frente.jpg"
+    gancho = preparar_arte(casas, 1300, 2300, caja=(290, 520, 740, 1316), oscuridad=0.2)
+    piezas = [  # (frente, lomo, número, título, línea, fondo)
+        (casas, None, "I", "Una casa", "donde ya vive alguien.", preparar_arte(casas, 1200, 2130, caja=(150, 480, 880, 1450), oscuridad=0.66, desenfoque=12)),
+        (drac, None, "II", "Un castillo", "y un final suprimido.", preparar_arte(drac, 1200, 2130, caja=(150, 900, 1260, 2000), oscuridad=0.66, desenfoque=12)),
+        (lic, R3 / "el-libro-de-los-licantropos_lomo.jpg", "III", "Un bosque", "con luna llena.",
+         preparar_arte(N / "el-libro-de-los-licantropos_lamina_cranach.jpg", 1200, 2130, caja=(80, 60, 1840, 2290), oscuridad=0.66, desenfoque=10)),
+        (mom, R3 / "el-libro-de-las-momias_lomo.jpg", "IV", "Una tumba", "que estaba mejor cerrada.",
+         preparar_arte(N / "el-libro-de-las-momias_lamina_roberts.jpg", 1200, 2130, oscuridad=0.66, desenfoque=10)),
+    ]
+    R = fuente("rotulo", 34); T = fuente("titulo", 104); T2 = fuente("titulo", 84); C = fuente("cursiva", 60)
+    cab = capa_lineas([("¿Cuál abrirías?", R, DORADO_CLARO, 0)], 230)
+    l1 = capa_lineas([("Cuatro puertas.", T, "oro", 130), ("Solo puedes", T2, "oro", 104), ("abrir una.", T2, "oro", 0)], 1300)
+    sello = sello_lacre(170)
+
+    def e1(tl, seg):
+        img = base_rgba(acabar(encuadre(gancho, tl / 3.4, 1.0, 1.16, (0.5, 0.45), (0.5, 0.55)), seg, int(seg * FPS)))
+        marco_v(img)
+        img.alpha_composite(cab[0])
+        revelar(img, l1, tl + 0.6, retardo=0.35)
+        return img
+
+    def pieza(fr, lo, num, tit, lin, fondo):
+        capas = capa_lineas([(num, fuente("rotulo", 60), DORADO_CLARO, 0)], 260)
+        txt = capa_lineas([(tit, T, "oro", 110), (lin, C, CREMA, 0)], 1500)
+
+        def e(tl, seg):
+            img = base_rgba(acabar(encuadre(fondo, tl / 3.0, 1.0, 1.08), seg, int(seg * FPS)))
+            estilo.halo(img, (VW / 2, 860), 700, fuerza=0.16)
+            g = sale(tl / 2.0)
+            lib = libro_3d(fr, lo, -44 + 30 * g, alto=900, grosor_rel=None if lo else 0.12)
+            img.alpha_composite(lib, (int(VW / 2 - lib.width / 2), int(860 - lib.height / 2 + 40 * (1 - g))))
+            marco_v(img)
+            revelar(img, capas, tl + 0.3)
+            revelar(img, txt, tl - 0.1, retardo=0.3)
+            return img
+        return e
+
+    l_t = capa_lineas([("¿Cuál abrirías?", T, "oro", 0)], 250)
+    l_b = capa_lineas([("Archivo Arcano  ·  Tapa dura", R, DORADO_CLARO, 74), ("Responde con un número: I, II, III o IV.", fuente("cursiva", 54), CREMA, 0)], 1550)
+    pos = [(300, 620), (780, 620), (300, 1150), (780, 1150)]
+
+    def e6(tl, seg):  # cierre: las cuatro piezas juntas y el sello
+        img = base_rgba(acabar(encuadre(piezas[0][5], tl / 5.4, 1.0, 1.06), seg, int(seg * FPS)))
+        estilo.halo(img, (VW / 2, 880), 760, fuerza=0.16)
+        for k, ((fr, lo, *_), (x, y)) in enumerate(zip(piezas, pos)):
+            a = suave((tl + 0.25 - 0.12 * k) / 0.4)
+            if a <= 0:
+                continue
+            lib = libro_3d(fr, lo, -24 + 3 * math.sin(tl * 1.2 + k), alto=470, grosor_rel=None if lo else 0.12)
+            if a < 1:
+                lib.putalpha(lib.getchannel("A").point(lambda v: int(v * a)))
+            img.alpha_composite(lib, (int(x - lib.width / 2), int(y - lib.height / 2)))
+        marco_v(img)
+        revelar(img, l_t, tl + 0.2)
+        estampar(img, sello, VW / 2, 885, tl - 1.6)
+        revelar(img, l_b, tl - 0.7, retardo=0.3)
+        logo_v(img, y=1755, ancho=230, alfa=suave((tl - 1.8) / 0.5))
+        return img
+
+    return [(3.4, e1)] + [(2.9, pieza(*p)) for p in piezas] + [(5.4, e6)], [(5, 1.6)]
+
+
 REELS = {
+    "amarillo": (reel_amarillo, "publicaciones/2026-12-28_semana/2026-12-28_reel_rey_amarillo.mp4", 16.8),
+    "puertas": (reel_puertas, "publicaciones/2026-12-28_semana/2026-12-30_reel_cual_abririas.mp4", 16.0),
     "licantropos": (reel_licantropos, "publicaciones/2026-12-07_semana/2026-12-11_reel_licantropos.mp4", 15.0),
     "lovecraft": (reel_lovecraft, "publicaciones/2026-12-14_semana/2026-12-14_reel_lovecraft.mp4", 16.5),
     "hoffmann": (reel_hoffmann, "publicaciones/2026-12-14_semana/2026-12-17_reel_hoffmann.mp4", 17.8),

@@ -1,9 +1,10 @@
 # Semana del 28 de diciembre de 2026 al 3 de enero de 2027
 
 Publicaciones a las 19:00 (Madrid); historias a las 12:00. Scripts: `scripts/semana_2026_12_28.py` (fijas e historias) y `scripts/reels_v2.py amarillo puertas` (reels).
+Enlaces raw fijados al commit `088ff43` (comprobados: 200). `upload_asset` sigue pidiendo reconectar Buffer: programado con el enlace raw en el asset.
 Las de CONSULTA están preparadas y **no programadas**.
 
-## Lunes 28 · Reel: El Rey de Amarillo, serie «Si te gustó…» · HABITUAL
+## Lunes 28 · Reel: El Rey de Amarillo, serie «Si te gustó…» · HABITUAL · PROGRAMADA el 24-12 (Buffer 6b2d5e1d17c09749fe0f6bd9)
 Vídeo: `2026-12-28_reel_rey_amarillo.mp4`. Datos (Wikipedia): Bierce, «An Inhabitant of Carcosa»; Chambers, 1895; *True Detective*, primera temporada, 2014.
 
 Texto:
@@ -17,10 +18,10 @@ El Rey de Amarillo, de Robert W. Chambers, está en Límite Abisal, volumen VI. 
 
 #elreydeamarillo #carcosa #truedetective #horrorcósmico #límiteabisal
 
-## Martes 29 · Historia con enlace: El libro de los licántropos · HABITUAL (Reyes, traspaso del Director Comercial del 23-12)
+## Martes 29 · Historia con enlace: El libro de los licántropos · HABITUAL · PROGRAMADA el 24-12 (Buffer 6b2d5e1f7d6a8c0c2284c030) (Reyes, traspaso del Director Comercial del 23-12)
 Imagen: `2026-12-29_historia_licantropos.jpg` · Enlace: https://elgabinetenegro.com/tienda/el-libro-de-los-licantropos/
 
-## Miércoles 30 · Reel: cuatro tapas duras para Reyes, serie «¿Cuál abrirías?» · HABITUAL (sin precios ni plazos de entrega)
+## Miércoles 30 · Reel: cuatro tapas duras para Reyes, serie «¿Cuál abrirías?» · HABITUAL · PROGRAMADA el 24-12 (Buffer 6b2d5e1e61e424a9f8abb16f) (sin precios ni plazos de entrega)
 Vídeo: `2026-12-30_reel_cual_abririas.mp4`
 
 Texto:
@@ -39,7 +40,7 @@ Responde con un número: I, II, III o IV. Y mándaselo a quien tenga que escribi
 
 ## Viernes 1 · La guerra de los mundos · ya PROGRAMADA (Buffer 6b24f9bf53ff05cb2915a64d)
 
-## Sábado 2 · En las montañas de la locura · HABITUAL (curiosidad + libro)
+## Sábado 2 · En las montañas de la locura · HABITUAL · PROGRAMADA el 24-12 (Buffer 6b2d5e0d7d6a8c0c2284a512) (curiosidad + libro)
 Imagen: `2027-01-02_montanas.jpg`. Datos (Wikipedia): escrita en febrero-marzo de 1931; Farnsworth Wright (*Weird Tales*) la rechaza en julio de 1931, sobre todo por su extensión; *Astounding Stories*, febrero-abril de 1936.
 
 Texto:
@@ -55,7 +56,7 @@ Elige: ¿el hielo de la Antártida o el fondo del mar?
 
 Alt: Lovecraft, escrita en 1931. Título: La rechazaron por demasiado larga. El libro En las montañas de la locura, de H. P. Lovecraft, visto en tres dimensiones; en la portada, una expedición avanza por el hielo hacia una montaña coronada de torres. Debajo: Tardó casi cinco años en publicarse. Hoy es un clásico del horror cósmico.
 
-## Domingo 3 · Historia con enlace: El libro de las momias · HABITUAL
+## Domingo 3 · Historia con enlace: El libro de las momias · HABITUAL · PROGRAMADA el 24-12 (Buffer 6b2d5e1f61e424a9f8abb18a)
 Imagen: `2027-01-03_historia_momias.jpg` · Enlace: https://elgabinetenegro.com/tienda/el-libro-de-las-momias/
 
 ## Domingo 3 · El fantasma de la Ópera, ya disponible · CONSULTA (sin ficha en la tienda)

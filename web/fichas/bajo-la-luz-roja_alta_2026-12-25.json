@@ -1,0 +1,33 @@
+{
+ "name": "Bajo la luz roja. Cuentos crueles",
+ "regular_price": "14.95",
+ "external_url": "https://www.amazon.es/dp/B0HX49YKC9",
+ "button_text": "Tapa blanda | 14,95€",
+ "categories": [
+  {
+   "id": 25
+  }
+ ],
+ "images": [
+  {
+   "src": "https://raw.githubusercontent.com/ElGabineteNegro2026/gabinete-imagenes/088ff434f51f7e9dc10d86567613ad33e35b79ce/recursos/novedades/bajo-la-luz-roja_portada.jpg",
+   "name": "bajo-la-luz-roja_portada",
+   "alt": "Portada de Bajo la luz roja, de Maurice Level, Cámara Sellada vol. XVIII: un hombre inclinado sobre una fotografía a la luz de un farol rojo."
+  }
+ ],
+ "short_description": "<p>Aquí no hay fantasmas ni monstruos. Hay hombres corrientes, una habitación cerrada y una decisión que ya no tiene vuelta atrás.</p>\n<p>Maurice Level (1875-1926) publicó sus cuentos en los diarios de París, y muchos se llevaron al escenario del Grand-Guignol. Lovecraft los elogió. Son breves, secos y crueles, y no suelen acabar bien.</p>\n<p><a href=\"https://www.amazon.es/dp/B0HX134B6F\" class=\"su-button su-button-style-ghost\" style=\"color:#ffcea5;background-color:#ffc89a;border-color:#cca07c;border-radius:0px\" target=\"_blank\" rel=\"noopener noreferrer\"><span style=\"color:#ffcea5;padding:0px 24px;font-size:18px;line-height:36px;border-color:#ffd9b9;border-radius:0px\"> eBook | 4,99€</span></a></p>",
+ "description": "<p>Aquí no hay fantasmas ni monstruos. Hay hombres corrientes, una habitación cerrada y una decisión que ya no tiene vuelta atrás.</p>\n<p>Maurice Level (1875-1926) publicó sus cuentos en los diarios de París, y muchos se llevaron al escenario del Grand-Guignol. Lovecraft los elogió. Son breves, secos y crueles, y no suelen acabar bien.</p>\n<p><strong>Ficha:</strong> Colección Cámara Sellada, vol. XVIII · 172 páginas · tapa blanda · ISBN 9798155205616.</p>",
+ "slug": "bajo-la-luz-roja",
+ "type": "external",
+ "status": "publish",
+ "meta_data": [
+  {
+   "key": "_yoast_wpseo_metadesc",
+   "value": "Bajo la luz roja, de Maurice Level: cuentos crueles de un autor del Grand-Guignol, sin fantasmas y sin consuelo. Cámara Sellada, vol. XVIII."
+  },
+  {
+   "key": "_yoast_wpseo_focuskw",
+   "value": "Bajo la luz roja"
+  }
+ ]
+}

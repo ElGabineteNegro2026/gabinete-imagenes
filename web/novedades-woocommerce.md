@@ -70,3 +70,12 @@ Hecho en cada ficha: producto externo, botón «Tapa blanda | precio», descripc
 | 1435 | La guerra de los mundos: Con las ilustraciones originales de Warwick Goble | Archivo Arcano VII | 27,95 € | **publicada**: https://elgabinetenegro.com/tienda/la-guerra-de-los-mundos/ (tapa dura B0HW7ZKGH9; botones eBook B0HW7ZM666 en amazon.es y Audio Libro B0HW91G7RN en amazon.com) | — (botones «eBook | 4,99€» y «Audio Libro | 4,99€», precios del responsable, 18-12) |
 
 - Producto externo, descripción larga y corta a partir de las fichas KDP del Editor Jefe, meta descripción y frase clave de Yoast, portada (y dos láminas de Goble en La guerra de los mundos) con texto alternativo. Copia de lo enviado: `web/fichas/*_alta_2026-12-18.json`.
+
+
+## 25-12-2026: dos altas (aprobadas por el responsable)
+| ID | Producto | Colección | Precio | Estado | Falta |
+|---|---|---|---|---|---|
+| 1503 | El fantasma de la Ópera: Con las ilustraciones originales de André Castaigne | Archivo Arcano VIII | 27,95 € | **publicada**: https://elgabinetenegro.com/tienda/el-fantasma-de-la-opera/ (tapa dura B0HX8XWMMF) | portada en mayor resolución (la actual mide 540×860) |
+| 1505 | Bajo la luz roja. Cuentos crueles | Cámara Sellada XVIII | 14,95 € | **publicada**: https://elgabinetenegro.com/tienda/bajo-la-luz-roja/ (tapa blanda B0HX49YKC9; botón eBook 4,99 € B0HX134B6F) | portada en mayor resolución (625×1000); confirmar que ya se puede comprar en Amazon |
+
+- Copia de lo enviado: `web/fichas/*_alta_2026-12-25.json`. Amazon pide captcha desde aquí: la disponibilidad no se pudo comprobar.

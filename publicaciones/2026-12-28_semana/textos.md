@@ -2,7 +2,7 @@
 
 Publicaciones a las 19:00 (Madrid); historias a las 12:00. Scripts: `scripts/semana_2026_12_28.py` (fijas e historias) y `scripts/reels_v2.py amarillo puertas` (reels).
 Enlaces raw fijados al commit `088ff43` (comprobados: 200). `upload_asset` sigue pidiendo reconectar Buffer: programado con el enlace raw en el asset.
-Las de CONSULTA están preparadas y **no programadas**.
+Las dos de CONSULTA (El fantasma de la Ópera y Bajo la luz roja) se aprobaron y programaron el 25-12.
 
 ## Lunes 28 · Reel: El Rey de Amarillo, serie «Si te gustó…» · HABITUAL · PROGRAMADA el 24-12 (Buffer 6b2d5e1d17c09749fe0f6bd9)
 Vídeo: `2026-12-28_reel_rey_amarillo.mp4`. Datos (Wikipedia): Bierce, «An Inhabitant of Carcosa»; Chambers, 1895; *True Detective*, primera temporada, 2014.
@@ -59,7 +59,7 @@ Alt: Lovecraft, escrita en 1931. Título: La rechazaron por demasiado larga. El 
 ## Domingo 3 · Historia con enlace: El libro de las momias · HABITUAL · PROGRAMADA el 24-12 (Buffer 6b2d5e1f61e424a9f8abb18a)
 Imagen: `2027-01-03_historia_momias.jpg` · Enlace: https://elgabinetenegro.com/tienda/el-libro-de-las-momias/
 
-## Domingo 3 · El fantasma de la Ópera, ya disponible · CONSULTA (sin ficha en la tienda)
+## Domingo 3 · El fantasma de la Ópera, ya disponible · APROBADA y PROGRAMADA el 25-12 (Buffer 6b2edf8db240e18b87aaf666); ficha 1503
 Imagen: `2027-01-03_fantasma_opera_CONSULTA.jpg`. Tapa dura en Amazon (B0HX8XWMMF, 27,95 €). Hace falta publicar antes la ficha (`web/propuestas_2026-12-24.md`). Datos (Wikipedia): *Le Gaulois*, 23-9-1909 a 8-1-1910; Castaigne ilustró la edición estadounidense de 1911; bajo el Palais Garnier hay una gran cisterna.
 
 Texto:
@@ -75,7 +75,7 @@ Archivo Arcano, volumen VIII: tapa dura, traducción nueva y las ilustraciones d
 
 Alt: Archivo Arcano, vol. VIII, ya disponible. Título: Bajo la Ópera de París hay agua de verdad. El libro El fantasma de la Ópera, de Gaston Leroux, en tapa dura negra con marco de bronce; en la portada, un hombre con capa, media cara cubierta y un farol rojo en los sótanos del teatro. Debajo: con las ilustraciones de André Castaigne. Tapa dura. Traducción nueva.
 
-## Semana del 4-1 (propuesta: martes 5) · Bajo la luz roja, ya disponible · CONSULTA (sin ficha en la tienda)
+## Martes 5-1 · Bajo la luz roja, ya disponible · APROBADA y PROGRAMADA el 25-12 (Buffer 6b2edf8d20526577bb81b670); ficha 1505
 Imagen: `2027-01-05_luz_roja_CONSULTA.jpg`. Tapa blanda B0HX49YKC9 (14,95 €) y ebook B0HX134B6F. No decir «inédito» ni «primera traducción». Datos (Wikipedia en francés): Level, 1875-1926; estudió medicina; cuentos en *Le Journal* y *Le Matin*; adaptaciones en el Grand-Guignol.
 
 Texto:

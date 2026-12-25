@@ -1,0 +1,33 @@
+{
+ "name": "El fantasma de la Ópera: Con las ilustraciones originales de André Castaigne",
+ "regular_price": "27.95",
+ "external_url": "https://www.amazon.es/dp/B0HX8XWMMF",
+ "button_text": "Tapa dura | 27,95€",
+ "categories": [
+  {
+   "id": 24
+  }
+ ],
+ "images": [
+  {
+   "src": "https://raw.githubusercontent.com/ElGabineteNegro2026/gabinete-imagenes/088ff434f51f7e9dc10d86567613ad33e35b79ce/recursos/3d/el-fantasma-de-la-opera_frente.jpg",
+   "name": "el-fantasma-de-la-opera_portada",
+   "alt": "Portada de El fantasma de la Ópera, de Gaston Leroux, Archivo Arcano vol. VIII, tapa dura negra con marco de bronce: un hombre con capa y un farol rojo en los sótanos del teatro."
+  }
+ ],
+ "short_description": "<p>En los sótanos de la Ópera de París vive alguien que reserva siempre el mismo palco, cobra un sueldo y no perdona una negativa. Los tramoyistas lo llaman el fantasma. Christine Daaé, que ha aprendido a cantar con él sin verlo, lo llama el Ángel de la Música.</p>\n<p>Gaston Leroux publicó la novela por entregas en <em>Le Gaulois</em> entre 1909 y 1910 y la contó como una investigación. Edición en tapa dura, en traducción nueva, con las ilustraciones de André Castaigne, prólogo y apéndice.</p>",
+ "description": "<p>En los sótanos de la Ópera de París vive alguien que reserva siempre el mismo palco, cobra un sueldo y no perdona una negativa. Los tramoyistas lo llaman el fantasma. Christine Daaé, que ha aprendido a cantar con él sin verlo, lo llama el Ángel de la Música.</p>\n<p>Gaston Leroux publicó la novela por entregas en <em>Le Gaulois</em> entre 1909 y 1910 y la contó como una investigación. Edición en tapa dura, en traducción nueva, con las ilustraciones de André Castaigne, prólogo y apéndice.</p>\n<p><strong>Ficha:</strong> Colección Archivo Arcano, vol. VIII · 348 páginas · tapa dura · ISBN 9798155640530 · Traducción: El Gabinete Negro.</p>",
+ "slug": "el-fantasma-de-la-opera",
+ "type": "external",
+ "status": "publish",
+ "meta_data": [
+  {
+   "key": "_yoast_wpseo_metadesc",
+   "value": "El fantasma de la Ópera, de Gaston Leroux, en traducción nueva y tapa dura, con las ilustraciones de André Castaigne. Archivo Arcano, vol. VIII."
+  },
+  {
+   "key": "_yoast_wpseo_focuskw",
+   "value": "El fantasma de la Ópera"
+  }
+ ]
+}

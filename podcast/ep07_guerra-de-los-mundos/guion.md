@@ -1,6 +1,6 @@
 # Archivos Prohibidos VII · La guerra de los mundos
 
-**BORRADOR, pendiente de aprobación** (25-12-2026). Fecha propuesta: jueves 7 de enero de 2027.
+**Texto aprobado por el responsable el 25-12-2026.** Se publicará probablemente antes del 7 de enero de 2027 (el cierre vale para cualquier fecha).
 
 Formato de los episodios IV y V: Beatriz abre y cierra; Salva narra seguido el bloque central, en tono documental. Solo dos voces, sin diálogo entre ellas y sin tercera voz: las citas las lee Salva. Entre capítulos, cortinilla musical.
 
@@ -132,7 +132,7 @@ En Europa, mientras hablaban, las ciudades llevaban meses ardiendo de verdad. Aq
 
 Solemos recordar *La guerra de los mundos* por una noche de radio, o por una película. Pero lo que inquieta de verdad está en la primera página, y no son los trípodes. Es la sospecha de que alguien pueda mirarnos como nosotros hemos mirado a otros.
 
-H. G. Wells murió en Londres en agosto de 1946. Su obra acaba de entrar en el dominio público en España, el 1 de enero de este año. Y nosotros hemos querido volver al principio.
+H. G. Wells murió en Londres en agosto de 1946. Su obra entra en el dominio público en España el 1 de enero de 2027. Y nosotros hemos querido volver al principio.
 
 *La guerra de los mundos* es el séptimo volumen de Archivo Arcano, nuestra colección ilustrada en tapa dura. Es una traducción nueva del texto íntegro de 1898, con el pasaje del folleto en su sitio y, a su lado, dieciséis láminas de Warwick Goble a página completa. Así puedes mirar los dibujos y decidir tú quién tenía razón. También está en ebook y en audiolibro. Lo encontrarás en elgabinetenegro.com, y tienes el enlace en la descripción del episodio.
 

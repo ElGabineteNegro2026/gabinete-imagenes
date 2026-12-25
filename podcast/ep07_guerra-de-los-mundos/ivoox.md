@@ -1,4 +1,4 @@
-# iVoox · Episodio VII (borrador)
+# iVoox · Episodio VII
 
 **Título:** La guerra de los mundos: Wells, sus marcianos y la noche de Orson Welles · Archivos Prohibidos VII
 

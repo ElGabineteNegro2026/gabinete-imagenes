@@ -14,4 +14,4 @@ Woking «wóuking» · Maybury «méiberi» · Horsell «jórsel» · Surrey «s
 - Citas de la novela: traducción de la casa (`gabinete-editorial/proyectos/la-guerra-de-los-mundos/texto`), I.1, I.4 y II.2.
 - Wells, Woking, Frank, carta a Elizabeth Healey, Goble y San Antonio: prólogo y apéndice de la edición.
 - Emisión de 1938 (cuatro avisos, 2 % de audiencia, Readick, titular del *New York Times*, Pooley y Socolow, diálogo Wells-Welles): https://en.wikipedia.org/wiki/The_War_of_the_Worlds_(1938_radio_drama)
-- Quito, 12-2-1949: las fuentes discrepan entre cinco y siete muertos o más; el guion lo dice. https://www.elcomercio.com/actualidad/y-ustedes-radio-quito/ · https://lapatilla.com/2022/03/26/marcianos-invadieron-quito/
+- Quito, 12-2-1949: las fuentes discrepan entre cinco y siete muertos o más; el guion lo dice. https://www.elcomercio.com/actualidad/y-ustedes-radio-quito/ · https://lapatilla.com/2022/03/26/marcianos-invadieron-quito/ (vistas solo como resultados de búsqueda)

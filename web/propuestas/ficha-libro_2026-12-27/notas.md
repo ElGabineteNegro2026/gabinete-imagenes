@@ -10,3 +10,8 @@ Fragmento `web/snippets/gabinete-ficha-libro.php`, limitado al producto 1503 (El
 - Imágenes en `web/fichas/img/`: libro en 3D con el lomo real (PDF de cubierta a 300 ppp) y dos láminas del libro impreso. Al activarlo se copian solas a la biblioteca de medios.
 - No se usa la lámina «Christine a los pies de Erik» de la maqueta: en el interior impreso (pág. 280) el pliegue del escaneo deja a Christine sin cabeza (pendiente de decisión del responsable).
 - La cabecera y el pie cambian de letra y color solo en esta ficha.
+
+## 27-12-2026 · Publicada en todo el catálogo
+Formato estándar de la tienda por decisión del responsable, con las tres mejoras (formatos con precio, fragmento, páginas interiores).
+Versión 2 del fragmento activa en Code Snippets (n.º 10, «Ficha de libro (todo el catálogo)»). 52 fichas comprobadas en vivo a 1366 y 390 px.
+Cómo añadir un libro: `web/fichas/LEEME.md`.

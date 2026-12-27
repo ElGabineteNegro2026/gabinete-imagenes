@@ -19,3 +19,6 @@ interiores con su pie, fragmento para leer y datos de la edición. `sinopsis` y 
 4. Al entrar en el escritorio se importan los datos y se copian las imágenes a la biblioteca. Vaciar la caché (LiteSpeed y CDN de Hostinger).
 
 El fragmento de texto no debe desvelar la trama. Las láminas de los expedientes y del apéndice, tampoco.
+
+Si una imagen se queda sin copiar (WooCommerce → Estado → Acciones programadas → «gabinete_ficha_copiar», fallida), basta con repetir los
+pasos 3 y 4 con un commit más reciente: vuelve a lanzar la copia y se salta las que ya están.

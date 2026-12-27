@@ -1,0 +1,40 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Maqueta · Ficha de libro</title><style>
+@font-face{font-family:Playfair;src:url(../../../fuentes/playfair-display-latin-600-normal.ttf)}
+@font-face{font-family:Cinzel;src:url(../../../fuentes/cinzel-latin-500-normal.ttf)}
+@font-face{font-family:Cormorant;font-weight:500;src:url(../../../fuentes/cormorant-garamond-latin-500-normal.ttf)}
+@font-face{font-family:Cormorant;font-weight:700;src:url(../../../fuentes/cormorant-garamond-latin-700-normal.ttf)}
+@font-face{font-family:Cormorant;font-style:italic;font-weight:500;src:url(../../../fuentes/cormorant-garamond-latin-500-italic.ttf)}
+:root{--n:#0B0B0B;--o:#C9A24B;--v:#0F3D2E;--vo:#0a1f19;--c:#EFE6D2;--c2:#bdb5a3;--l:rgba(201,162,75,.3)}
+*{box-sizing:border-box;margin:0}body{background:var(--n);color:var(--c);font:500 21px/1.5 Cormorant,serif}a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.w{max-width:1160px;margin:auto;padding:0 28px}.r{font:500 13px/1.5 Cinzel;letter-spacing:.14em;text-transform:uppercase;color:var(--o)}
+header{border-bottom:1px solid var(--l);background:var(--vo)}header .w{display:flex;align-items:center;justify-content:space-between;height:76px}header img{width:190px}nav{display:flex;gap:30px;font:500 14px Cinzel}.menu{display:none;width:26px;height:16px;border-top:2px solid var(--o);border-bottom:2px solid var(--o)}
+.hero{background:radial-gradient(ellipse at 27% 45%,var(--v),transparent 58%)}
+.g{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:64px;align-items:center;padding-top:26px;padding-bottom:64px}.miga{padding-top:26px;font-size:18px;color:var(--c2)}
+.lib{display:flex;justify-content:center}.lib img{width:400px;filter:drop-shadow(0 26px 34px rgba(0,0,0,.65))}
+h1{font:600 60px/1.08 Playfair;margin:12px 0 10px}h2{font:600 36px/1.2 Playfair;margin-bottom:22px}
+.au{font-size:25px;font-style:italic;color:var(--o)}.sub{color:var(--c2);margin-bottom:22px}.sin{font-size:23px;max-width:33em}
+.compra{margin-top:28px;border-top:1px solid var(--l);padding-top:24px;display:flex;align-items:center;gap:26px}.precio{font:600 34px Playfair;white-space:nowrap}.precio small{display:block;font:500 18px Cormorant;color:var(--c2)}
+.b{background:var(--o);color:var(--n);font:500 16px Cinzel;padding:19px 34px;text-align:center;font-weight:700}.b:hover{background:#dcb966}.nota{font-size:18px;color:var(--c2);margin-top:14px}
+section{padding:64px 0;border-top:1px solid var(--l)}.lam{background:var(--vo)}.lams{display:grid;grid-template-columns:4fr 3fr 5fr;gap:48px;align-items:center}.lams img{border:1px solid var(--l);width:100%;height:480px;object-fit:cover;object-position:50% 70%}.lams img+img{object-position:50% 0}
+.d{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:72px}.d p+p{margin-top:16px}dl{display:grid;grid-template-columns:auto 1fr;gap:0 24px;font-size:20px}dt,dd{padding:9px 0;border-bottom:1px solid var(--l)}dt{color:var(--o)}
+.rel{display:grid;grid-template-columns:repeat(4,1fr);gap:30px}.rel img{width:100%;aspect-ratio:2/3;object-fit:cover}.rel h3{font:600 20px/1.25 Playfair;margin:16px 0 4px}.rel p{color:var(--c2);font-size:19px;line-height:1.3}
+footer{background:var(--vo);border-top:1px solid var(--l);padding:46px 0}footer .w{display:flex;justify-content:space-between;align-items:center}footer img{width:230px}footer p{font:600 25px/1.3 Playfair;text-align:right}.fija{display:none}
+@media(max-width:760px){body{font-size:20px}.w{padding:0 20px}nav{display:none}.menu{display:block}header .w{height:64px}header img{width:165px}
+.g{grid-template-columns:1fr;gap:26px;padding-top:16px;padding-bottom:44px}.miga{padding-top:16px;font-size:17px}.hero{background:radial-gradient(ellipse at 50% 22%,var(--v),transparent 60%)}.lib img{width:230px}h1{font-size:42px}h2{font-size:30px}.sin{font-size:21px}.compra{flex-direction:column;align-items:stretch;gap:18px}
+section{padding:44px 0}.lams{grid-template-columns:1fr 1fr;gap:14px}.lams div{grid-column:1/-1;order:-1}.lams img{height:250px}.d{grid-template-columns:1fr;gap:40px}.rel{grid-template-columns:1fr 1fr;gap:26px 16px}.rel h3{font-size:18px}
+footer{padding-bottom:120px}footer .w{flex-direction:column;gap:24px}footer p{text-align:center}
+.fija{display:flex;position:fixed;bottom:0;left:0;right:0;background:var(--n);border-top:1px solid var(--o);padding:11px 16px;justify-content:space-between;align-items:center;gap:14px}.fija .precio{font-size:23px}.fija .b{font-size:14px;padding:15px 18px}}
+</style></head><body>
+<header><div class="w"><a href="#"><img src="img/logo.png" alt="El Gabinete Negro"></a><nav><a href="#">Colecciones</a><a href="#">Librería</a><a href="#">Los archivos</a><a href="#">Podcast</a></nav><div class="menu"></div></div></header>
+<div class="hero"><div class="w"><p class="miga">Librería / Archivo Arcano</p><div class="g"><div class="lib"><img src="img/libro.png" alt="El fantasma de la Ópera, en tapa dura"></div><div>
+<p class="r">Archivo Arcano, volumen VIII</p><h1>El fantasma de&nbsp;la&nbsp;Ópera</h1><p class="au">Gaston Leroux</p><p class="sub">Con las ilustraciones originales de André Castaigne</p>
+<p class="sin">En los sótanos de la Ópera de París vive alguien que reserva siempre el mismo palco, cobra un sueldo y no perdona una negativa. Los tramoyistas lo llaman el fantasma. Christine Daaé, que ha aprendido a cantar con él sin verlo, lo llama el Ángel de la Música.</p>
+<div class="compra"><p class="precio">27,95 €<small>Tapa dura, 348 páginas</small></p><a class="b" href="https://www.amazon.es/dp/B0HX8XWMMF">Comprar en Amazon</a></div><p class="nota">La compra y el envío los gestiona Amazon.</p></div></div></div></div>
+<section class="lam"><div class="w lams"><img src="img/lamina1.jpg" alt="La Muerte Roja baja la escalinata de la Ópera"><img src="img/lamina2.jpg" alt="Christine, a los pies de Erik"><div><h2>El libro por dentro</h2><p>André Castaigne puso imagen a la novela para su edición estadounidense de 1911: la escalinata en pleno baile de máscaras, la Muerte Roja, Christine a los pies de Erik. Esta edición recupera sus ilustraciones en blanco y negro.</p></div></div></section>
+<section><div class="w d"><div><h2>Una investigación, no un cuento</h2><p>Leroux era periodista, y se nota. Publicó la novela por entregas en el diario <em>Le Gaulois</em>, entre septiembre de 1909 y enero de 1910, y la armó como un caso: con testigos, papeles y un narrador convencido de que el fantasma existió.</p><p>Parte de su escenario es real. Bajo el edificio hay de verdad una gran cisterna, que en el libro se convierte en el lago de Erik.</p></div>
+<dl><dt>Colección</dt><dd>Archivo Arcano, VIII</dd><dt>Formato</dt><dd>Tapa dura</dd><dt>Páginas</dt><dd>348</dd><dt>Incluye</dt><dd>Prólogo y apéndice</dd><dt>Traducción</dt><dd>El Gabinete Negro</dd><dt>ISBN</dt><dd>9798155640530</dd></dl></div></section>
+<section><div class="w"><h2>Más piezas de Archivo Arcano</h2><div class="rel">
+<a href="#"><img src="img/guerra.jpg" alt=""><h3>La guerra de los mundos</h3><p>H. G. Wells<br>27,95 €</p></a><a href="#"><img src="img/casas.jpg" alt=""><h3>El libro de las casas encantadas</h3><p>Antología<br>34,49 €</p></a><a href="#"><img src="img/licantropos.jpg" alt=""><h3>El libro de los licántropos</h3><p>Antología<br>24,95 €</p></a><a href="#"><img src="img/momias.jpg" alt=""><h3>El libro de las momias</h3><p>Antología<br>24,95 €</p></a></div></div></section>
+<footer><div class="w"><img src="img/logo.png" alt=""><p>No publicamos libros.<br>Rescatamos piezas.</p></div></footer>
+<div class="fija"><p class="precio">27,95 €</p><a class="b" href="https://www.amazon.es/dp/B0HX8XWMMF">Comprar en Amazon</a></div>
+</body></html>

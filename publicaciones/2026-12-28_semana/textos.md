@@ -90,3 +90,27 @@ Bajo la luz roja. Cuentos crueles, en Cámara Sellada, volumen XVIII. Ya disponi
 #mauricelevel #grandguignol #cuentoscrueles #cámarasellada #librosdeterror
 
 Alt: Cámara Sellada, vol. XVIII, ya disponible. Título: Sin fantasmas. Y da más miedo. El libro Bajo la luz roja, de Maurice Level, visto en tres dimensiones; en la portada, un hombre inclinado sobre una fotografía a la luz de un farol rojo. Debajo: Cuentos crueles, de Maurice Level. Un autor del Grand-Guignol de París.
+
+---
+# Añadido el 27-12: podcast, episodio VII (La guerra de los mundos)
+Publicado en iVoox el 27-12-2026 (16 min): https://www.ivoox.com/guerra-mundos-wells-sus-marcianos-audios-mp3_rf_185936595_1.html
+Script: `scripts/podcast_ep07.py`. Lámina: Warwick Goble, dominio público (ver CREDITOS.md de las láminas en gabinete-editorial). Datos verificados en `podcast/ep07_guerra-de-los-mundos/notas.md`.
+
+## Domingo 27, 21:00 · Historia con enlace al episodio · HABITUAL
+Imagen: `2026-12-27_historia_podcast_ep07.jpg` · Enlace: https://go.ivoox.com/rf/185936595
+
+## Martes 29, 19:00 · Podcast VII: ¿De verdad huyó un país entero? · HABITUAL
+Imagen: `2026-12-29_podcast_ep07.jpg`. Se programa cuando salga la del domingo 27 a las 19:00 (límite de 10 en Buffer).
+
+Texto:
+El 30 de octubre de 1938, Orson Welles llevó a los marcianos a la radio. A la mañana siguiente, los periódicos hablaban de familias que huían y de una histeria nacional.
+
+Aquella misma noche, una empresa de audiencias había llamado a unos cinco mil hogares. Solo el dos por ciento estaba escuchando a Welles. Hubo gente asustada, pero el país en fuga no aparece por ninguna parte.
+
+En el séptimo episodio de Archivos Prohibidos abrimos el expediente de La guerra de los mundos: de dónde sacó H. G. Wells a sus marcianos, quién fue el primero en dibujarlos y qué pasó de verdad aquella noche. En iVoox, enlace en la bio.
+
+Si hubieras encendido la radio a mitad del programa, ¿te lo habrías creído? ¿Sí o no?
+
+#laguerradelosmundos #orsonwelles #hgwells #archivosprohibidos #podcastdeterror
+
+Alt: Archivos Prohibidos, episodio VII. Título: ¿De verdad huyó un país entero? Lámina de Warwick Goble en sepia: un trípode marciano avanza sobre unas patas de celosía y atrapa a personas con sus tentáculos. Debajo: Wells, sus marcianos y la noche de Orson Welles, 30 de octubre de 1938. El episodio ya está en iVoox.

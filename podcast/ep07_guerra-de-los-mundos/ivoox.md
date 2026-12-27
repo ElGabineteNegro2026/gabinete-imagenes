@@ -1,5 +1,7 @@
 # iVoox · Episodio VII
 
+**PUBLICADO en iVoox el 27-12-2026**: https://go.ivoox.com/rf/185936595
+
 Formato de la casa (indicado por el responsable el 27-12-2026, a partir del episodio VI): escena de apertura · «En este … expediente de El Gabinete Negro: Archivos Prohibidos abrimos…» · tema en una frase · libro, colección y enlace · pregunta al oyente · frase de cierre · firma «La oscuridad también se lee» · enlace a la web. Siempre 5 etiquetas.
 
 **Título:** La guerra de los mundos: Wells, sus marcianos y la noche de Orson Welles · Archivos Prohibidos VII

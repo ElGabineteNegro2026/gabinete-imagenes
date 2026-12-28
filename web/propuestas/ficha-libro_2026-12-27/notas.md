@@ -28,4 +28,4 @@ Encargo de Benjamín. Publicado como fragmento n.º 11 de Code Snippets, «Estil
 - **Librería** (página 34): se pinta sola con los libros publicados de las cuatro colecciones, del más nuevo al más antiguo. Lo que se cambie en esa página con Elementor no se ve mientras el fragmento esté activo.
 - Los filtros tienen enlace propio: `/libreria/#limite-abisal`, `#camara-sellada`, `#archivo-arcano`, `#archivo-lupin`.
 - Comprobado en la web a 1366 y 390 px: 21 páginas, las 52 fichas, el carrito y el pago.
-- Fallo anterior, sin tocar: la página de error 404 sale vacía (solo cabecera y pie). Falta un `rewind_posts()` probable en `gabinete-404.php`.
+- Página de error 404: salía vacía (solo cabecera y pie) porque faltaba un `rewind_posts()` en `gabinete-404.php`. Corregido el 28-12.

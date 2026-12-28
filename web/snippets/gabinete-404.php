@@ -27,6 +27,7 @@ add_action( 'template_redirect', function () {
 	$wp_query->the_post();
 	$post = $pagina;
 	setup_postdata( $post );
+	rewind_posts(); // La plantilla recorre la consulta desde el principio: sin esto, la página salía vacía.
 
 	status_header( 404 );
 	nocache_headers();

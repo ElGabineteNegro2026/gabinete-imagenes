@@ -19,3 +19,13 @@ Cómo añadir un libro: `web/fichas/LEEME.md`.
 28-12-2026: corregido un fallo de la versión 2. WooCommerce guarda los botones como `[su_button]` y la API pública los devuelve ya convertidos
 en enlaces, así que en la copia de prueba salían y en la web no: 40 fichas estuvieron sin enlaces de ebook y audiolibro del 27 al 28-12.
 Al probar en local, guardar los textos con los `[su_button]` sin convertir.
+
+## Fases 2 y 3 · Estilo de toda la web y librería (28-12-2026)
+
+Encargo de Benjamín. Publicado como fragmento n.º 11 de Code Snippets, «Estilo de la web y librería» (`web/snippets/gabinete-estilo-web.php`).
+- **Letras y colores**: traduce al servir la página los de Elementor, el tema y el aviso de cookies a los de la ficha. No cambia ninguna página en WordPress; desactivar el fragmento devuelve el aspecto anterior.
+- Si se modifica `gabinete_estilo_css()` o la tabla de colores, hay que subir `GABINETE_ESTILO_VERSION`. Tras guardar, vaciar LiteSpeed y la CDN de Hostinger.
+- **Librería** (página 34): se pinta sola con los libros publicados de las cuatro colecciones, del más nuevo al más antiguo. Lo que se cambie en esa página con Elementor no se ve mientras el fragmento esté activo.
+- Los filtros tienen enlace propio: `/libreria/#limite-abisal`, `#camara-sellada`, `#archivo-arcano`, `#archivo-lupin`.
+- Comprobado en la web a 1366 y 390 px: 21 páginas, las 52 fichas, el carrito y el pago.
+- Fallo anterior, sin tocar: la página de error 404 sale vacía (solo cabecera y pie). Falta un `rewind_posts()` probable en `gabinete-404.php`.

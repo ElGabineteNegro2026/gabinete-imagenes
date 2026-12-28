@@ -343,6 +343,11 @@ body :is(button,input[type=submit],.button,.elementor-button,.elementskit-btn,.w
 .wpdevart-woo-container{background:var(--gn-n)}
 .wpdevart-woo-container p{font-family:var(--gn-x)}
 .woocommerce .quantity .qty{background:transparent!important;color:var(--gn-c)!important;border:1px solid var(--gn-l)!important}
+/* Carrito y pago */
+:root:root body :is(.wc-block-cart,.wc-block-checkout) :is(input:not([type=checkbox],[type=radio]),select,textarea,.wc-blocks-components-select__container){background-color:#151512!important;color:var(--gn-c)!important;border-color:var(--gn-l)!important}
+:root:root body :is(.wc-block-cart,.wc-block-checkout) :is(.wc-block-components-text-input,.wc-blocks-components-select,.wc-block-components-combobox) label{color:var(--gn-c2)!important}
+:root:root body .wc-blocks-components-select__expand{fill:var(--gn-o)!important}
+:is(.wc-block-cart,.wc-block-checkout) :is(.wc-block-components-totals-item,.wc-block-components-formatted-money-amount,.wc-block-components-checkbox__label,.wc-block-components-radio-control__label,.wc-block-components-product-name,.wc-block-components-address-form__address_2-toggle){font-size:18px!important}
 /* Rejilla de la tienda */
 .woocommerce ul.products:not(#glb ul){display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:40px 30px!important}
 .woocommerce ul.products::before,.woocommerce ul.products::after{display:none!important}

@@ -436,6 +436,7 @@ function gabinete_ficha_pintar() {
 		<div><h2><?php echo esc_html( $f['obra_titulo'] ); ?></h2><?php echo wp_kses_post( $obra ); ?></div>
 		<dl><?php foreach ( $datos as $dato => $valor ) : ?><dt><?php echo esc_html( $dato ); ?></dt><dd><?php echo esc_html( $valor ); ?></dd><?php endforeach; ?></dl>
 	</div></section>
+	<?php do_action( 'gabinete_ficha_antes_de_mas', $id ); // «Del archivo»: artículos y podcast (gabinete-seo.php). ?>
 	<section class="gfl-s"><div class="gfl-w">
 		<h2>Más piezas de <?php echo esc_html( $nombre ); ?></h2>
 		<div class="gfl-rel">

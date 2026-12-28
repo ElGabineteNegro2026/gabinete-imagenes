@@ -38,3 +38,6 @@ Corregida en la web a petición del responsable:
 - Página de la colección Límite Abisal (Elementor 1071): la imagen 1083 se cambia por la 1666; nada más.
 - Las imágenes antiguas (881 y 1083) siguen en la biblioteca, sin uso conocido.
 - Al cambiar la portada por la API de WooCommerce, Yoast conserva la imagen antigua para compartir hasta que se vuelve a guardar el producto (`POST /wp/v2/product/<id>`).
+
+### Reedición (28-12-2026, noche)
+A petición del responsable («cámbiala ya»), la web enseña la cubierta nueva de la reedición antes de que Amazon la publique: portada 1669 (`portada-el-pueblo-blanco-reedicion.jpg`) en el producto 880 y en la página 1071, libro en 3D `…_libro-3d-3.webp`, páginas interiores 11 y 187, y 198 páginas. Las imágenes 881, 1083 y 1666 quedan en la biblioteca.

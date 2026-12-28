@@ -29,3 +29,15 @@ Encargo de Benjamín. Publicado como fragmento n.º 11 de Code Snippets, «Estil
 - Los filtros tienen enlace propio: `/libreria/#limite-abisal`, `#camara-sellada`, `#archivo-arcano`, `#archivo-lupin`.
 - Comprobado en la web a 1366 y 390 px: 21 páginas, las 52 fichas, el carrito y el pago.
 - Página de error 404: salía vacía (solo cabecera y pie) porque faltaba un `rewind_posts()` en `gabinete-404.php`. Corregido el 28-12.
+
+## Errata «Arthur Manchen» en El pueblo blanco (28-12-2026)
+
+Corregida en la web a petición del responsable:
+- Portada del producto 880: imagen 1666 (`portada-el-pueblo-blanco-arthur-machen.jpg`) en lugar de la 881. La librería, la categoría, la búsqueda y la imagen al compartir la toman de ahí.
+- Libro en 3D: `web/fichas/img/el-pueblo-blanco-y-otros-relatos-de-lo_libro-3d-2.webp` (nombre nuevo para que la web lo vuelva a copiar).
+- Página de la colección Límite Abisal (Elementor 1071): la imagen 1083 se cambia por la 1666; nada más.
+- Las imágenes antiguas (881 y 1083) siguen en la biblioteca, sin uso conocido.
+- Al cambiar la portada por la API de WooCommerce, Yoast conserva la imagen antigua para compartir hasta que se vuelve a guardar el producto (`POST /wp/v2/product/<id>`).
+
+### Reedición (28-12-2026, noche)
+A petición del responsable («cámbiala ya»), la web enseña la cubierta nueva de la reedición antes de que Amazon la publique: portada 1669 (`portada-el-pueblo-blanco-reedicion.jpg`) en el producto 880 y en la página 1071, libro en 3D `…_libro-3d-3.webp`, páginas interiores 11 y 187, y 198 páginas. Las imágenes 881, 1083 y 1666 quedan en la biblioteca.

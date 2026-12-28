@@ -447,7 +447,7 @@ function gabinete_ficha_pintar() {
 			printf(
 				'<a href="%s">%s<h3>%s</h3><p>%s%s</p></a>',
 				esc_url( $otro->get_permalink() ),
-				$otro->get_image( 'medium_large', array( 'loading' => 'lazy', 'alt' => '', 'sizes' => '(max-width:760px) 50vw, 260px' ) ),
+				$otro->get_image( 'medium_large', array( 'loading' => 'lazy', 'alt' => 'Portada de ' . ( empty( $g['titulo'] ) ? $otro->get_name() : $g['titulo'] . ', de ' . $g['autor'] ), 'sizes' => '(max-width:760px) 50vw, 260px' ) ),
 				esc_html( empty( $g['titulo'] ) ? trim( explode( ':', $otro->get_name() )[0] ) : $g['titulo'] ),
 				empty( $g['autor'] ) ? '' : esc_html( $g['autor'] ) . '<br>',
 				gabinete_ficha_euros( wc_get_price_to_display( $otro ) )

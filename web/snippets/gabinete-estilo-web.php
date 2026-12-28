@@ -240,7 +240,7 @@ function gabinete_libreria() {
 		</div>
 		<?php if ( $nuevo && function_exists( 'gabinete_ficha_img' ) ) : ?>
 		<a class="glb-n" href="<?php echo esc_url( $nuevo[0]->get_permalink() ); ?>">
-			<?php echo gabinete_ficha_img( array( $nuevo[1]['libro'][0], $nuevo[1]['libro'][1], $nuevo[1]['libro'][2], '' ), '(max-width:760px) 1px, 250px', 'lazy' ); ?>
+			<?php echo gabinete_ficha_img( array( $nuevo[1]['libro'][0], $nuevo[1]['libro'][1], $nuevo[1]['libro'][2], $nuevo[1]['titulo'] . ', de ' . $nuevo[1]['autor'] ), '(max-width:760px) 1px, 250px', 'lazy' ); ?>
 			<span><span class="glb-r">Recién llegado</span><strong><?php echo esc_html( $nuevo[1]['titulo'] ); ?></strong><em><?php echo esc_html( $nuevo[1]['autor'] ); ?></em></span>
 		</a>
 		<?php endif; ?>
@@ -259,7 +259,7 @@ function gabinete_libreria() {
 			printf(
 				'<li><a href="%s">%s<h3>%s</h3><p>%s</p><p class="glb-p">%s</p></a></li>',
 				esc_url( $l->get_permalink() ),
-				$l->get_image( 'medium_large', array( 'loading' => $n++ < 4 ? 'eager' : 'lazy', 'alt' => '', 'sizes' => '(max-width:760px) 45vw, 260px' ) ),
+				$l->get_image( 'medium_large', array( 'loading' => $n++ < 4 ? 'eager' : 'lazy', 'alt' => 'Portada de ' . $d['titulo'] . ( $d['autor'] ? ', de ' . $d['autor'] : '' ), 'sizes' => '(max-width:760px) 45vw, 260px' ) ),
 				esc_html( $d['titulo'] ),
 				esc_html( $d['autor'] ),
 				'' === $l->get_price() ? '' : gabinete_ficha_euros( wc_get_price_to_display( $l ) )

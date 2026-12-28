@@ -8,6 +8,9 @@
  *    Las páginas siguen funcionando igual para quien las visita.
  * 3. Bloque «Del archivo» en la ficha de cada libro, con los artículos que lo enlazan y su episodio del podcast.
  *    Se mantiene solo: basta con que un artículo enlace a la ficha. Los episodios se añaden a mano en gabinete_seo_episodios().
+ * 4. Títulos y descripciones para Google de web/seo/textos.json: se copian una vez a los campos de Yoast, donde se pueden editar.
+ * 5. Autor, ISBN, formato y páginas de cada libro en los datos estructurados.
+ * 6. Buscador de la web en español.
  *
  * Necesita Yoast SEO, WooCommerce y gabinete-ficha-libro.php (el bloque sale en su aviso «gabinete_ficha_antes_de_mas»).
  * Instalación: Code Snippets → pegar este código sin la primera línea «<?php» → «Ejecutar en todas partes» → Guardar.
@@ -191,3 +194,102 @@ add_action( 'gabinete_ficha_antes_de_mas', function ( $id ) {
 	</div></section>
 	<?php
 } );
+
+/* ---------- 4. Títulos y descripciones para Google ---------- */
+
+if ( ! defined( 'GABINETE_SEO_TEXTOS' ) ) {
+	define( 'GABINETE_SEO_TEXTOS', '4ccb9dcbf5172a63b0cd71715c5514c75ceea52f' ); // Commit de gabinete-imagenes con web/seo/textos.json.
+}
+
+// Se importan al entrar en el escritorio, una vez por versión. Lo que había antes queda en la opción «gabinete_seo_textos_antes».
+add_action( 'admin_init', function () {
+	if ( wp_doing_ajax() || ! current_user_can( 'manage_woocommerce' ) || GABINETE_SEO_TEXTOS === get_option( 'gabinete_seo_textos' ) || get_transient( 'gabinete_seo_importando' ) ) {
+		return;
+	}
+	set_transient( 'gabinete_seo_importando', 1, 5 * MINUTE_IN_SECONDS ); // Si falla, se reintenta pasados 5 minutos.
+	$respuesta = wp_remote_get( 'https://raw.githubusercontent.com/ElGabineteNegro2026/gabinete-imagenes/' . GABINETE_SEO_TEXTOS . '/web/seo/textos.json', array( 'timeout' => 20 ) );
+	$textos    = 200 === wp_remote_retrieve_response_code( $respuesta ) ? json_decode( wp_remote_retrieve_body( $respuesta ), true ) : null;
+	if ( ! is_array( $textos ) || ! $textos ) {
+		return;
+	}
+	$campos = array( 'titulo' => '_yoast_wpseo_title', 'descripcion' => '_yoast_wpseo_metadesc' );
+	$antes  = get_option( 'gabinete_seo_textos_antes', array() );
+	foreach ( $textos as $id => $t ) {
+		if ( ! in_array( get_post_type( $id ), array( 'product', 'page' ), true ) ) {
+			continue;
+		}
+		foreach ( array_intersect_key( $campos, $t ) as $clave => $campo ) {
+			if ( ! isset( $antes[ $id ][ $clave ] ) ) {
+				$antes[ $id ][ $clave ] = (string) get_post_meta( $id, $campo, true );
+			}
+			update_post_meta( $id, $campo, wp_slash( $t[ $clave ] ) );
+		}
+	}
+	update_option( 'gabinete_seo_textos_antes', $antes, false );
+	update_option( 'gabinete_seo_textos', GABINETE_SEO_TEXTOS );
+	delete_transient( 'gabinete_seo_importando' );
+	do_action( 'litespeed_purge_all' );
+} );
+
+/* ---------- 5. Datos del libro para Google ---------- */
+
+/** Autores de un libro con su nombre completo: las antologías los llevan abreviados («Poe, Le Fanu y otros»). */
+function gabinete_seo_autores( $texto ) {
+	$completos = array(
+		'Alcott'     => 'Louisa May Alcott',
+		'Bécquer'    => 'Gustavo Adolfo Bécquer',
+		'Bierce'     => 'Ambrose Bierce',
+		'Bloch'      => 'Robert Bloch',
+		'Chambers'   => 'Robert W. Chambers',
+		'Conan Doyle' => 'Arthur Conan Doyle',
+		'Hoffmann'   => 'E. T. A. Hoffmann',
+		'Irving'     => 'Washington Irving',
+		'Jacobs'     => 'W. W. Jacobs',
+		'Le Fanu'    => 'Joseph Sheridan Le Fanu',
+		'Long'       => 'Frank Belknap Long',
+		'Lovecraft'  => 'H. P. Lovecraft',
+		'Machen'     => 'Arthur Machen',
+		'Marryat'    => 'Frederick Marryat',
+		'Maupassant' => 'Guy de Maupassant',
+		'Poe'        => 'Edgar Allan Poe',
+		'Stevenson'  => 'Robert Louis Stevenson',
+	);
+	$autores = array();
+	foreach ( preg_split( '/,\s+|\s+y\s+/u', $texto ) as $nombre ) {
+		if ( '' !== $nombre && 'otros' !== $nombre ) {
+			$autores[] = array( '@type' => 'Person', 'name' => $completos[ $nombre ] ?? $nombre );
+		}
+	}
+	return $autores;
+}
+
+add_filter( 'woocommerce_structured_data_product', function ( $datos, $producto ) {
+	if ( ! empty( $datos['description'] ) ) { // Fuera los botones de compra: «eBook | 2,99€».
+		$datos['description'] = trim( preg_replace( array( '~^[^\n|]{0,40}\|\s*[\d.,]+\s*€\s*$~mu', '~\n{3,}~' ), array( '', "\n\n" ), $datos['description'] ) );
+	}
+	$f = get_post_meta( $producto->get_id(), 'gabinete_ficha', true );
+	if ( empty( $f['autor'] ) || empty( $f['datos']['ISBN'] ) ) {
+		return $datos;
+	}
+	$datos['@type']      = array( 'Product', 'Book' );
+	$datos['author']     = gabinete_seo_autores( $f['autor'] );
+	$datos['isbn']       = $f['datos']['ISBN'];
+	$datos['gtin13']     = $f['datos']['ISBN'];
+	$datos['inLanguage'] = 'es';
+	$datos['publisher']  = array( '@type' => 'Organization', 'name' => 'El Gabinete Negro' );
+	$datos['brand']      = array( '@type' => 'Brand', 'name' => 'El Gabinete Negro' );
+	if ( ! empty( $f['datos']['Páginas'] ) ) {
+		$datos['numberOfPages'] = (int) $f['datos']['Páginas'];
+	}
+	if ( preg_match( '~^\s*Tapa (dura|blanda)~u', $producto->single_add_to_cart_text(), $m ) ) {
+		$datos['bookFormat'] = 'https://schema.org/' . ( 'dura' === $m[1] ? 'Hardcover' : 'Paperback' );
+	}
+	return $datos;
+}, 10, 2 );
+
+/* ---------- 6. Buscador ---------- */
+
+// El tema trae este rótulo solo en inglés.
+add_filter( 'gettext_author-writer-wda', function ( $traducido, $texto ) {
+	return 'Search results for: ' === $texto ? 'Resultados para: ' : $traducido;
+}, 10, 2 );

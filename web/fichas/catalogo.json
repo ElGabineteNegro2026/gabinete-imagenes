@@ -1,0 +1,1981 @@
+{
+ "50": {
+  "titulo": "Carmilla",
+  "autor": "Joseph Sheridan Le Fanu",
+  "subtitulo": "Con ilustraciones de «The Dark Blue» (1872)",
+  "volumen": "volumen I",
+  "sinopsis": "",
+  "fragmento": {
+   "titulo": "I. El comienzo del horror",
+   "texto": "<p>En Estiria, aunque no pertenecemos en absoluto a la grandeza, habitamos un castillo, o <em>schloss</em>. Una pequeña renta, en esa parte del mundo, da para mucho: ochocientas o novecientas libras anuales hacen maravillas. Muy a duras penas nuestros ingresos nos habrían colocado entre los ricos en la patria.</p><p>Mi padre es inglés y yo llevo un apellido inglés, aunque jamás he visto Inglaterra. Pero aquí, en este sitio solitario y primitivo, donde todo es tan asombrosamente barato, no veo de qué modo una cantidad de dinero mucho mayor podría añadir nada a nuestras comodidades, o incluso lujos.</p>"
+  },
+  "datos": {
+   "Colección": "Cámara Sellada, volumen I",
+   "Páginas": "108",
+   "Título original": "Carmilla (1871-1872)",
+   "Traducción": "Almudena Berlanga",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798250610063"
+  },
+  "libro": [
+   "carmilla_libro-3d.webp",
+   800,
+   1118
+  ],
+  "laminas": [
+   [
+    "carmilla_lamina-30.webp",
+    901,
+    1316,
+    "Carmilla y Laura ven pasar el entierro, Michael Fitzgerald, 1872"
+   ],
+   [
+    "carmilla_lamina-48.webp",
+    901,
+    1270,
+    "Una figura al pie de la cama, D. H. Friston, 1872"
+   ]
+  ],
+  "dentro": "Carmilla se publicó por entregas en la revista The Dark Blue, con dibujos de Michael Fitzgerald y D. H. Friston. Esta edición recupera ilustraciones de 1872."
+ },
+ "52": {
+  "titulo": "Otra vuelta de tuerca",
+  "autor": "Henry James",
+  "subtitulo": "",
+  "volumen": "volumen II",
+  "sinopsis": "",
+  "fragmento": {
+   "titulo": "Capítulo I",
+   "texto": "<p>Recuerdo el comienzo como una sucesión de vuelos y caídas, un pequeño vaivén entre las cuerdas precisas y las innecesarias. Antes de emprender el viaje, todavía en la ciudad, pasé un par de días muy malos, advertí que habían renacido todas mis dudas y llegué a convencerme de que había cometido un error. Y en ese estado de ánimo pasé unas horas muy largas en la traqueteante diligencia que me condujo al lugar donde debía recogerme un carruaje de la casa que había sido dispuesto para mí; y de esa manera me encontré con que, al final de aquella tarde de junio, me estaba esperando una calesa. Viajar en ella a esa hora, en un día maravilloso y a través de una campiña impregnada de dulzura que parecía ofrecerme una acogedora bienvenida, hizo que mi estado de ánimo mejorase notablemente; y, cuando enfocamos una amplia avenida, la belleza del lugar estuvo acorde con mis sensaciones. Me imagino que había esperado, o temido, algo tan melancólico, que el paisaje que me envolvía resultó una agradable sorpresa.</p>"
+  },
+  "datos": {
+   "Colección": "Cámara Sellada, volumen II",
+   "Páginas": "173",
+   "Título original": "The Turn of the Screw (1898)",
+   "Traducción": "Almudena Berlanga",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798252362892"
+  },
+  "libro": [
+   "otra-vuelta-de-tuerca_libro-3d.webp",
+   800,
+   1119
+  ],
+  "laminas": [
+   [
+    "otra-vuelta-de-tuerca_pagina-25.webp",
+    900,
+    1350,
+    "Comienzo del capítulo II"
+   ],
+   [
+    "otra-vuelta-de-tuerca_pagina-167.webp",
+    900,
+    1350,
+    "Comienzo del apéndice"
+   ]
+  ],
+  "dentro": "Así se ven el texto y el apéndice en el libro impreso."
+ },
+ "54": {
+  "titulo": "El gran dios Pan",
+  "autor": "Arthur Machen",
+  "subtitulo": "",
+  "volumen": "volumen I",
+  "sinopsis": "",
+  "fragmento": {
+   "titulo": "I. El experimento",
+   "texto": "<p>—Me alegro de que hayas venido, Clarke; me alegro mucho, de verdad. No estaba seguro de que pudieras sacar tiempo.</p><p>—Pude arreglármelas para tener unos días libres; ahora mismo no hay mucho movimiento. Pero, Raymond, ¿no tienes ningún recelo? ¿Es absolutamente seguro?</p><p>Los dos hombres paseaban lentamente por la terraza frente a la casa del doctor Raymond. El sol aún colgaba sobre la línea de las montañas, a poniente, pero brillaba con un apagado resplandor rojizo que no producía sombras, y el aire estaba en calma; del gran bosque de la ladera, colina arriba, llegaba un aliento dulce, y con él, por intervalos, el suave y murmurante arrullo de las palomas silvestres. Abajo, en el largo y hermoso valle, el río serpenteaba entre las colinas solitarias y, mientras el sol flotaba y se desvanecía hacia el oeste, una suave bruma, de un blanco puro, comenzó a alzarse de las colinas. El doctor Raymond se volvió bruscamente hacia su amigo.</p>"
+  },
+  "datos": {
+   "Colección": "Límite Abisal, volumen I",
+   "Páginas": "82",
+   "Título original": "The Great God Pan (1894)",
+   "Traducción": "Cristina Lázaro",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798252838618"
+  },
+  "libro": [
+   "el-gran-dios-pan_libro-3d.webp",
+   800,
+   1118
+  ],
+  "laminas": [
+   [
+    "el-gran-dios-pan_lamina-8.webp",
+    901,
+    606,
+    "«Pan», dibujo de Aubrey Beardsley, 1894"
+   ],
+   [
+    "el-gran-dios-pan_pagina-9.webp",
+    900,
+    1350,
+    "Comienzo de la novela"
+   ]
+  ],
+  "dentro": "El Pan de Aubrey Beardsley, dibujado para la portada de la primera edición de 1894, abre también esta."
+ },
+ "69": {
+  "titulo": "Los sauces y El Wendigo",
+  "autor": "Algernon Blackwood",
+  "subtitulo": "Dos relatos de la naturaleza salvaje",
+  "volumen": "volumen II",
+  "sinopsis": "",
+  "fragmento": {
+   "titulo": "Los sauces",
+   "texto": "<p>Después de dejar Viena, y mucho antes de llegar a Budapest, el Danubio entra en una región de singular soledad y desolación, donde sus aguas se derraman en todas direcciones sin atender a un cauce principal, y el país se convierte en un pantano a lo largo de millas y millas, cubierto por un vasto mar de sauces bajos y arbustivos. En los mapas grandes, esta zona desierta aparece pintada de un azul desvaído, cada vez más pálido a medida que se aleja de las orillas, y sobre ella puede leerse, en grandes letras desparramadas, la palabra <em>Sümpfe</em>, que significa «marismas».</p>"
+  },
+  "datos": {
+   "Colección": "Límite Abisal, volumen II",
+   "Título original": "The Willows (1907) y The Wendigo (1910)",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798254553366"
+  },
+  "libro": [
+   "los-sauces-el-wendigo_libro-3d.webp",
+   800,
+   1118
+  ],
+  "laminas": [
+   [
+    "los-sauces-el-wendigo_pagina-9.webp",
+    900,
+    1350,
+    "Primera página de «Los sauces»"
+   ],
+   [
+    "los-sauces-el-wendigo_pagina-127.webp",
+    900,
+    1350,
+    "Comienzo del apéndice"
+   ]
+  ],
+  "dentro": "Así se ven el texto y el apéndice en el libro impreso."
+ },
+ "71": {
+  "titulo": "El papel amarillo",
+  "autor": "Charlotte Perkins Gilman",
+  "subtitulo": "Y otros relatos inquietantes",
+  "volumen": "volumen III",
+  "sinopsis": "Una mujer encerrada en una habitación, un papel pintado que no se deja mirar y una mente que empieza a ver movimiento detrás del dibujo. Este volumen reúne cinco relatos de Charlotte Perkins Gilman donde lo doméstico se convierte en prisión y la identidad se fractura.",
+  "fragmento": {
+   "titulo": "El papel amarillo",
+   "texto": "<p>No es habitual que gente normal como John y yo alquile una casa para el verano. Una mansión, una heredad… Diría que una casa encantada, y llegaría a la cúspide de la felicidad romántica. ¡Pero eso sería pedir demasiado! De todos modos, diré con orgullo que hay algo extraño en ella. Si no, ¿por qué iba a ser tan barato el alquiler? ¿Y por qué iba a llevar tanto tiempo desocupada? John se ríe de mí, claro, pero es lo que se espera del matrimonio. Él es práctico. No tiene paciencia con la fe, la superstición le produce horror, y se burla en cuanto oye hablar de cualquier cosa que no se pueda tocar, ver o reducir a cifras.</p>"
+  },
+  "datos": {
+   "Colección": "Cámara Sellada, volumen III",
+   "Páginas": "74",
+   "Título original": "The Yellow Wall Paper",
+   "Traducción": "Raúl Pozo",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798257570414"
+  },
+  "libro": [
+   "el-papel-amarillo-y-otros-relatos-inquietantes_libro-3d.webp",
+   800,
+   1117
+  ],
+  "laminas": [
+   [
+    "el-papel-amarillo-y-otros-relatos-inquietantes_pagina-8.webp",
+    900,
+    1350,
+    "Una página de «El papel amarillo»"
+   ],
+   [
+    "el-papel-amarillo-y-otros-relatos-inquietantes_pagina-69.webp",
+    900,
+    1350,
+    "Comienzo del apéndice"
+   ]
+  ],
+  "dentro": "Así se ven el texto y el apéndice en el libro impreso."
+ },
+ "74": {
+  "titulo": "La sombra sobre Innsmouth",
+  "autor": "H. P. Lovecraft",
+  "subtitulo": "",
+  "volumen": "volumen III",
+  "sinopsis": "Hay lugares que no deberían existir en los mapas. Innsmouth es uno de ellos: un pueblo costero que oculta su sangre, en una de las obras fundamentales del horror cósmico de H. P. Lovecraft.",
+  "fragmento": {
+   "titulo": "Capítulo I",
+   "texto": "<p>Durante el invierno de 1927-28, los agentes del Gobierno Federal realizaron una extraña y secreta investigación sobre ciertas instalaciones del antiguo puerto marítimo de Innsmouth, en Massachusetts. El público se enteró de ello en febrero, porque fue entonces cuando se llevaron a cabo redadas y numerosos arrestos, seguidos del incendio y la voladura sistemáticos —efectuados con las precauciones convenientes— de una gran cantidad de casas ruinosas, carcomidas, supuestamente deshabitadas, que se alzaban a lo largo del abandonado barrio del muelle. Las personas poco curiosas no prestarían atención a este suceso, y lo consideraron sin duda como un episodio más de la larga lucha contra el licor.</p>"
+  },
+  "datos": {
+   "Colección": "Límite Abisal, volumen III",
+   "Páginas": "97",
+   "Título original": "The Shadow Over Innsmouth (1936)",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798257647482"
+  },
+  "libro": [
+   "la-sombra-sobre-innsmouth_libro-3d.webp",
+   800,
+   1118
+  ],
+  "laminas": [
+   [
+    "la-sombra-sobre-innsmouth_pagina-6.webp",
+    900,
+    1350,
+    "Primera página de la novela"
+   ],
+   [
+    "la-sombra-sobre-innsmouth_pagina-92.webp",
+    900,
+    1350,
+    "Comienzo del apéndice"
+   ]
+  ],
+  "dentro": "Así se ven el texto y el apéndice en el libro impreso."
+ },
+ "424": {
+  "titulo": "Mareas negras",
+  "autor": "H. P. Lovecraft",
+  "subtitulo": "Cinco relatos abisales",
+  "volumen": "volumen IV",
+  "sinopsis": "Bajo la superficie del océano no hay silencio. Hay memoria. «Mareas negras» reúne cinco relatos de H. P. Lovecraft: Dagón, El templo, La ciudad sin nombre, La llamada de Cthulhu y La casa maldita.",
+  "fragmento": {
+   "titulo": "El templo",
+   "texto": "<p>Yo, Karl Heinrich Graf von Altberg-Ehrenstein, capitán de corbeta de la Armada Imperial Alemana y al mando del submarino U-29, el día 20 de agosto de 1917, deposito esta botella y este informe en el océano Atlántico, en una situación que me es desconocida, pero que probablemente ronda los 20° de latitud norte y los 35° de longitud oeste, donde mi nave yace averiada en el fondo del océano. Llevo esto a cabo porque es mi deseo dar a la luz pública ciertos hechos insólitos; dado que seguramente no sobreviviré para entregar en persona estas noticias, ya que las circunstancias que concurren en torno a mí son tan amenazadoras como extraordinarias, e incluyen no sólo la avería fatal del U-29, sino incluso el flaquear de mi férrea voluntad germánica en una forma de lo más desastrosa.</p>"
+  },
+  "datos": {
+   "Colección": "Límite Abisal, volumen IV",
+   "Páginas": "126",
+   "Traducción": "Raúl Pozo",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798258816276"
+  },
+  "libro": [
+   "mareas-negras_libro-3d.webp",
+   800,
+   1118
+  ],
+  "laminas": [
+   [
+    "mareas-negras_pagina-15.webp",
+    900,
+    1350,
+    "Primera página de «El templo»"
+   ],
+   [
+    "mareas-negras_pagina-121.webp",
+    900,
+    1350,
+    "Comienzo del apéndice"
+   ]
+  ],
+  "dentro": "Así se ven el texto y el apéndice en el libro impreso."
+ },
+ "432": {
+  "titulo": "El Horla",
+  "autor": "Guy de Maupassant",
+  "subtitulo": "Y otros cuentos de lo invisible",
+  "volumen": "volumen IV",
+  "sinopsis": "",
+  "fragmento": {
+   "titulo": "El Horla",
+   "texto": "<p>8 de mayo.</p><p>¡Qué hermoso día! He pasado la mañana tendido sobre la hierba, frente a mi casa, bajo el enorme plátano que le da sombra. Adoro esta región, he echado raíces aquí, esas raíces profundas y delicadas que unen al hombre con la tierra donde nacieron y murieron sus abuelos, esas raíces que lo unen a lo que se piensa y a lo que se come, a las costumbres como a los alimentos, a la forma de hablar, a los perfumes, al del aire mismo. Adoro la casa donde he crecido. Desde mis ventanas veo el Sena detrás del camino, a lo largo de mi jardín, casi dentro de mi casa, el grande y ancho Sena, cubierto de barcos, en el tramo entre Ruán y El Havre.</p>"
+  },
+  "datos": {
+   "Colección": "Cámara Sellada, volumen IV",
+   "Páginas": "100",
+   "Título original": "Le Horla (1887)",
+   "Traducción": "Marta Luengo",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798259223592"
+  },
+  "libro": [
+   "el-horla-y-otros-cuentos-de-lo-invisible_libro-3d.webp",
+   800,
+   1118
+  ],
+  "laminas": [
+   [
+    "el-horla-y-otros-cuentos-de-lo-invisible_pagina-9.webp",
+    900,
+    1350,
+    "Primera página de «El Horla»"
+   ],
+   [
+    "el-horla-y-otros-cuentos-de-lo-invisible_pagina-94.webp",
+    900,
+    1350,
+    "Comienzo del apéndice"
+   ]
+  ],
+  "dentro": "Así se ven el texto y el apéndice en el libro impreso."
+ },
+ "441": {
+  "titulo": "La marca de la bestia",
+  "autor": "Rudyard Kipling",
+  "subtitulo": "Los relatos malditos de Kipling",
+  "volumen": "volumen V",
+  "sinopsis": "",
+  "fragmento": {
+   "titulo": "La marca de la bestia",
+   "texto": "<p>Al Este de Suez —según varias fuentes— el control de la Providencia termina; el Hombre queda entregado al poder de los Dioses y Demonios de Asia, y la Iglesia de Inglaterra sólo ejerce una supervisión ocasional y moderada en el caso de un súbdito británico. Esta teoría justifica algunos de los horrores más innecesarios de la vida en la India; puede hacerse extensible a mi relato.</p><p>Mi amigo Strickland, de la Policía, que sabe más sobre los indígenas de la India de lo que es prudente, puede dar testimonio de la veracidad de los hechos. Dumoise, nuestro doctor, también vio lo que Strickland y yo vimos. Sin embargo, la conclusión que extrae es incorrecta. Él está muerto ahora; murió en circunstancias harto singulares, que han sido descritas en otra parte.</p>"
+  },
+  "datos": {
+   "Colección": "Límite Abisal, volumen V",
+   "Páginas": "106",
+   "Título original": "The Mark of the Beast (1890)",
+   "Traducción": "Luis Gallego",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798196912641"
+  },
+  "libro": [
+   "la-marca-de-la-bestia-los-relatos-malditos-de_libro-3d.webp",
+   800,
+   1118
+  ],
+  "laminas": [
+   [
+    "la-marca-de-la-bestia-los-relatos-malditos-de_pagina-56.webp",
+    900,
+    1350,
+    "Comienzo de «El retorno de Imray»"
+   ],
+   [
+    "la-marca-de-la-bestia-los-relatos-malditos-de_pagina-102.webp",
+    900,
+    1350,
+    "Comienzo del apéndice"
+   ]
+  ],
+  "dentro": "Así se ven el texto y el apéndice en el libro impreso."
+ },
+ "443": {
+  "titulo": "El Rey de Amarillo",
+  "autor": "Robert W. Chambers",
+  "subtitulo": "",
+  "volumen": "volumen VI",
+  "sinopsis": "",
+  "fragmento": {
+   "titulo": "El Signo Amarillo",
+   "texto": "<p>¡Hay tantas cosas imposibles de explicar! ¿Por qué ciertas notas musicales me recuerdan los tintes dorados y herrumbrosos del follaje de otoño? ¿Por qué la Misa de Santa Cecilia hace que mis pensamientos vaguen entre cavernas en cuyas paredes resplandecen desiguales masas de plata virgen? ¿Qué había en el tumulto y el torbellino de Broadway a las seis de la tarde que hizo aparecer ante mis ojos la imagen de un apacible bosque bretón en el que la luz del sol se filtraba a través del follaje de la primavera y Sylvia se inclinaba a medias con curiosidad y a medias con ternura sobre una pequeña lagartija verde murmurando: «¡Pensar que esta es una criatura de Dios!»?</p>"
+  },
+  "datos": {
+   "Colección": "Límite Abisal, volumen VI",
+   "Páginas": "318",
+   "Título original": "The King in Yellow (1895)",
+   "Traducción": "Merel Funke",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798197063243"
+  },
+  "libro": [
+   "el-rey-de-amarillo-relatos-completos-del-mito_libro-3d.webp",
+   800,
+   1123
+  ],
+  "laminas": [
+   [
+    "el-rey-de-amarillo-relatos-completos-del-mito_pagina-8.webp",
+    900,
+    1350,
+    "Primera página de «El Signo Amarillo»"
+   ],
+   [
+    "el-rey-de-amarillo-relatos-completos-del-mito_pagina-315.webp",
+    900,
+    1350,
+    "Comienzo del apéndice"
+   ]
+  ],
+  "dentro": "Así se ven el texto y el apéndice en el libro impreso."
+ },
+ "514": {
+  "titulo": "Narraciones del abismo",
+  "autor": "Edgar Allan Poe",
+  "subtitulo": "Relatos escogidos de horror, locura y muerte",
+  "volumen": "volumen VII",
+  "sinopsis": "Desde la belleza enfermiza de Ligeia hasta la obsesión de Berenice, una selección de los relatos más perturbadores de Edgar Allan Poe, donde la razón se fractura y lo sobrenatural se insinúa entre sombras.",
+  "fragmento": {
+   "titulo": "Berenice",
+   "texto": "<p>La desdicha es muy variada. La desgracia cunde multiforme en la tierra. Desplegada por el ancho horizonte, como el arco iris, sus colores son tan variados como los de éste, a la vez tan distintos y tan íntimamente unidos. ¡Desplegada por el ancho horizonte como el arco iris! ¿Cómo es que de la belleza ha derivado un tipo de fealdad; de la alianza y la paz, un símil del dolor? Igual que en la ética el mal es consecuencia del bien, en realidad de la alegría nace la tristeza. O la memoria de la dicha pasada es la angustia de hoy, o las agonías que son se originan en los éxtasis que pudieron haber sido.</p>"
+  },
+  "datos": {
+   "Colección": "Límite Abisal, volumen VII",
+   "Páginas": "144",
+   "Traducción": "Luis Gallego",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798197055200"
+  },
+  "libro": [
+   "narraciones-del-abismo-relatos-escogidos-de_libro-3d.webp",
+   800,
+   1118
+  ],
+  "laminas": [
+   [
+    "narraciones-del-abismo-relatos-escogidos-de_pagina-9.webp",
+    900,
+    1350,
+    "Primera página de «Berenice»"
+   ],
+   [
+    "narraciones-del-abismo-relatos-escogidos-de_pagina-139.webp",
+    900,
+    1350,
+    "Comienzo del apéndice"
+   ]
+  ],
+  "dentro": "Así se ven el texto y el apéndice en el libro impreso."
+ },
+ "572": {
+  "titulo": "El libro de las casas encantadas",
+  "autor": "Poe, Le Fanu, M. R. James, Lovecraft y otros",
+  "subtitulo": "Dieciocho relatos ilustrados",
+  "volumen": "volumen I",
+  "sinopsis": "Dieciocho casas en las que no conviene pasar la noche. De Poe y Le Fanu a M. R. James y Lovecraft, el primer volumen de Archivo Arcano reúne los grandes relatos de mansiones encantadas en una edición ilustrada, con documentos facsímiles intercalados y ex libris propio.",
+  "fragmento": {
+   "titulo": "La caída de la Casa Usher, de Edgar Allan Poe",
+   "texto": "<p>Durante todo un día de otoño, sombrío, oscuro y silencioso, en que las nubes colgaban opresivamente bajas en el cielo, había cabalgado solo a través de una comarca singularmente lúgubre, y al fin, cuando ya caían las sombras de la tarde, me encontré a la vista de la melancólica Casa Usher. No sé cómo fue, pero, al primer vistazo del edificio, una sensación de tristeza insoportable invadió mi espíritu. Digo insoportable porque no la aliviaba nada de ese sentimiento casi placentero, por poético, con que el ánimo suele acoger aun las más severas imágenes naturales de lo desolado o de lo terrible.</p>"
+  },
+  "datos": {
+   "Colección": "Archivo Arcano, volumen I",
+   "Páginas": "396",
+   "Traducción": "El Gabinete Negro",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798199035477"
+  },
+  "libro": [
+   "el-libro-de-las-casas-encantadas_libro-3d.webp",
+   800,
+   1129
+  ],
+  "laminas": [
+   [
+    "el-libro-de-las-casas-encantadas_lamina-10.webp",
+    901,
+    901,
+    "Ilustración para «La caída de la Casa Usher»"
+   ],
+   [
+    "el-libro-de-las-casas-encantadas_lamina-256.webp",
+    901,
+    901,
+    "Una de las ilustraciones del volumen"
+   ]
+  ],
+  "dentro": "Dieciocho ilustraciones en blanco y negro, documentos facsímiles entre los relatos y un ex libris para poner nombre al ejemplar."
+ },
+ "635": {
+  "titulo": "La casa y el cerebro",
+  "autor": "Edward Bulwer-Lytton",
+  "subtitulo": "",
+  "volumen": "volumen V",
+  "sinopsis": "",
+  "fragmento": {
+   "titulo": "La casa y el cerebro",
+   "texto": "<p>Uno de mis amigos, hombre de letras y filósofo, me dijo un día, medio en broma: U</p><p>—Imagine usted, querido amigo, que he descubierto una casa frecuentada, en pleno centro de Londres.</p><p>—¿Realmente frecuentada? ¿Y por quién? ¿Por fantasmas?</p><p>—No puedo responder a esta pregunta. Esto es todo lo que yo sé: hace seis semanas, mi mujer y yo íbamos a la búsqueda de un apartamento. Al pasar por una calle tranquila vimos un cartel en una ventana. El lugar nos convenía. Entramos. Nos gustó. Alquilamos el lugar por semanas y… lo abandonamos al cabo de tres días. Nada en el mundo habría podido obligarnos a permanecer allí. Y debo decir que no me sorprendo de ello.</p>"
+  },
+  "datos": {
+   "Colección": "Cámara Sellada, volumen V",
+   "Páginas": "52",
+   "Título original": "The Haunted and the Haunters; or, The House and the Brain (1859)",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798182041638"
+  },
+  "libro": [
+   "la-casa-y-el-cerebro_libro-3d.webp",
+   800,
+   1117
+  ],
+  "laminas": [
+   [
+    "la-casa-y-el-cerebro_pagina-9.webp",
+    900,
+    1350,
+    "Primera página de «La casa y el cerebro»"
+   ],
+   [
+    "la-casa-y-el-cerebro_pagina-47.webp",
+    900,
+    1350,
+    "Comienzo del apéndice"
+   ]
+  ],
+  "dentro": "Así se ven el texto y el apéndice en el libro impreso."
+ },
+ "637": {
+  "titulo": "El horror de Dunwich",
+  "autor": "H. P. Lovecraft",
+  "subtitulo": "",
+  "volumen": "volumen VIII",
+  "sinopsis": "¿Qué se oculta entre las colinas olvidadas de Dunwich? Cuando la extraña familia Whateley comienza a despertar sospechas entre sus vecinos, una cadena de acontecimientos inexplicables revela la existencia de fuerzas que desafían toda comprensión humana.",
+  "fragmento": {
+   "titulo": "Capítulo I",
+   "texto": "<p>Cuando el que viaja por la zona norte de la región central de Massachusetts toma la bifurcación equivocada en el cruce de la carretera de Aylesbury, después de pasar Dean’s Corners, llega a una región solitaria y extraña. El terreno sube y los muros de piedra coronados de maleza se van cerrando cada vez más sobre las polvorientas curvas del camino. Los árboles de los numerosos bosques circundantes parecen demasiado grandes, y la hierba, las zarzas y los pastos salvajes alcanzan un esplendor que no se encuentra a menudo en las regiones habitadas. Al mismo tiempo, los campos cultivados son escasos y áridos; mientras que las casas dispersas exhiben un aspecto sorprendentemente uniforme de vejez, miseria y decadencia. Sin saber por qué, uno vacila en pedir instrucciones a las figuras solitarias y arrugadas que alcanza a ver aquí y allá en los umbrales ruinosos o en las empinadas y pedregosas laderas. Son personas tan silenciosas y furtivas que uno, de algún modo, se siente enfrentado a cosas prohibidas, cuyo contacto es mejor rehuir.</p>"
+  },
+  "datos": {
+   "Colección": "Límite Abisal, volumen VIII",
+   "Páginas": "71",
+   "Título original": "The Dunwich Horror",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798183913576"
+  },
+  "libro": [
+   "el-horror-de-dunwich_libro-3d.webp",
+   800,
+   1117
+  ],
+  "laminas": [
+   [
+    "el-horror-de-dunwich_pagina-9.webp",
+    900,
+    1350,
+    "Primera página del relato"
+   ],
+   [
+    "el-horror-de-dunwich_pagina-65.webp",
+    900,
+    1350,
+    "Comienzo del apéndice"
+   ]
+  ],
+  "dentro": "Así se ven el texto y el apéndice en el libro impreso."
+ },
+ "639": {
+  "titulo": "El libro de Eibon",
+  "autor": "Clark Ashton Smith, Lovecraft, Bloch y Long",
+  "subtitulo": "Fragmentos de un grimorio imposible",
+  "volumen": "volumen IX",
+  "sinopsis": "Antes del Necronomicón existió otro libro, del que apenas sobreviven fragmentos. Clark Ashton Smith lo inventó y otros autores lo hicieron suyo. Esta edición reúne los relatos en los que aparece o se menciona el Libro de Eibon, con un estudio introductorio y un apéndice que reconstruye la historia del mito.",
+  "fragmento": {
+   "titulo": "La llegada del gusano blanco",
+   "texto": "<p>Evagh el mago, que vivía al borde del mar boreal, conocía muchos de los portentos extraños y anacrónicos que tenían lugar hacia mediados del verano. Gélido era el sol que ardía sobre Mhu Thulan desde un cielo límpido y pálido como el hielo. Al atardecer, la aurora descendía del cenit hasta la tierra como un velo en la cámara sagrada de los dioses. Pocas y raras eran las amapolas y pequeñas las anémonas que crecían en los valles ocultos por los precipicios, detrás de la casa de Evagh, y las frutas de su jardín vallado tenían la piel pálida y el corazón verde. De día contemplaba la huida, impropia para la época, de grandes bandadas de faisanes que se dirigían hacia el sur procedentes de las islas que se encuentran más allá de Mhu Thulan y de noche escuchaba el clamor de otras bandadas.</p>"
+  },
+  "datos": {
+   "Colección": "Límite Abisal, volumen IX",
+   "Páginas": "381",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798184811611"
+  },
+  "libro": [
+   "el-libro-de-eibon-fragmentos-de-un-grimorio_libro-3d.webp",
+   800,
+   1124
+  ],
+  "laminas": [
+   [
+    "el-libro-de-eibon-fragmentos-de-un-grimorio_pagina-376.webp",
+    900,
+    1350,
+    "Carta de las estrellas muertas"
+   ],
+   [
+    "el-libro-de-eibon-fragmentos-de-un-grimorio_pagina-377.webp",
+    900,
+    1350,
+    "De Magi Hyperboreis"
+   ]
+  ],
+  "dentro": "El apéndice reúne facsímiles artísticos del supuesto manuscrito, una cronología del mito y notas sobre Hiperbórea."
+ },
+ "641": {
+  "titulo": "La habitación del Dragón Volador",
+  "autor": "Joseph Sheridan Le Fanu",
+  "subtitulo": "",
+  "volumen": "volumen VI",
+  "sinopsis": "Francia, 1815. El joven inglés Richard Beckett viaja a París en busca de enseñanzas y se cruza con una misteriosa condesa. Lo que comienza como una historia de amor y azar se convierte en una red de engaños, identidades ocultas y experimentos.",
+  "fragmento": {
+   "titulo": "I. En ruta",
+   "texto": "<p>En el año de gracia de 1815 yo acababa de heredar, con veintitrés años de edad, una sustanciosa cantidad en fondos consolidados y otros valores bursátiles. La primera caída de Napoleón había abierto el continente europeo a los viajeros ingleses, presuntamente deseosos de instruirse a través del conocimiento directo de otros países; y yo —superado definitivamente el ligero «jaque de los cien días» por el genio de Wellington en el campo de Waterloo— me sumé a aquella riada humana en busca de enseñanzas.</p><p>Viajaba yo en la posta de Bruselas a París, siguiendo, creo, el itinerario que el ejército aliado había seguido hacía tan sólo unas semanas —un número increíble de carruajes haciendo la misma ruta—. Imposible mirar hacia adelante o hacia atrás sin divisar las nubes de polvo levantadas por la marea de vehículos. Adelantábamos constantemente caballos de relevo que volvían, extenuados y polvorientos, a las posadas donde los habían alquilado. Eran tiempos difíciles para aquellos pacientes servidores públicos. Todo el mundo parecía dirigirse a París en posta.</p>"
+  },
+  "datos": {
+   "Colección": "Cámara Sellada, volumen VI",
+   "Páginas": "188",
+   "Título original": "The Room in the Dragon Volant (1872)",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798190053128"
+  },
+  "libro": [
+   "la-habitacion-del-dragon-volador_libro-3d.webp",
+   800,
+   1120
+  ],
+  "laminas": [
+   [
+    "la-habitacion-del-dragon-volador_pagina-9.webp",
+    900,
+    1350,
+    "Primera página de la novela"
+   ],
+   [
+    "la-habitacion-del-dragon-volador_pagina-179.webp",
+    900,
+    1350,
+    "Comienzo del apéndice"
+   ]
+  ],
+  "dentro": "Así se ven el texto y el apéndice en el libro impreso."
+ },
+ "644": {
+  "titulo": "El hombre de arena",
+  "autor": "E. T. A. Hoffmann",
+  "subtitulo": "Y otros relatos de lo siniestro",
+  "volumen": "volumen VII",
+  "sinopsis": "",
+  "fragmento": {
+   "titulo": "El hombre de arena. Nataniel a Lotario",
+   "texto": "<p>Sin duda estarán inquietos porque hace tanto tiempo que no les escribo. Mamá estará enfadada y Clara pensará que vivo en tal torbellino de alegría que he olvidado por completo la dulce imagen angelical tan profundamente grabada en mi corazón y en mi alma. Pero no es así; cada día, cada hora, pienso en ustedes y el rostro encantador de Clara vuelve una y otra vez en mis sueños; sus ojos transparentes me miran con dulzura, y su boca me sonríe como antaño, cuando volvía junto a ustedes. ¡Ay de mí! ¿Cómo podría haberles escrito con la violencia que anidaba en mi espíritu y que hasta ahora ha turbado todos mis pensamientos? ¡Algo espantoso se ha introducido en mi vida! Sombríos presentimientos de un destino cruel y amenazador se ciernen sobre mí, como nubes negras, impenetrables a los alegres rayos del sol. Debo decirte lo que me ha sucedido. Debo hacerlo, es preciso, pero solo con pensarlo oigo a mi alrededor risas burlonas.</p>"
+  },
+  "datos": {
+   "Colección": "Cámara Sellada, volumen VII",
+   "Páginas": "235",
+   "Título original": "Der Sandmann",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798191874623"
+  },
+  "libro": [
+   "el-hombre-de-arena-y-otros-relatos-de-lo_libro-3d.webp",
+   800,
+   1121
+  ],
+  "laminas": [
+   [
+    "el-hombre-de-arena-y-otros-relatos-de-lo_pagina-9.webp",
+    900,
+    1350,
+    "Primera página de «El hombre de arena»"
+   ],
+   [
+    "el-hombre-de-arena-y-otros-relatos-de-lo_pagina-228.webp",
+    900,
+    1350,
+    "Comienzo del apéndice"
+   ]
+  ],
+  "dentro": "Así se ven el texto y el apéndice en el libro impreso."
+ },
+ "646": {
+  "titulo": "La casa en el confín de la Tierra",
+  "autor": "William Hope Hodgson",
+  "subtitulo": "",
+  "volumen": "volumen X",
+  "sinopsis": "",
+  "fragmento": {
+   "titulo": "El hallazgo del manuscrito",
+   "texto": "<p>Al oeste de Irlanda existe una pequeña aldehuela llamada Kraighten. Está situada, solitaria, al pie de una colina. En torno a ella se extiende una inmensa zona desértica, totalmente inhóspita, donde, aquí y allá, a trechos muy dispersos, pueden descubrirse las ruinas de alguna cabaña largo tiempo abandonada, sin techumbre, vacía. Toda la región está desnuda y despoblada; y la misma tierra apenas cubre la roca que yace debajo, que es abundante, y emerge del suelo en crestas que adoptan la forma del oleaje.</p><p>Sin embargo, a pesar de su desolación, mi amigo Tonnison y yo decidimos pasar allí nuestras vacaciones. Había sido él quien había visto este lugar casualmente, el año anterior, en el curso de un largo viaje a pie, y había descubierto las posibilidades, para el pescador, de un riachuelo sin nombre que atraviesa las afueras de la aldea.</p>"
+  },
+  "datos": {
+   "Colección": "Límite Abisal, volumen X",
+   "Páginas": "195",
+   "Título original": "The House on the Borderland (1908)",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798192102022"
+  },
+  "libro": [
+   "la-casa-en-el-confin-de-la-tierra_libro-3d.webp",
+   800,
+   1120
+  ],
+  "laminas": [
+   [
+    "la-casa-en-el-confin-de-la-tierra_pagina-46.webp",
+    900,
+    1350,
+    "Comienzo de «La Bestia del Pozo»"
+   ],
+   [
+    "la-casa-en-el-confin-de-la-tierra_pagina-187.webp",
+    900,
+    1350,
+    "Comienzo del apéndice"
+   ]
+  ],
+  "dentro": "Así se ven el texto y el apéndice en el libro impreso."
+ },
+ "874": {
+  "titulo": "El fantasma de Canterville",
+  "autor": "Oscar Wilde",
+  "subtitulo": "",
+  "volumen": "volumen VIII",
+  "sinopsis": "",
+  "fragmento": {
+   "titulo": "Capítulo I",
+   "texto": "<p>Cuando el señor Hiram B. Otis, el ministro de Estados Unidos, compró Canterville-Chase, todo el mundo le dijo que cometía una gran necedad, porque la finca estaba embrujada.</p><p>Hasta el mismo lord Canterville, como hombre de la más escrupulosa honradez, se creyó en el deber de participárselo al señor Otis cuando llegaron a discutir las condiciones.</p><p>—Nosotros mismos —dijo lord Canterville— nos hemos resistido en absoluto a vivir en ese sitio desde la época en que mi tía abuela, la duquesa de Bolton, tuvo un desmayo, del que nunca se repuso por completo, motivado por el espanto que experimentó al sentir que dos manos de esqueleto se posaban sobre sus hombros, mientras se vestía para cenar. Me creo en el deber de decirle, señor Otis, que el fantasma ha sido visto por varios miembros de mi familia, que viven actualmente, así como por el rector de la parroquia, el reverendo Augusto Dampier, agregado de la Universidad de Oxford.</p>"
+  },
+  "datos": {
+   "Colección": "Cámara Sellada, volumen VIII",
+   "Páginas": "45",
+   "Título original": "The Canterville Ghost (1887)",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798192675601"
+  },
+  "libro": [
+   "el-fantasma-de-canterville_libro-3d.webp",
+   800,
+   1117
+  ],
+  "laminas": [
+   [
+    "el-fantasma-de-canterville_pagina-7.webp",
+    900,
+    1353,
+    "Primera página del relato"
+   ],
+   [
+    "el-fantasma-de-canterville_pagina-40.webp",
+    900,
+    1353,
+    "Comienzo del apéndice"
+   ]
+  ],
+  "dentro": "Así se ven el texto y el apéndice en el libro impreso."
+ },
+ "876": {
+  "titulo": "El extraño caso del Dr. Jekyll y Mr. Hyde",
+  "autor": "Robert Louis Stevenson",
+  "subtitulo": "",
+  "volumen": "volumen IX",
+  "sinopsis": "",
+  "fragmento": {
+   "titulo": "I. Historia de la puerta",
+   "texto": "<p>Utterson, el notario, era un hombre de cara arrugada, jamás iluminada por una sonrisa. De conversación escasa, fría y empachada, retraído en sus sentimientos, era alto, flaco, gris, serio y, sin embargo, de alguna forma, amable. En las comidas con los amigos, cuando el vino era de su gusto, sus ojos traslucían algo eminentemente humano; algo, sin embargo, que no llegaba nunca a traducirse en palabras, pero que tampoco se quedaba en los mudos símbolos de la sobremesa, manifestándose sobre todo, a menudo y claramente, en los actos de su vida.</p><p>Era austero consigo mismo: bebía ginebra, cuando estaba solo, para atemperar su tendencia a los buenos vinos, y, aunque le gustase el teatro, hacía veinte años que no pisaba uno. Sin embargo era de una probada tolerancia con los demás, considerando a veces con estupor, casi con envidia, la fuerte presión de los espíritus vitalistas que les llevaba a alejarse del recto camino. Por esto, en cualquier situación extrema, se inclinaba más a socorrer que a reprobar.</p>"
+  },
+  "datos": {
+   "Colección": "Cámara Sellada, volumen IX",
+   "Páginas": "85",
+   "Título original": "Strange Case of Dr Jekyll and Mr Hyde (1886)",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798193449423"
+  },
+  "libro": [
+   "el-extrano-caso-del-dr-jekyll-y-mr-hyde_libro-3d.webp",
+   800,
+   1118
+  ],
+  "laminas": [
+   [
+    "el-extrano-caso-del-dr-jekyll-y-mr-hyde_pagina-8.webp",
+    900,
+    1353,
+    "Primera página de la novela"
+   ],
+   [
+    "el-extrano-caso-del-dr-jekyll-y-mr-hyde_pagina-79.webp",
+    900,
+    1353,
+    "Comienzo del apéndice"
+   ]
+  ],
+  "dentro": "Así se ven el texto y el apéndice en el libro impreso."
+ },
+ "878": {
+  "titulo": "La leyenda de Sleepy Hollow",
+  "autor": "Washington Irving",
+  "subtitulo": "Y otros relatos sobrenaturales",
+  "volumen": "volumen X",
+  "sinopsis": "",
+  "fragmento": {
+   "titulo": "La leyenda de Sleepy Hollow",
+   "texto": "<p>En lo más hondo de una de esas amplias ensenadas que festonean la orilla oriental del Hudson, en el gran ensanchamiento del río al que los antiguos navegantes holandeses dieron el nombre de Tappan Zee, y donde siempre arriaban prudentemente vela e imploraban la protección de san Nicolás al cruzarlo, se encuentra un pequeño pueblo de mercado, o puerto rural, al que algunos llaman Greensburgh, pero que más comúnmente, y con más propiedad, se conoce por el nombre de Tarry Town. Este nombre se lo dieron en otros tiempos, según nos cuentan, las buenas amas de casa de los contornos, por la inveterada propensión de sus maridos a demorarse en la taberna del pueblo los días de mercado. Sea como fuere, yo no respondo del hecho; me limito a mencionarlo en aras de la exactitud y la autenticidad. No lejos de este pueblo, a unas dos millas acaso, hay un pequeño valle, o más bien un regazo de tierra entre altas colinas, que es uno de los lugares más tranquilos del mundo entero.</p>"
+  },
+  "datos": {
+   "Colección": "Cámara Sellada, volumen X",
+   "Título original": "The Legend of Sleepy Hollow (1820)",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798193882381"
+  },
+  "libro": [
+   "la-leyenda-de-sleepy-hollow-y-otros-relatos_libro-3d.webp",
+   800,
+   1118
+  ],
+  "laminas": [
+   [
+    "la-leyenda-de-sleepy-hollow-y-otros-relatos_pagina-7.webp",
+    900,
+    1350,
+    "Primera página de «La leyenda de Sleepy Hollow»"
+   ],
+   [
+    "la-leyenda-de-sleepy-hollow-y-otros-relatos_pagina-121.webp",
+    900,
+    1350,
+    "Comienzo del apéndice"
+   ]
+  ],
+  "dentro": "Así se ven el texto y el apéndice en el libro impreso."
+ },
+ "880": {
+  "titulo": "El pueblo blanco",
+  "autor": "Arthur Machen",
+  "subtitulo": "Y otros relatos de lo innombrable",
+  "volumen": "volumen XI",
+  "sinopsis": "",
+  "fragmento": {
+   "titulo": "El pueblo blanco",
+   "texto": "<p>—La brujería y la santidad —dijo Ambrose— son las únicas realidades. Ambas son un éxtasis, una renuncia a la vida corriente.</p><p>Cotgrave escuchaba con interés. Un amigo le había llevado a esta casa medio en ruinas situada en un suburbio al norte de la ciudad y, a través de un viejo jardín, le había conducido hasta la habitación donde Ambrose el solitario dormitaba y soñaba junto a sus libros.</p><p>—Sí —prosiguió—, la magia justifica a sus partidarios. Muchos de ellos, creo, sólo comen mendrugos secos y no beben más que agua, y, no obstante, sienten un gozo infinitamente más intenso que el que puedan experimentar los epicúreos «prácticos».</p><p>—¿Se refiere usted a los santos?</p>"
+  },
+  "datos": {
+   "Colección": "Límite Abisal, volumen XI",
+   "Páginas": "255",
+   "Título original": "The White People (1904)",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798194441433"
+  },
+  "libro": [
+   "el-pueblo-blanco-y-otros-relatos-de-lo_libro-3d.webp",
+   800,
+   1121
+  ],
+  "laminas": [
+   [
+    "el-pueblo-blanco-y-otros-relatos-de-lo_pagina-12.webp",
+    900,
+    1350,
+    "Primera página de «El pueblo blanco»"
+   ],
+   [
+    "el-pueblo-blanco-y-otros-relatos-de-lo_pagina-244.webp",
+    900,
+    1350,
+    "Comienzo del apéndice"
+   ]
+  ],
+  "dentro": "Así se ven el texto y el apéndice en el libro impreso."
+ },
+ "882": {
+  "titulo": "El caso de Charles Dexter Ward",
+  "autor": "H. P. Lovecraft",
+  "subtitulo": "",
+  "volumen": "volumen XII",
+  "sinopsis": "",
+  "fragmento": {
+   "titulo": "Capítulo uno. Un resultado y un prólogo",
+   "texto": "<p>De un hospital privado para dementes cerca de Providence, Rhode Island, desapareció recientemente una persona sumamente singular. Llevaba el nombre de Charles Dexter Ward, y fue recluido de muy mala gana por el afligido padre que había visto cómo su aberración pasaba de ser una mera excentricidad a una oscura manía que implicaba tanto la posibilidad de tendencias asesinas como un cambio peculiar en el contenido aparente de su mente. Los médicos se confiesan bastante desconcertados por su caso, ya que presentaba rarezas de carácter general tanto fisiológico como psicológico.</p><p>En primer lugar, el paciente parecía extrañamente mayor de lo que sus veintiséis años justificaban. Es cierto que los trastornos mentales envejecen rápidamente, pero el rostro de este joven había adquirido un matiz que sólo los ancianos adquieren normalmente.</p>"
+  },
+  "datos": {
+   "Colección": "Límite Abisal, volumen XII",
+   "Páginas": "190",
+   "Título original": "The Case of Charles Dexter Ward",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798194986415"
+  },
+  "libro": [
+   "el-caso-de-charles-dexter-ward_libro-3d.webp",
+   800,
+   1120
+  ],
+  "laminas": [
+   [
+    "el-caso-de-charles-dexter-ward_pagina-11.webp",
+    900,
+    1350,
+    "Primera página de la novela"
+   ],
+   [
+    "el-caso-de-charles-dexter-ward_pagina-178.webp",
+    900,
+    1350,
+    "Comienzo del apéndice"
+   ]
+  ],
+  "dentro": "Así se ven el texto y el apéndice en el libro impreso."
+ },
+ "884": {
+  "titulo": "Los perros de Tíndalos",
+  "autor": "Frank Belknap Long",
+  "subtitulo": "Y otros relatos de horror cósmico",
+  "volumen": "volumen XIII",
+  "sinopsis": "",
+  "fragmento": {
+   "titulo": "Los perros de Tíndalos",
+   "texto": "<p>—Me alegro de que hayas venido —dijo Chalmers.</p><p>Estaba sentado junto a la ventana, muy pálido. Junto a uno de sus brazos ardían dos velas casi derretidas que proyectaban una enfermiza luz ambarina sobre su nariz larga y su breve mentón. En el apartamento de Chalmers no había absolutamente nada moderno. Su propietario tenía el alma medieval y prefería los manuscritos iluminados a los automóviles, y las gárgolas de piedra a los aparatos de radio y a las máquinas de calcular. Quitó, en mi obsequio, los libros y papeles que se amontonaban en un diván y, al atravesar la estancia para sentarme me sorprendió ver en su mesa las fórmulas matemáticas de un célebre físico contemporáneo junto con unas extrañas figuras geométricas que Chalmers había trazado en unos finos papeles amarillos.</p><p>—Me sorprende esta coexistencia de Einstein con John Dee —dije al apartar la mirada de las ecuaciones matemáticas y descubrir los extraños volúmenes que constituían la pequeña biblioteca de mi amigo.</p>"
+  },
+  "datos": {
+   "Colección": "Límite Abisal, volumen XIII",
+   "Páginas": "255",
+   "Título original": "The Hounds of Tindalos (1929)",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798170224333"
+  },
+  "libro": [
+   "los-perros-de-tindalos-y-otros-relatos-de-horror_libro-3d.webp",
+   800,
+   1121
+  ],
+  "laminas": [
+   [
+    "los-perros-de-tindalos-y-otros-relatos-de-horror_pagina-10.webp",
+    900,
+    1350,
+    "Primera página de «Los perros de Tíndalos»"
+   ],
+   [
+    "los-perros-de-tindalos-y-otros-relatos-de-horror_pagina-247.webp",
+    900,
+    1350,
+    "Comienzo del apéndice"
+   ]
+  ],
+  "dentro": "Así se ven el texto y el apéndice en el libro impreso."
+ },
+ "886": {
+  "titulo": "Zothique",
+  "autor": "Clark Ashton Smith",
+  "subtitulo": "El último continente de la Tierra",
+  "volumen": "volumen XIV",
+  "sinopsis": "Zothique es el último continente de la Tierra: un territorio remoto y crepuscular donde la nigromancia, la magia y el horror forman parte de la vida cotidiana. En estas dieciséis narraciones, reyes, aventureros, amantes y hechiceros se enfrentan a fuerzas que desafían las fronteras entre la vida y la muerte.",
+  "fragmento": {
+   "titulo": "Xeethra",
+   "texto": "<p>Desde tiempos remotos el abrasador verano había apacentado sus soles, como fieros sementales rojos, sobre las pardas colinas que se acurrucaban ante las Montañas Mykrasias, en la indómita región oriental de Cincor. Los torrentes nutridos de los picos nevados se habían convertido en raquíticos hilos o en charcas desperdigadas de agua estancada; las rocas de granito se tornaron por el calor en opaca pizarra; la tierra estaba agrietada y resquebrajada, y la baja y escasa hierba se había quemado hasta las mismísimas raíces.</p><p>Así pues, el joven Xeethra, que pastoreaba las cabras negras y moteadas de su río Pornos, se veía obligado a buscar el pasto en valles y colinas más alejados a cada nuevo amanecer. Una tarde, a finales del verano, llegó a un valle profundo y escarpado que nunca antes había visto. Allí un pequeño lago de montaña de aguas gélidas y en sombra se alimentaba de escondidos manantiales, y las escalonadas laderas que rodeaban el lago estaban cubiertas de hierba y matorrales que no habían perdido del todo su verdor primaveral.</p>"
+  },
+  "datos": {
+   "Colección": "Límite Abisal, volumen XIV",
+   "Páginas": "366",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798170994267"
+  },
+  "libro": [
+   "zothique-el-ultimo-continente-de-la-tierra_libro-3d.webp",
+   800,
+   1124
+  ],
+  "laminas": [
+   [
+    "zothique-el-ultimo-continente-de-la-tierra_lamina-19.webp",
+    901,
+    1350,
+    "Lámina de «Xeethra»"
+   ],
+   [
+    "zothique-el-ultimo-continente-de-la-tierra_lamina-295.webp",
+    901,
+    1351,
+    "Una de las seis láminas del volumen"
+   ]
+  ],
+  "dentro": "Seis láminas en blanco y negro recorren las ruinas, las ciudades y las costas del último continente."
+ },
+ "888": {
+  "titulo": "La cruz del diablo",
+  "autor": "Gustavo Adolfo Bécquer",
+  "subtitulo": "Y otras leyendas sobrenaturales",
+  "volumen": "volumen XI",
+  "sinopsis": "Una cruz de hierro junto a un camino del Segre, un monte donde los difuntos despiertan, una fuente que mira, un órgano que suena solo y un rayo de luna. Cinco leyendas de Gustavo Adolfo Bécquer con diez ilustraciones en blanco y negro.",
+  "fragmento": {
+   "titulo": "La cruz del diablo",
+   "texto": "<p>El crepúsculo comenzaba a extender sus ligeras alas de vapor sobre las pintorescas orillas del Segre, cuando después de una fatigosa jornada llegamos a Bellver, término de nuestro viaje. Bellver es una pequeña población situada a la falda de una colina, por detrás de la cual se ven elevarse, como las gradas de un colosal anfiteatro de granito, las empinadas y nebulosas crestas de los Pirineos.</p><p>Los blancos caseríos que la rodean, salpicados aquí y allá sobre una ondulante sábana de verdura, parecen a lo lejos un bando de palomas que han abatido su vuelo para apagar su sed en las aguas de la ribera. Una pelada roca, a cuyos pies tuercen éstas su curso, y sobre cuya cima se notan aún remotos vestigios de construcción, señala la antigua línea divisoria entre el condado de Urgel y el más importante de sus feudos. A la derecha del tortuoso sendero que conduce a este punto, remontando la corriente del río y siguiendo sus curvas y frondosos márgenes, se encuentra una cruz.</p>"
+  },
+  "datos": {
+   "Colección": "Cámara Sellada, volumen XI",
+   "Páginas": "104",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798174848375"
+  },
+  "libro": [
+   "la-cruz-del-diablo-y-otras-leyendas_libro-3d.webp",
+   800,
+   1118
+  ],
+  "laminas": [
+   [
+    "la-cruz-del-diablo-y-otras-leyendas_lamina-32.webp",
+    901,
+    1238,
+    "Ilustración para «El monte de las ánimas»"
+   ],
+   [
+    "la-cruz-del-diablo-y-otras-leyendas_lamina-82.webp",
+    901,
+    1238,
+    "Ilustración para «El rayo de luna»"
+   ]
+  ],
+  "dentro": "Diez ilustraciones en blanco y negro, inspiradas en las leyendas de Bécquer, acompañan los relatos."
+ },
+ "890": {
+  "titulo": "Los últimos días de la Tierra",
+  "autor": "Clark Ashton Smith",
+  "subtitulo": "Relatos de mundos moribundos y futuros remotos",
+  "volumen": "volumen XV",
+  "sinopsis": "",
+  "fragmento": {
+   "titulo": "Fénix",
+   "texto": "<p>Rodis y Hilar habían ascendido desde sus cavernas natales hasta la cámara superior de la alta torre del observatorio. Muy juntos, por amor además de por calor, permanecían ante una ventana oriental, contemplando colinas y valles apenas visibles bajo el perpetuo resplandor de las estrellas. Habían subido para observar la salida del sol: ese sol que nunca habían visto salvo como un orbe de negrura que ocultaba las estrellas zodiacales en su trayecto de horizonte a horizonte.</p><p>Así lo habían visto sus antepasados durante milenios. Por algún capricho de las leyes cósmicas, imprevisto e inexplicable para astrónomos y físicos, el enfriamiento del sol había sido relativamente repentino, y la Tierra no había sufrido la prolongada desecación total de planetas como Mercurio y Marte. Ríos, lagos y mares se habían congelado por completo; el propio aire se había solidificado, todo ello en un lapso de años, histórico antes que geológico. Millones de habitantes de la Tierra habían perecido, atrapados por el hielo glacial y el frío centígrado.</p>"
+  },
+  "datos": {
+   "Colección": "Límite Abisal, volumen XV",
+   "Páginas": "204",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798176927061"
+  },
+  "libro": [
+   "los-ultimos-dias-de-la-tierra_libro-3d.webp",
+   800,
+   1120
+  ],
+  "laminas": [
+   [
+    "los-ultimos-dias-de-la-tierra_pagina-11.webp",
+    900,
+    1350,
+    "Primera página de «Fénix»"
+   ],
+   [
+    "los-ultimos-dias-de-la-tierra_pagina-191.webp",
+    900,
+    1350,
+    "Comienzo del apéndice"
+   ]
+  ],
+  "dentro": "Así se ven el texto y el apéndice en el libro impreso."
+ },
+ "892": {
+  "titulo": "En las montañas de la locura",
+  "autor": "H. P. Lovecraft",
+  "subtitulo": "",
+  "volumen": "volumen XVI",
+  "sinopsis": "",
+  "fragmento": {
+   "titulo": "Capítulo I",
+   "texto": "<p>Me veo obligado a hablar porque los hombres de ciencia se han negado a seguir mis consejos sin saber por qué. Es totalmente contrario a mi voluntad que diga mis razones para oponerme a esta contemplada invasión de la Antártida, con su vasta caza de fósiles y su perforación y derretimiento al por mayor de los antiguos casquetes polares. Y me resisto aún más porque mi advertencia puede ser en vano.</p><p>La duda sobre los hechos reales, ya que debo revelarlos, es inevitable; sin embargo, si suprimiera lo que parecerá extravagante e increíble, no quedaría nada. Las fotografías hasta ahora retenidas, tanto ordinarias como aéreas, contarán a mi favor, pues son condenadamente vívidas y gráficas. Sin embargo, se dudará de ellas debido a los grandes alcances que puede tener la falsificación inteligente. Los dibujos a tinta, por supuesto, serán ridiculizados como evidentes imposturas, a pesar de la extrañeza de la técnica, que los expertos en arte deberían observar y desconcertar.</p>"
+  },
+  "datos": {
+   "Colección": "Límite Abisal, volumen XVI",
+   "Páginas": "167",
+   "Título original": "At the Mountains of Madness (1936)",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798177611891"
+  },
+  "libro": [
+   "en-las-montanas-de-la-locura_libro-3d.webp",
+   800,
+   1119
+  ],
+  "laminas": [
+   [
+    "en-las-montanas-de-la-locura_lamina-10.webp",
+    901,
+    1351,
+    "Ilustración interior"
+   ],
+   [
+    "en-las-montanas-de-la-locura_pagina-11.webp",
+    900,
+    1350,
+    "Comienzo de la novela"
+   ]
+  ],
+  "dentro": "Una ilustración en blanco y negro abre la expedición a la Antártida, con un prólogo y un apéndice que la sitúan en la obra de Lovecraft."
+ },
+ "895": {
+  "titulo": "¿Qué fue eso?",
+  "autor": "Fitz-James O’Brien",
+  "subtitulo": "Y otros relatos sobrenaturales",
+  "volumen": "volumen XII",
+  "sinopsis": "",
+  "fragmento": {
+   "titulo": "¿Qué fue eso?",
+   "texto": "<p>Siento grandes escrúpulos, lo confieso, al abordar la extraña narración que estoy a punto de relatar. Los acontecimientos que me propongo detallar son de una índole tan singular que estoy completamente seguro de suscitar desacostumbradas dosis de incredulidad y desprecio. Las acepto de antemano. Confío en tener el suficiente valor literario para afrontar el escepticismo. Tras madura reflexión, he decidido narrar, de la manera más sencilla y sincera que me sea posible, ciertos hechos misteriosos que pude observar el pasado mes de julio, y que no tienen precedentes en los anales de la física.</p><p>Vivo en Nueva York, en el número… de la calle Veintiséis. En cierto modo es una casa un tanto singular. Ha gozado en los dos últimos años de la fama de estar habitada por espíritus. Se trata de un enorme e impresionante edificio, rodeado de lo que antaño fuera un jardín, pero que ahora no es más que un espacio verde destinado a tender al sol la colada.</p>"
+  },
+  "datos": {
+   "Colección": "Cámara Sellada, volumen XII",
+   "Páginas": "117",
+   "Título original": "What Was It? (1859)",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798177657820"
+  },
+  "libro": [
+   "que-fue-eso-y-otros-relatos-sobrenaturales_libro-3d.webp",
+   800,
+   1118
+  ],
+  "laminas": [
+   [
+    "que-fue-eso-y-otros-relatos-sobrenaturales_pagina-11.webp",
+    900,
+    1350,
+    "Primera página de «¿Qué fue eso?»"
+   ],
+   [
+    "que-fue-eso-y-otros-relatos-sobrenaturales_pagina-101.webp",
+    900,
+    1350,
+    "Comienzo del apéndice"
+   ]
+  ],
+  "dentro": "Así se ven el texto y el apéndice en el libro impreso."
+ },
+ "897": {
+  "titulo": "La sombra y el espejo",
+  "autor": "Mary Elizabeth Braddon",
+  "subtitulo": "Una selección de relatos",
+  "volumen": "volumen XIV",
+  "sinopsis": "",
+  "fragmento": {
+   "titulo": "El abrazo frío",
+   "texto": "<p>Él era un artista; las cosas como las que le pasaron, algunas veces les pasan a los artistas.</p><p>Él era alemán; las cosas como las que le pasaron, algunas veces le pasan a los alemanes.</p><p>Él era joven, apuesto, estudioso, entusiasta, metafísico, descuidado, incrédulo, despiadado.</p><p>Y siendo joven, apuesto, y elocuente, también fue amado.</p><p>Él era un huérfano, bajo la tutoría del hermano de su difunto padre, su tío Wilhelm, en cuya casa él había vivido desde su temprana infancia; y aquella que lo amó era su prima, Gertrude, a quien le juró que amaba, a cambio.</p>"
+  },
+  "datos": {
+   "Colección": "Cámara Sellada, volumen XIV",
+   "Páginas": "206",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798160242767"
+  },
+  "libro": [
+   "la-sombra-y-el-espejo-una-seleccion-de-relatos_libro-3d.webp",
+   800,
+   1120
+  ],
+  "laminas": [
+   [
+    "la-sombra-y-el-espejo-una-seleccion-de-relatos_pagina-11.webp",
+    900,
+    1350,
+    "Primera página de «El abrazo frío»"
+   ],
+   [
+    "la-sombra-y-el-espejo-una-seleccion-de-relatos_pagina-195.webp",
+    900,
+    1350,
+    "Comienzo del apéndice"
+   ]
+  ],
+  "dentro": "Así se ven el texto y el apéndice en el libro impreso."
+ },
+ "899": {
+  "titulo": "Los muertos y los invisibles",
+  "autor": "Ambrose Bierce",
+  "subtitulo": "Doce historias de lo inexplicable",
+  "volumen": "volumen XIII",
+  "sinopsis": "",
+  "fragmento": {
+   "titulo": "Un habitante de Carcosa",
+   "texto": "<p>Existen distintas clases de muerte. En algunas, el cuerpo perdura, en otras se desvanece por completo con el espíritu. Esto sucede, en general, en la soledad (tal es la voluntad de Dios), y no habiendo visto nadie ese final, decimos que el hombre se ha perdido para siempre o que ha partido para un largo viaje, lo que es de hecho verdad. Pero en ocasiones este hecho se produce en presencia de muchos, cuyo testimonio es la prueba. En una clase de muerte el espíritu muere también, y se ha comprobado que puede suceder que el cuerpo continúe vigoroso durante muchos años. Y a veces, como se ha testificado de forma irrefutable, el espíritu muere al mismo tiempo que el cuerpo, pero, según algunos, resucita en el mismo lugar en que el cuerpo se corrompió.</p>"
+  },
+  "datos": {
+   "Colección": "Cámara Sellada, volumen XIII",
+   "Páginas": "150",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798160232577"
+  },
+  "libro": [
+   "los-muertos-y-los-invisibles-doce-historias-de_libro-3d.webp",
+   800,
+   1118
+  ],
+  "laminas": [
+   [
+    "los-muertos-y-los-invisibles-doce-historias-de_pagina-11.webp",
+    900,
+    1350,
+    "Primera página de «Un habitante de Carcosa»"
+   ],
+   [
+    "los-muertos-y-los-invisibles-doce-historias-de_pagina-141.webp",
+    900,
+    1350,
+    "Comienzo del apéndice"
+   ]
+  ],
+  "dentro": "Así se ven el texto y el apéndice en el libro impreso."
+ },
+ "901": {
+  "titulo": "Arsène Lupin, caballero ladrón",
+  "autor": "Maurice Leblanc",
+  "subtitulo": "",
+  "volumen": "Dossier I",
+  "sinopsis": "Un ladrón elegante, ingenioso y extraordinariamente difícil de atrapar. Los nueve relatos de la colección original de 1907: a bordo de un transatlántico, en una prisión, frente a una caja fuerte o tras el rastro de una joya desaparecida, Lupin demuestra que su mejor arma es la inteligencia.",
+  "fragmento": {
+   "titulo": "La detención de Arsène Lupin",
+   "texto": "<p>¡Qué extraño viaje! ¡Y sin embargo, había comenzado tan bien! Por mi parte, jamás realicé un viaje que se anunciara bajo unos auspicios más venturosos. El Provence es un transatlántico rápido, cómodo y está bajo el mando del más amable de los hombres. A bordo se encontraba reunida la sociedad más selecta. Se establecían relaciones, se organizaban diversiones y pasatiempos. Sentíamos esa extraña impresión de hallarnos separados del mundo, reducidos a nosotros mismos como si nos encontráramos en una isla desconocida, y obligados, en consecuencia, a acercarnos los unos a los otros.</p><p>Y, en efecto, nos acercamos…</p><p>¿Han meditado ustedes alguna vez en lo que hay de original y de imprevisto en ese agrupamiento de seres que, todavía la víspera, ni siquiera se conocían, y que, durante algunos días, entre el cielo infinito y el mar inmenso, van a vivir la existencia más íntima, y que juntos van a desafiar las cóleras del océano, el aterrador asalto de las olas y la angustiosa calma del agua dormida?</p>"
+  },
+  "datos": {
+   "Colección": "Archivo Lupin, Dossier I",
+   "Páginas": "260",
+   "Título original": "Arsène Lupin, gentleman cambrioleur (1907)",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798161881828"
+  },
+  "libro": [
+   "arsene-lupin-caballero-ladron-el-archivo-lupin_libro-3d.webp",
+   800,
+   1122
+  ],
+  "laminas": [
+   [
+    "arsene-lupin-caballero-ladron-el-archivo-lupin_pagina-35.webp",
+    900,
+    1350,
+    "Carta de Arsène Lupin desde la prisión de la Santé"
+   ],
+   [
+    "arsene-lupin-caballero-ladron-el-archivo-lupin_pagina-249.webp",
+    900,
+    1350,
+    "Mapa de los escenarios de Lupin"
+   ]
+  ],
+  "dentro": "Entre los relatos aparecen los papeles del caso: cartas, documentos y un mapa de los escenarios de Lupin."
+ },
+ "905": {
+  "titulo": "Arsène Lupin contra Herlock Sholmès",
+  "autor": "Maurice Leblanc",
+  "subtitulo": "",
+  "volumen": "Dossier II",
+  "sinopsis": "",
+  "fragmento": {
+   "titulo": "1. El número 514, serie 23",
+   "texto": "<p>El 8 de diciembre del año pasado, el señor Gerbois, profesor de matemáticas en el Liceo de Versalles, descubrió entre el batiburrillo de una tienda de compraventa, un pequeño secrétaire de caoba que le agradó por la variedad de sus gavetas.</p><p>«He aquí lo que necesito para el cumpleaños de Suzanne», pensó.</p><p>Y como se las ingeniaba, en la medida de sus modestos recursos, por complacer a su hija, le quitó el precio y pagó la suma de sesenta y cinco francos.</p><p>Cuando daba su dirección, un joven de aspecto elegante y que hacía un buen rato iba husmeando de un lado para otro, vio el mueble y preguntó:</p><p>—¿Cuánto?</p><p>—Está vendido —replicó el dueño de la tienda.</p><p>—¡Ah!… ¿Al señor, quizá?</p><p>El señor Gerbois saludó y, tanto más contento por haber comprado un mueble que le gustaba a un semejante, se retiró.</p>"
+  },
+  "datos": {
+   "Colección": "Archivo Lupin, Dossier II",
+   "Páginas": "265",
+   "Título original": "Arsène Lupin contre Herlock Sholmès (1908)",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798162173328"
+  },
+  "libro": [
+   "arsene-lupin-contra-herlock-sholmes-el-archivo_libro-3d.webp",
+   800,
+   1122
+  ],
+  "laminas": [
+   [
+    "arsene-lupin-contra-herlock-sholmes-el-archivo_pagina-26.webp",
+    900,
+    1350,
+    "El billete de lotería, número 514, serie 23"
+   ],
+   [
+    "arsene-lupin-contra-herlock-sholmes-el-archivo_pagina-82.webp",
+    900,
+    1350,
+    "Retrato de Herlock Sholmès"
+   ]
+  ],
+  "dentro": "Los papeles del duelo se intercalan en la novela: el billete de lotería que lo empieza todo y los retratos de los contendientes."
+ },
+ "1040": {
+  "titulo": "Arsène Lupin y la Aguja Hueca",
+  "autor": "Maurice Leblanc",
+  "subtitulo": "",
+  "volumen": "Dossier III",
+  "sinopsis": "Un asalto sacude el castillo de Ambrumésy y las pistas no conducen a ninguna parte. Isidore Beautrelet, un estudiante que desconfía de las respuestas sencillas, sigue el rastro de Arsène Lupin hasta los acantilados de Étretat y uno de los mayores enigmas de la historia de Francia.",
+  "fragmento": {
+   "titulo": "1. El disparo",
+   "texto": "<p>Raimunda aguzó el oído. De nuevo y por dos veces consecutivas aquel ruido se hizo escuchar lo bastante claro para poder diferenciarlo de los demás ruidos confusos que violaban el silencio de la noche; pero era a la vez tan débil que ella no hubiera sabido decir si su origen había sido próximo o lejano, si se producía dentro de los muros del vasto castillo o bien fuera, entre los rincones tenebrosos del parque.</p><p>Se levantó despacio. Su ventana estaba entornada y la abrió de par en par. La claridad de la luna descansaba sobre un tranquilo paisaje de céspedes y bosquecillos donde las ruinas dispersas de la antigua abadía se recortaban formando siluetas trágicas, columnas truncadas, ojivas incompletas, esbozos de pórticos y fragmentos de arbotantes. Un ligero vientecillo flotaba sobre la superficie de las cosas, deslizándose por entre las ramas desnudas e inmóviles de los árboles, pero agitando las hojas recién nacidas de los macizos.</p>"
+  },
+  "datos": {
+   "Colección": "Archivo Lupin, Dossier III",
+   "Páginas": "261",
+   "Título original": "L’Aiguille creuse (1909)",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798163963621"
+  },
+  "libro": [
+   "arsene-lupin-y-la-aguja-hueca-el-archivo-lupin_libro-3d.webp",
+   800,
+   1122
+  ],
+  "laminas": [
+   [
+    "arsene-lupin-y-la-aguja-hueca-el-archivo-lupin_pagina-45.webp",
+    900,
+    1350,
+    "Retrato de Isidore Beautrelet"
+   ],
+   [
+    "arsene-lupin-y-la-aguja-hueca-el-archivo-lupin_pagina-15.webp",
+    900,
+    1350,
+    "Comienzo de la novela"
+   ]
+  ],
+  "dentro": "Retratos, documentos y otros materiales gráficos se intercalan en la novela, como piezas de un expediente."
+ },
+ "1042": {
+  "titulo": "El libro de los cultos prohibidos",
+  "autor": "Chambers, Machen, M. R. James, Lovecraft y otros",
+  "subtitulo": "Dieciséis relatos y quince páginas de documentos",
+  "volumen": "volumen II",
+  "sinopsis": "",
+  "fragmento": {
+   "titulo": "Canción de Cassilda, en «El reparador de reputaciones», de Robert W. Chambers",
+   "texto": "<p>«A lo largo de la orilla rompen las olas de nubes,<br>los soles gemelos se hunden tras el lago,<br>las sombras se alargan en Carcosa.</p><p>Extraña es la noche donde ascienden estrellas negras,<br>y lunas extrañas giran por los cielos,<br>pero más extraña aún es la perdida Carcosa.</p><p>Las canciones que las Híades han de cantar,<br>donde aletean los harapos del Rey,<br>deben morir sin ser oídas en la tenue Carcosa.</p><p>Canción de mi alma, mi voz ha muerto;<br>muere tú, sin ser cantada, como las lágrimas no vertidas<br>que se secarán y morirán en la perdida Carcosa».</p>"
+  },
+  "datos": {
+   "Colección": "Archivo Arcano, volumen II",
+   "Páginas": "450",
+   "Incluye": "Prólogo y documentos",
+   "ISBN": "9798163698226"
+  },
+  "libro": [
+   "el-libro-de-los-cultos-prohibidos_libro-3d.webp",
+   800,
+   1115
+  ],
+  "laminas": [
+   [
+    "el-libro-de-los-cultos-prohibidos_pagina-11.webp",
+    900,
+    1350,
+    "Apertura de la primera parte, «Los libros malditos»"
+   ],
+   [
+    "el-libro-de-los-cultos-prohibidos_pagina-115.webp",
+    900,
+    1350,
+    "Apertura de la segunda parte, «Sociedades secretas»"
+   ]
+  ],
+  "dentro": "Cinco aperturas ilustradas y quince páginas de documentos reservados: inventarios, fichas de libros ficticios, mapas esquemáticos y testimonios."
+ },
+ "1277": {
+  "titulo": "El libro de los objetos malditos",
+  "autor": "Jacobs, Stevenson, Poe, M. R. James y otros",
+  "subtitulo": "Catorce relatos y un expediente ilustrado",
+  "volumen": "volumen III",
+  "sinopsis": "",
+  "fragmento": {
+   "titulo": "La pata de mono, de W. W. Jacobs",
+   "texto": "<p>Fuera, la noche era fría y húmeda, pero en la pequeña sala de Laburnum Villa las persianas estaban bajadas y el fuego ardía con viveza. Padre e hijo jugaban al ajedrez; el primero, que tenía sobre el juego unas ideas que suponían cambios radicales, exponía a su rey a peligros tan graves e innecesarios que hasta provocaba los comentarios de la anciana de cabellos blancos que hacía punto plácidamente junto a la lumbre.</p><p>—Escuchad el viento —dijo el señor White, que, habiendo visto un error fatal cuando ya era demasiado tarde, deseaba amablemente impedir que su hijo lo viera.</p><p>—Ya lo oigo —dijo este, que estudiaba el tablero con gesto adusto mientras alargaba la mano—. Jaque.</p><p>—Me extrañaría mucho que viniera esta noche —dijo su padre, con la mano suspendida sobre el tablero.</p><p>—Mate —contestó el hijo.</p>"
+  },
+  "datos": {
+   "Colección": "Archivo Arcano, volumen III",
+   "Páginas": "308",
+   "Incluye": "Prólogo y expediente ilustrado",
+   "ISBN": "9798166010254"
+  },
+  "libro": [
+   "el-libro-de-los-objetos-malditos_libro-3d.webp",
+   800,
+   1112
+  ],
+  "laminas": [
+   [
+    "el-libro-de-los-objetos-malditos_pagina-293.webp",
+    900,
+    1350,
+    "Expediente AA-002, «La botella del diablo»"
+   ],
+   [
+    "el-libro-de-los-objetos-malditos_pagina-305.webp",
+    900,
+    1350,
+    "Expediente AA-014, «El huevo de cristal»"
+   ]
+  ],
+  "dentro": "Cada relato tiene su expediente: catorce fichas ilustradas con la descripción del objeto, su procedencia y la naturaleza del fenómeno. Conviene leerlas después."
+ },
+ "1283": {
+  "titulo": "Drácula",
+  "autor": "Bram Stoker",
+  "subtitulo": "Los manuscritos perdidos",
+  "volumen": "volumen IV",
+  "sinopsis": "En 1897, Bram Stoker publicó Drácula, pero la novela que llegó a las librerías no conserva todas las huellas de su escritura. Esta edición ofrece el texto íntegro y, a su lado, El huésped de Drácula, el desenlace suprimido y las notas preparatorias.",
+  "fragmento": {
+   "titulo": "Capítulo 1. Del diario de Jonathan Harker",
+   "texto": "<p>Bistritz, 3 de mayo. Salí de Múnich a las 8:35 de la noche del primero de mayo, llegué a Viena a la mañana siguiente, temprano; debí haber llegado a las seis cuarenta y seis; el tren llevaba una hora de retraso. Budapest parece un lugar maravilloso, a juzgar por lo poco que pude ver de ella desde el tren y por la pequeña caminata que di por sus calles. Temí alejarme mucho de la estación, ya que, como habíamos llegado tarde, saldríamos lo más cerca posible de la hora fijada. La impresión que tuve fue que estábamos saliendo del oeste y entrando al este. Por el más occidental de los espléndidos puentes sobre el Danubio, que aquí es de gran anchura y profundidad, llegamos a los lugares en otro tiempo sujetos al dominio de los turcos.</p>"
+  },
+  "datos": {
+   "Colección": "Archivo Arcano, volumen IV",
+   "Páginas": "522",
+   "Título original": "Dracula (1897)",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798167979758"
+  },
+  "libro": [
+   "dracula-los-manuscritos-perdidos_libro-3d.webp",
+   800,
+   1117
+  ],
+  "laminas": [
+   [
+    "dracula-los-manuscritos-perdidos_lamina-51.webp",
+    901,
+    1351,
+    "«El conde en el umbral»"
+   ],
+   [
+    "dracula-los-manuscritos-perdidos_lamina-93.webp",
+    901,
+    1351,
+    "«Harker en los muros»"
+   ]
+  ],
+  "dentro": "Dieciséis láminas en blanco y negro acompañan la novela, los textos descartados y los documentos preparatorios."
+ },
+ "1300": {
+  "titulo": "Makt myrkranna",
+  "autor": "Bram Stoker y Valdimar Ásmundsson",
+  "subtitulo": "Los poderes de la oscuridad",
+  "volumen": "volumen XIX",
+  "sinopsis": "",
+  "fragmento": {
+   "titulo": "I. Diario de Thomas Harker. Bistrita, 3 de mayo",
+   "texto": "<p>Finalmente llegué aquí después de cruzar Europa en tren a toda velocidad. Salí de Múnich a las ocho de la tarde del 1 de mayo, y llegué a Viena a la mañana siguiente. De allí a Budapest, una ciudad extraña, aunque apenas pude verla. Sentí como si en ese punto estuviera despidiéndome de Occidente y de la civilización occidental, a medida que la cultura oriental surgía a mi encuentro. Pasé la noche en Klausenburg; llegué allí ayer por la tarde, cuando ya había oscurecido y continué viaje hacia el desfiladero del Borgo esta mañana en la diligencia del correo. Hoy he recorrido un paisaje montañoso, muy diferente de las llanuras de Hungría. Veía aquí y allá una aldea o un castillo en lo alto de las colinas, y, de vez en cuando, la carretera cruzaba ríos de aguas caudalosas. En las paradas de la diligencia veía a numerosos campesinos con los atuendos más variopintos; ojalá hubiera tenido tiempo de dibujar a algunos de ellos.</p>"
+  },
+  "datos": {
+   "Colección": "Límite Abisal, volumen XIX",
+   "Páginas": "186",
+   "Título original": "Makt myrkranna",
+   "Traducción": "El Gabinete Negro",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798143163683"
+  },
+  "libro": [
+   "makt-myrkranna-los-poderes-de-la-oscuridad_libro-3d.webp",
+   800,
+   1120
+  ],
+  "laminas": [
+   [
+    "makt-myrkranna-los-poderes-de-la-oscuridad_pagina-17.webp",
+    900,
+    1350,
+    "Primera página de la novela"
+   ],
+   [
+    "makt-myrkranna-los-poderes-de-la-oscuridad_pagina-171.webp",
+    900,
+    1350,
+    "Comienzo del apéndice"
+   ]
+  ],
+  "dentro": "Así se ven el texto y el apéndice en el libro impreso."
+ },
+ "1303": {
+  "titulo": "813",
+  "autor": "Maurice Leblanc",
+  "subtitulo": "Una aventura de Arsène Lupin",
+  "volumen": "Dossier IV",
+  "sinopsis": "",
+  "fragmento": {
+   "titulo": "I. Una matanza",
+   "texto": "<p>El señor Kesselbach se detuvo en seco en el umbral del salón, cogió del brazo a su secretario y murmuró con voz inquieta:</p><p>—Chapman, <em>alguien</em> ha penetrado aquí de nuevo.</p><p>—Vamos, vamos, señor —protestó el secretario—; usted mismo acaba de abrir la puerta de la antecámara y, mientras nosotros almorzábamos en el restaurante, la llave no ha salido de su bolsillo.</p><p>—Chapman, <em>alguien</em> ha penetrado aquí de nuevo —repitió el señor Kesselbach. Y señaló a un saco de viaje que se encontraba sobre la chimenea.</p><p>—Vea, la prueba está hecha. Ese saco estaba cerrado. Y ahora no lo está.</p><p>Chapman alegó:</p><p>—¿Está usted bien seguro de haberlo cerrado, señor? Además, ese saco no contenía sino objetos sin valor, cosas de tocador…</p><p>—No contiene más que eso porque yo retiré de él mi cartera antes de salir, por precaución…, sin lo cual… No, yo se lo digo, Chapman, <em>alguien</em> ha penetrado aquí mientras nosotros almorzábamos.</p>"
+  },
+  "datos": {
+   "Colección": "Archivo Lupin, Dossier IV",
+   "Páginas": "444",
+   "Título original": "813 (1910)",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798145222968"
+  },
+  "libro": [
+   "813-el-archivo-lupin-no-4_libro-3d.webp",
+   800,
+   1125
+  ],
+  "laminas": [
+   [
+    "813-el-archivo-lupin-no-4_pagina-13.webp",
+    900,
+    1350,
+    "Primera página de la novela"
+   ],
+   [
+    "813-el-archivo-lupin-no-4_pagina-437.webp",
+    900,
+    1350,
+    "Comienzo del apéndice"
+   ]
+  ],
+  "dentro": "Así se ven el texto y el apéndice en el libro impreso."
+ },
+ "1307": {
+  "titulo": "El peligro azul",
+  "autor": "Maurice Renard",
+  "subtitulo": "Primera traducción al español, hasta donde sabemos",
+  "volumen": "volumen XX",
+  "sinopsis": "",
+  "fragmento": {
+   "titulo": "Del capítulo II, «El campo embrujado»",
+   "texto": "<p>En el Ain están ocurriendo hechos lamentables. Unos malhechores, animados de un estúpido afán de saqueo y destrozo, cometen allí a diario sus fechorías y, por desgracia, hasta ahora no se ha podido capturar a ninguno. Fue en Seyssel, en la confluencia del Ródano y el Fier, en los confines de los tres departamentos del Ain, la Alta Saboya y Saboya, donde empezó la cosa.</p>"
+  },
+  "datos": {
+   "Colección": "Límite Abisal, volumen XX",
+   "Páginas": "378",
+   "Título original": "Le Péril bleu (1911)",
+   "Traducción": "El Gabinete Negro",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798145197211"
+  },
+  "libro": [
+   "el-peligro-azul_libro-3d.webp",
+   800,
+   1124
+  ],
+  "laminas": [
+   [
+    "el-peligro-azul_pagina-17.webp",
+    900,
+    1350,
+    "Una página del primer capítulo"
+   ],
+   [
+    "el-peligro-azul_pagina-20.webp",
+    900,
+    1350,
+    "Comienzo del capítulo II"
+   ]
+  ],
+  "dentro": "La novela se cuenta con cartas, recortes y piezas de expediente. La edición añade un prólogo, un apéndice y el croquis de 1911 de las huellas en la nieve, rotulado en español."
+ },
+ "1319": {
+  "titulo": "El que susurra en la oscuridad",
+  "autor": "H. P. Lovecraft",
+  "subtitulo": "",
+  "volumen": "volumen XVII",
+  "sinopsis": "",
+  "fragmento": {
+   "titulo": "Capítulo I",
+   "texto": "<p>Que quede muy claro que, a fin de cuentas, no vi ningún horror con mis propios ojos. Pero decir que fue un choque mental lo que me hizo llegar a ciertas conclusiones —la última gota, que hizo que saliera huyendo de la solitaria granja Akeley, a través de las colinas de Vermont, salvajes y redondeadas, a bordo de un automóvil del que me apropié para la ocasión—, es ignorar lo irrefutable de lo que me sucedió al final. Pese a lo mucho que pude llegar a conocer de las averiguaciones y suposiciones de Henry Akeley, a pesar de todo lo que vi y oí, y de la intensa impresión que causaron en mí todas aquellas cosas, no puedo probar si mis espantosas deducciones fueron acertadas o no. Después de todo, la desaparición de Akeley no demuestra nada. La gente no encontró nada anormal en su casa, a pesar de los impactos de bala que había tanto en el exterior como en el interior.</p>"
+  },
+  "datos": {
+   "Colección": "Límite Abisal, volumen XVII",
+   "Páginas": "129",
+   "Título original": "The Whisperer in Darkness (1931)",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798164629014"
+  },
+  "libro": [
+   "el-que-susurra-en-la-oscuridad_libro-3d.webp",
+   800,
+   1118
+  ],
+  "laminas": [
+   [
+    "el-que-susurra-en-la-oscuridad_pagina-13.webp",
+    900,
+    1350,
+    "Primera página del relato"
+   ],
+   [
+    "el-que-susurra-en-la-oscuridad_pagina-113.webp",
+    900,
+    1350,
+    "Comienzo del apéndice"
+   ]
+  ],
+  "dentro": "Así se ven el texto y el apéndice en el libro impreso."
+ },
+ "1321": {
+  "titulo": "El mar de las tinieblas",
+  "autor": "William Hope Hodgson",
+  "subtitulo": "Relatos de horror marítimo",
+  "volumen": "volumen XVIII",
+  "sinopsis": "",
+  "fragmento": {
+   "titulo": "Una voz en la noche",
+   "texto": "<p>Era una noche oscura, sin estrellas. Nos encontrábamos en plena calma chicha en el Pacífico Norte. Desconozco cuál era exactamente nuestra posición, porque llevábamos una interminable semana sufriendo aquella calma y sin poder ver el sol, siempre oculto tras una tenue bruma que no nos abandonaba, y que parecía flotar a la altura de nuestros palos y descendía de vez en cuando para ocultarnos el mar que nos rodeaba.</p><p>Habíamos fijado el timón, dada la total ausencia de viento, y en ese momento me encontraba solo en cubierta. La tripulación, formada tan sólo por dos hombres y un chico, dormía en la cabina de proa, y Will —mi amigo y dueño de la pequeña embarcación— lo hacía en la litera de babor del camarote de popa.</p><p>De pronto, oí una voz que gritaba desde la oscuridad, a unos metros del barco:</p><p>—¡Eh, los de la goleta!</p>"
+  },
+  "datos": {
+   "Colección": "Límite Abisal, volumen XVIII",
+   "Páginas": "385",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798143160156"
+  },
+  "libro": [
+   "el-mar-de-las-tinieblas-relatos-de-horror_libro-3d.webp",
+   800,
+   1124
+  ],
+  "laminas": [
+   [
+    "el-mar-de-las-tinieblas-relatos-de-horror_pagina-11.webp",
+    900,
+    1350,
+    "Primera página de «Una voz en la noche»"
+   ],
+   [
+    "el-mar-de-las-tinieblas-relatos-de-horror_pagina-373.webp",
+    900,
+    1350,
+    "Comienzo del apéndice"
+   ]
+  ],
+  "dentro": "Así se ven el texto y el apéndice en el libro impreso."
+ },
+ "1327": {
+  "titulo": "La resucitada",
+  "autor": "Emilia Pardo Bazán",
+  "subtitulo": "Y otros relatos de lo sobrenatural",
+  "volumen": "volumen XV",
+  "sinopsis": "",
+  "fragmento": {
+   "titulo": "La cita",
+   "texto": "<p>Alberto Miravalle, excelente muchacho, no tenía más que un defecto: creía que todas las mujeres se morían por él.</p><p>De tal convencimiento, nacido de varias conquistas del género fácil, resultaba para Alberto una sensación constante, deliciosa, de felicidad pueril. Como tenía la ingenuidad de dejar traslucir su engreimiento de hombre irresistible, la leyenda se formaba, y un ambiente de suave ridiculez le envolvía. Él no notaba ni las solapadas burlas de sus amigos en el círculo y en el café, ni las flechas zumbonas que le disparaban algunas muchachas, y otras que ya habían dejado de serlo.</p>"
+  },
+  "datos": {
+   "Colección": "Cámara Sellada, volumen XV",
+   "Páginas": "81",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798166234445"
+  },
+  "libro": [
+   "la-resucitada-y-otros-relatos-de-lo-sobrenatural_libro-3d.webp",
+   800,
+   1117
+  ],
+  "laminas": [
+   [
+    "la-resucitada-y-otros-relatos-de-lo-sobrenatural_pagina-11.webp",
+    900,
+    1350,
+    "Primera página de «La cita»"
+   ],
+   [
+    "la-resucitada-y-otros-relatos-de-lo-sobrenatural_pagina-73.webp",
+    900,
+    1350,
+    "Comienzo del apéndice"
+   ]
+  ],
+  "dentro": "Así se ven el texto y el apéndice en el libro impreso."
+ },
+ "1329": {
+  "titulo": "Belfegor, el fantasma del Louvre",
+  "autor": "Arthur Bernède",
+  "subtitulo": "",
+  "volumen": "volumen XVI",
+  "sinopsis": "",
+  "fragmento": {
+   "titulo": "I. La sala de los dioses bárbaros",
+   "texto": "<p>—¡Hay un fantasma en el Louvre!</p><p>Tal era el extraño rumor que, en la mañana del 17 de mayo de 1925, circulaba en nuestro museo nacional.</p><p>Por todas partes, en los vestíbulos, en los pasillos, en las escaleras, no se veía más que a gente que se preguntaban unos a otros, unos espantados, otros incrédulos, y se apresuraban a comentar la extraña y fantástica noticia.</p><p>En la sala llamada de los «David», delante del célebre cuadro La Consagración de Napoleón, dos vigilantes conversaban animadamente.</p><p>Pronto, las que barrían y quitaban el polvo, que ese día solo cumplían con su trabajo distraídamente, se acercaban a ellos con el fin de escuchar su conversación, que no podía dejar de ser muy interesante.</p><p>—¡Pero yo te digo que es un fantasma! —gritaba uno de los guardianes.</p>"
+  },
+  "datos": {
+   "Colección": "Cámara Sellada, volumen XVI",
+   "Páginas": "348",
+   "Título original": "Belphégor ou Le fantôme du Louvre (1927)",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798167781801"
+  },
+  "libro": [
+   "belfegor-el-fantasma-del-louvre_libro-3d.webp",
+   800,
+   1124
+  ],
+  "laminas": [
+   [
+    "belfegor-el-fantasma-del-louvre_pagina-11.webp",
+    900,
+    1350,
+    "Primera página de la novela"
+   ],
+   [
+    "belfegor-el-fantasma-del-louvre_pagina-338.webp",
+    900,
+    1350,
+    "Comienzo del apéndice"
+   ]
+  ],
+  "dentro": "Así se ven el texto y el apéndice en el libro impreso."
+ },
+ "1342": {
+  "titulo": "Lo que yace eternamente",
+  "autor": "H. P. Lovecraft",
+  "subtitulo": "Los Mitos de Cthulhu en nueve relatos y novelas",
+  "volumen": "Edición especial",
+  "sinopsis": "",
+  "fragmento": {
+   "titulo": "La llamada de Cthulhu",
+   "texto": "<p>No hay en el mundo fortuna mayor, creo, que la incapacidad de la mente humana para relacionar entre sí todo lo que hay en ella. Vivimos en una isla de plácida ignorancia, rodeados por los negros mares de lo infinito, y no es nuestro destino emprender largos viajes. Las ciencias, que siguen sus caminos propios, no han causado mucho daño hasta ahora; pero algún día la unión de esos disociados conocimientos nos abrirá a la realidad, y a la endeble posición que en ella ocupamos, perspectivas tan terribles que enloqueceremos ante la revelación, o huiremos de esa funesta luz, refugiándonos en la seguridad y la paz de una nueva edad de las tinieblas. Algunos teósofos han sospechado la majestuosa grandeza del ciclo cósmico del que nuestro mundo y nuestra raza no son más que fugaces incidentes.</p>"
+  },
+  "datos": {
+   "Colección": "Límite Abisal, edición especial",
+   "Páginas": "532",
+   "Traducción": "El Gabinete Negro",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798147407332"
+  },
+  "libro": [
+   "lo-que-yace-eternamente_libro-3d.webp",
+   800,
+   1127
+  ],
+  "laminas": [
+   [
+    "lo-que-yace-eternamente_pagina-79.webp",
+    900,
+    1350,
+    "Primera página de «La llamada de Cthulhu»"
+   ],
+   [
+    "lo-que-yace-eternamente_pagina-519.webp",
+    900,
+    1350,
+    "Comienzo del apéndice"
+   ]
+  ],
+  "dentro": "Así se ven el texto y el apéndice en el libro impreso."
+ },
+ "1344": {
+  "titulo": "Noche de difuntos",
+  "autor": "Hoffmann, Irving, Bécquer, Le Fanu, Maupassant y otros",
+  "subtitulo": "Antología esencial del relato gótico y de fantasmas",
+  "volumen": "Edición especial",
+  "sinopsis": "",
+  "fragmento": {
+   "titulo": "El hombre de arena, de E. T. A. Hoffmann",
+   "texto": "<p>Sin duda estarán inquietos porque hace tanto tiempo que no les escribo. Mamá estará enfadada y Clara pensará que vivo en tal torbellino de alegría que he olvidado por completo la dulce imagen angelical tan profundamente grabada en mi corazón y en mi alma. Pero no es así; cada día, cada hora, pienso en ustedes y el rostro encantador de Clara vuelve una y otra vez en mis sueños; sus ojos transparentes me miran con dulzura, y su boca me sonríe como antaño, cuando volvía junto a ustedes. ¡Ay de mí! ¿Cómo podría haberles escrito con la violencia que anidaba en mi espíritu y que hasta ahora ha turbado todos mis pensamientos? ¡Algo espantoso se ha introducido en mi vida! Sombríos presentimientos de un destino cruel y amenazador se ciernen sobre mí, como nubes negras, impenetrables a los alegres rayos del sol. Debo decirte lo que me ha sucedido. Debo hacerlo, es preciso, pero solo con pensarlo oigo a mi alrededor risas burlonas.</p>"
+  },
+  "datos": {
+   "Colección": "Cámara Sellada, edición especial",
+   "Páginas": "404",
+   "Traducción": "El Gabinete Negro",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798147405963"
+  },
+  "libro": [
+   "noche-de-difuntos_libro-3d.webp",
+   800,
+   1124
+  ],
+  "laminas": [
+   [
+    "noche-de-difuntos_pagina-10.webp",
+    900,
+    1350,
+    "Primera página de «El hombre de arena»"
+   ],
+   [
+    "noche-de-difuntos_pagina-395.webp",
+    900,
+    1350,
+    "Comienzo del apéndice"
+   ]
+  ],
+  "dentro": "Así se ven el texto y el apéndice en el libro impreso."
+ },
+ "1349": {
+  "titulo": "El libro de los licántropos",
+  "autor": "Petronio, Marie de France, Marryat, Bierce, Saki y otros",
+  "subtitulo": "Historias de hombres lobo, de Petronio a Saki",
+  "volumen": "volumen V",
+  "sinopsis": "",
+  "fragmento": {
+   "titulo": "El soldado lobo, de Petronio",
+   "texto": "<p>Trimalción se volvió hacia Nicerote:</p><p>—Antes eras mejor compañía en la mesa —le dijo—. No sé por qué hoy callas y no dices ni palabra. Si quieres darme un gusto, cuéntanos aquello que te pasó.</p><p>Nicerote, encantado con la amabilidad de su amigo, respondió:</p><p>—Que se me vaya toda la suerte si no me alegra verte de tan buen humor. Vamos a divertirnos, pues, aunque me temo que estos sabios se van a reír de mí. Pero allá ellos: yo contaré mi historia. ¿Qué me importa a mí quién se ría? Más vale que se rían de uno que no que se burlen.</p>"
+  },
+  "datos": {
+   "Colección": "Archivo Arcano, volumen V",
+   "Páginas": "288",
+   "Traducción": "El Gabinete Negro",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798147558003"
+  },
+  "libro": [
+   "el-libro-de-los-licantropos_libro-3d.webp",
+   800,
+   1111
+  ],
+  "laminas": [
+   [
+    "el-libro-de-los-licantropos_lamina-12.webp",
+    901,
+    1102,
+    "«El hombre lobo», xilografía de Lucas Cranach el Viejo, h. 1512"
+   ],
+   [
+    "el-libro-de-los-licantropos_lamina-64.webp",
+    901,
+    1351,
+    "«La loba blanca», ilustración para esta edición"
+   ]
+  ],
+  "dentro": "De la xilografía de Cranach, de hacia 1512, a las ilustraciones hechas para esta edición, las láminas acompañan los relatos y los procesos."
+ },
+ "1402": {
+  "titulo": "El libro de las momias",
+  "autor": "Poe, Alcott, Conan Doyle, Lovecraft y otros",
+  "subtitulo": "Relatos de momias y maldiciones del antiguo Egipto",
+  "volumen": "volumen VI",
+  "sinopsis": "",
+  "fragmento": {
+   "titulo": "La momia, de Jane Webb Loudon",
+   "texto": "<p>Ningún suceso de importancia les ocurrió a nuestros viajeros en el curso de su travesía aérea. Iban demasiado bien provistos de toda clase de cosas necesarias para tener ocasión de detenerse por el camino, y en un tiempo increíblemente breve se hallaban suspendidos sobre Egipto. ¡Pero qué distinto, ay, qué distinto del Egipto del siglo XIX era el fértil país que ahora se extendía como un mapa bajo sus pies! El Progreso había dirigido sus pasos gigantescos hacia sus llanuras, desiertas en otro tiempo; el Comercio había agitado su varita mágica, y pueblos y ciudades, manufacturas y canales se extendían en todas direcciones. El Nilo ya no se desbordaba: mil canales se habían abierto para recibir sus aguas. Las arenas movedizas del Desierto ya no se alzaban en olas inmensas que amenazaban con sepultar al viajero cansado: las habían sustituido carreteras de peaje macadamizadas, por las que las sillas de posta, con ruedas antifricción, rodaban a quince millas por hora.</p>"
+  },
+  "datos": {
+   "Colección": "Archivo Arcano, volumen VI",
+   "Páginas": "290",
+   "Traducción": "El Gabinete Negro",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798150230163"
+  },
+  "libro": [
+   "el-libro-de-las-momias_libro-3d.webp",
+   800,
+   1110
+  ],
+  "laminas": [
+   [
+    "el-libro-de-las-momias_lamina-38.webp",
+    901,
+    1266,
+    "«Conversación con una momia», aguafuerte de Abot, según Wögel, 1884"
+   ],
+   [
+    "el-libro-de-las-momias_lamina-146.webp",
+    901,
+    1264,
+    "«Lote n.º 249», W. T. Smedley para Harper’s, 1892"
+   ]
+  ],
+  "dentro": "Las láminas mezclan grabados de época, como los que acompañaron a Poe y a Conan Doyle en el siglo XIX, con ilustraciones hechas para esta edición."
+ },
+ "1431": {
+  "titulo": "El huésped de Drácula",
+  "autor": "Bram Stoker",
+  "subtitulo": "Y otros relatos sobrenaturales",
+  "volumen": "volumen XVII",
+  "sinopsis": "",
+  "fragmento": {
+   "titulo": "El huésped de Drácula",
+   "texto": "<p>Cuando iniciamos nuestro paseo, el sol brillaba intensamente sobre Múnich y el aire estaba repleto de la alegría propia de comienzos del verano. En el mismo momento en que íbamos a partir, Herr Delbrück (el <em>maître d’hôtel</em> del Quatre Saisons, donde me alojaba) bajó hasta el carruaje sin detenerse a ponerse el sombrero y, tras desearme un placentero paseo, le dijo al cochero, sin apartar la mano de la manija de la puerta del coche:</p><p>—No olvide estar de regreso antes de la puesta del sol. El cielo parece claro, pero se nota un frescor en el viento del norte que me dice que puede haber una tormenta en cualquier momento. Pero estoy seguro de que no se retrasará —sonrió—, pues ya sabe qué noche es.</p><p>Johann le contestó con un enfático:</p><p>—<em>Ja, mein Herr.</em></p><p>Y, llevándose la mano al sombrero, se dio prisa en partir.</p><p>Cuando hubimos salido de la ciudad le dije, tras indicarle que se detuviera:</p><p>—Dígame, Johann, ¿qué noche es hoy?</p><p>Se persignó al tiempo que contestaba lacónicamente:</p><p>—<em>Walpurgis Nacht.</em></p>"
+  },
+  "datos": {
+   "Colección": "Cámara Sellada, volumen XVII",
+   "Páginas": "106",
+   "Título original": "Dracula’s Guest (1914)",
+   "Traducción": "El Gabinete Negro",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798153266534"
+  },
+  "libro": [
+   "el-huesped-de-dracula_libro-3d.webp",
+   800,
+   1118
+  ],
+  "laminas": [
+   [
+    "el-huesped-de-dracula_pagina-7.webp",
+    900,
+    1350,
+    "Primera página de «El huésped de Drácula»"
+   ],
+   [
+    "el-huesped-de-dracula_pagina-101.webp",
+    900,
+    1350,
+    "Comienzo del apéndice"
+   ]
+  ],
+  "dentro": "Así se ven el texto y el apéndice en el libro impreso."
+ },
+ "1435": {
+  "titulo": "La guerra de los mundos",
+  "autor": "H. G. Wells",
+  "subtitulo": "Con las ilustraciones originales de Warwick Goble",
+  "volumen": "volumen VII",
+  "sinopsis": "",
+  "fragmento": {
+   "titulo": "I. La víspera de la guerra",
+   "texto": "<p>Nadie habría creído, en los últimos años del siglo XIX, que este mundo estaba siendo observado atenta y minuciosamente por inteligencias superiores a la del hombre y, sin embargo, tan mortales como la suya; que, mientras los hombres se afanaban en sus diversos quehaceres, eran escrutados y estudiados quizá casi con la misma minuciosidad con que un hombre provisto de un microscopio podría escrutar las criaturas efímeras que pululan y se multiplican en una gota de agua. Con infinita complacencia iban los hombres de acá para allá por este globo, atentos a sus pequeños asuntos, serenos en la certeza de su imperio sobre la materia. Es posible que los infusorios hagan lo mismo bajo el microscopio. Nadie pensaba en los mundos más antiguos del espacio como fuente de peligro para la humanidad, o, si pensaba en ellos, era solo para descartar como imposible o improbable la idea de que hubiera vida en ellos. Es curioso recordar algunos de los hábitos mentales de aquellos días ya idos.</p>"
+  },
+  "datos": {
+   "Colección": "Archivo Arcano, volumen VII",
+   "Páginas": "232",
+   "Título original": "The War of the Worlds (1898)",
+   "Traducción": "El Gabinete Negro",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798152804218"
+  },
+  "libro": [
+   "la-guerra-de-los-mundos_libro-3d.webp",
+   800,
+   1110
+  ],
+  "laminas": [
+   [
+    "la-guerra-de-los-mundos_lamina-40.webp",
+    901,
+    1302,
+    "«Un policía a caballo atravesó al galope la confusión», Warwick Goble, 1897"
+   ],
+   [
+    "la-guerra-de-los-mundos_lamina-154.webp",
+    901,
+    1294,
+    "«El verdadero marciano», Warwick Goble, 1897"
+   ]
+  ],
+  "dentro": "Warwick Goble dibujó a los marcianos para la primera publicación de la novela, en Pearson’s Magazine, en 1897. Esta edición recupera dieciséis de aquellas ilustraciones."
+ },
+ "1503": {
+  "titulo": "El fantasma de la Ópera",
+  "autor": "Gaston Leroux",
+  "subtitulo": "Con las ilustraciones originales de André Castaigne",
+  "volumen": "volumen VIII",
+  "sinopsis": "En los sótanos de la Ópera de París vive alguien que reserva siempre el mismo palco, cobra un sueldo y no perdona una negativa. Los tramoyistas lo llaman el fantasma. Christine Daaé, que ha aprendido a cantar con él sin verlo, lo llama el Ángel de la Música.",
+  "fragmento": {
+   "titulo": "I. ¿Es el fantasma?",
+   "texto": "<p>Aquella noche, que era la de la última función de gala que ofrecían con motivo de su marcha los señores Debienne y Poligny, directores dimisionarios de la Ópera, el camerino de la Sorelli, una de las primeras figuras del baile, se vio invadido de pronto por media docena de aquellas señoritas del cuerpo de baile que subían del escenario después de haber «bailado» <em>Polieucto</em>. Se precipitaron en él en gran confusión, unas soltando risas excesivas y poco naturales, y otras, gritos de terror.</p><p>La Sorelli, que deseaba estar sola un instante para «repasar» el discurso de homenaje que debía pronunciar poco después en el salón de descanso ante los señores Debienne y Poligny, había visto con malhumor cómo toda aquella turba atolondrada se le echaba encima. Se volvió hacia sus compañeras y se inquietó ante tan tumultuosa agitación. Fue la pequeña Jammes —la nariz tan querida por Grévin, ojos de nomeolvides, mejillas de rosa, garganta de lirio— quien dio la razón en tres palabras, con voz temblorosa que ahogaba la angustia:</p><p>—¡Es el fantasma!</p>"
+  },
+  "datos": {
+   "Colección": "Archivo Arcano, volumen VIII",
+   "Páginas": "348",
+   "Título original": "Le Fantôme de l’Opéra (1910)",
+   "Traducción": "El Gabinete Negro",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798155640530"
+  },
+  "libro": [
+   "el-fantasma-de-la-opera_libro-3d.webp",
+   1018,
+   1369
+  ],
+  "laminas": [
+   [
+    "el-fantasma-de-la-opera_lamina-muerte-roja.jpg",
+    900,
+    1383,
+    "La Muerte Roja baja la escalinata, André Castaigne, 1911"
+   ],
+   [
+    "el-fantasma-de-la-opera_lamina-lira-de-apolo.jpg",
+    900,
+    1240,
+    "Christine y Raoul bajo la lira de Apolo, André Castaigne, 1911"
+   ]
+  ],
+  "dentro": "André Castaigne puso imagen a la novela para su edición estadounidense de 1911. Esta edición recupera sus cinco láminas, en blanco y negro y a página completa.",
+  "obra": "<p>Leroux era periodista, y se nota. Publicó la novela por entregas en el diario <em>Le Gaulois</em>, entre septiembre de 1909 y enero de 1910, y la armó como un caso: con testigos, papeles y un narrador convencido de que el fantasma existió.</p><p>Parte de su escenario es real. Bajo el edificio hay de verdad una gran cisterna, que en el libro se convierte en el lago de Erik.</p>",
+  "obra_titulo": "Una investigación, no un cuento"
+ },
+ "1505": {
+  "titulo": "Bajo la luz roja",
+  "autor": "Maurice Level",
+  "subtitulo": "Cuentos crueles",
+  "volumen": "volumen XVIII",
+  "sinopsis": "",
+  "fragmento": {
+   "titulo": "Bajo la luz roja",
+   "texto": "<p>Sentado en un amplio sillón junto a la chimenea, con los codos en las rodillas y las manos tendidas hacia el fuego, hablaba con voz lenta, deteniéndose de pronto para murmurar: «Sí… sí…», como si necesitara reconocer sus recuerdos y dar la razón a su memoria fatigada; luego retomaba la frase interrumpida.</p><p>Sobre la mesa se amontonaban papeles, trapos, libros. La lámpara alumbraba mal; yo no veía de él más que la cara, algo grisácea, y las manos, que bajo la llama del hogar formaban dos largas manchas.</p>"
+  },
+  "datos": {
+   "Colección": "Cámara Sellada, volumen XVIII",
+   "Páginas": "172",
+   "Título original": "Les Portes de l’Enfer (1910)",
+   "Traducción": "El Gabinete Negro",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798155205616"
+  },
+  "libro": [
+   "bajo-la-luz-roja_libro-3d.webp",
+   800,
+   1119
+  ],
+  "laminas": [
+   [
+    "bajo-la-luz-roja_pagina-9.webp",
+    900,
+    1350,
+    "Primera página de «Bajo la luz roja»"
+   ],
+   [
+    "bajo-la-luz-roja_pagina-165.webp",
+    900,
+    1350,
+    "Comienzo del apéndice"
+   ]
+  ],
+  "dentro": "Así se ven el texto y el apéndice en el libro impreso."
+ }
+}

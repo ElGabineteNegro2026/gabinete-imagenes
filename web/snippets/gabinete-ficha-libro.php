@@ -48,10 +48,16 @@ function gabinete_ficha_texto( $html ) {
 	return trim( preg_replace( '/[\s\x{00a0}]+/u', ' ', html_entity_decode( wp_strip_all_tags( $html ), ENT_QUOTES, 'UTF-8' ) ) );
 }
 
+/** Los botones de la tienda se guardan como [su_button url="…"]eBook | 4,99€[/su_button]: aquí pasan a enlaces normales. */
+function gabinete_ficha_html( $html ) {
+	$html = preg_replace( '~\[su_button\b[^\]]*?\burl=["\']([^"\']+)["\'][^\]]*\](.*?)\[/su_button\]~is', '<a href="$1">$2</a>', $html );
+	return strip_shortcodes( $html );
+}
+
 /** Los demás formatos, leídos de los enlaces «eBook | 4,99€» que ya lleva la ficha en WooCommerce. */
 function gabinete_ficha_formatos( $producto ) {
 	$formatos = array();
-	preg_match_all( '~<a\b[^>]*\bhref=["\']([^"\']+)["\'][^>]*>(.*?)</a>~is', $producto->get_short_description() . $producto->get_description(), $enlaces, PREG_SET_ORDER );
+	preg_match_all( '~<a\b[^>]*\bhref=["\']([^"\']+)["\'][^>]*>(.*?)</a>~is', gabinete_ficha_html( $producto->get_short_description() . $producto->get_description() ), $enlaces, PREG_SET_ORDER );
 	foreach ( $enlaces as $e ) {
 		if ( ! preg_match( '~^(.+?)\s*\|\s*([\d.,]+)\s*€~u', gabinete_ficha_texto( $e[2] ), $m ) ) {
 			continue;
@@ -70,6 +76,7 @@ function gabinete_ficha_formatos( $producto ) {
 
 /** Descripción de WooCommerce en párrafos limpios: sin estilos, sin enlaces de compra y sin el bloque «Ficha:». */
 function gabinete_ficha_parrafos( $html ) {
+	$html = gabinete_ficha_html( $html );
 	$html = preg_replace( '~<a\b[^>]*>[^<]*(?:<(?!/a)[^<]*)*\|[^<]*€.*?</a>~isu', '', $html );
 	$html = preg_replace( '~<(/?)(?:h[1-6])\b[^>]*>~i', '<$1h3>', wpautop( $html ) );
 	$html = strip_tags( $html, '<p><h3><ul><ol><li><strong><em><b><i><br>' );

@@ -15,3 +15,7 @@ Fragmento `web/snippets/gabinete-ficha-libro.php`, limitado al producto 1503 (El
 Formato estándar de la tienda por decisión del responsable, con las tres mejoras (formatos con precio, fragmento, páginas interiores).
 Versión 2 del fragmento activa en Code Snippets (n.º 10, «Ficha de libro (todo el catálogo)»). 52 fichas comprobadas en vivo a 1366 y 390 px.
 Cómo añadir un libro: `web/fichas/LEEME.md`.
+
+28-12-2026: corregido un fallo de la versión 2. WooCommerce guarda los botones como `[su_button]` y la API pública los devuelve ya convertidos
+en enlaces, así que en la copia de prueba salían y en la web no: 40 fichas estuvieron sin enlaces de ebook y audiolibro del 27 al 28-12.
+Al probar en local, guardar los textos con los `[su_button]` sin convertir.

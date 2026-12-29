@@ -83,6 +83,6 @@ Hecho en cada ficha: producto externo, botón «Tapa blanda | precio», descripc
 ## 29-12-2026: alta de El tapón de cristal (ASIN enviados por el responsable)
 | ID | Producto | Colección | Precio | Estado | Falta |
 |---|---|---|---|---|---|
-| 1678 | El tapón de cristal (El Archivo Lupin nº 5) | Archivo Lupin, Dossier V | 14,95 € | **borrador** (tapa blanda B0HY44WH9L; botones eBook 3,99 € B0HY4FPF5M y Audio Libro 4,99 € B0HY3WSCZ3; precios comprobados en KDP el 29-12: 3,99 € y 4,99 $) | visto bueno para publicar |
+| 1678 | El tapón de cristal (El Archivo Lupin nº 5) | Archivo Lupin, Dossier V | 14,95 € | **publicada el 29-12** (tapa blanda B0HY44WH9L; botones eBook 3,99 € B0HY4FPF5M y Audio Libro 4,99 € B0HY3WSCZ3; precios comprobados en KDP el 29-12: 3,99 € y 4,99 $) | — |
 
 - Al publicar: poner en `GABINETE_FICHA_VERSION` el SHA con este catálogo, vaciar cachés y añadir el libro a la página de Archivo Lupin.

@@ -5,6 +5,6 @@ Palabra clave: orden de lectura Arsène Lupin
 Extracto: Leblanc escribió sobre Lupin durante más de treinta años y saltó adelante y atrás en su biografía. Esta es la lista completa, en orden, y una ruta corta para empezar.
 Categoría: 40 · Etiquetas: 43, 44, 46, 47, 48, 49 · Autor: 1
 Imagen: web/blog/img/lupin_destacada.jpg · Texto alternativo: Portadas de los cuatro primeros libros de El Archivo Lupin, en orden de lectura
-Fecha propuesta: viernes 8-1-2027, 10:00 (Madrid)
+Fecha: viernes 8-1-2027, 10:00 (Madrid)
 Al publicar: enlazarla desde la entrada 1012 y añadirla a MAPA de blog_cierre.py (Dossier I).
-Estado: BORRADOR, pendiente del visto bueno de Benjamín.
+Estado: aprobada por Benjamín el 29-12-2026; programada para el 8-1-2027, 10:00 (Madrid).

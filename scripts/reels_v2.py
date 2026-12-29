@@ -589,7 +589,48 @@ def reel_puertas():
     return [(3.4, e1)] + [(2.9, pieza(*p)) for p in piezas] + [(5.4, e6)], [(5, 1.6)]
 
 
+# ------------------------------------------------------------ reel: El tapón de cristal · serie «Tres ingredientes» (7-1-2027)
+def reel_tapon():
+    tapa = N / "el-tapon-de-cristal_portada.jpg"
+    mano = preparar_arte(tapa, 1300, 2300, caja=(690, 715, 1338, 1860), oscuridad=0.08, color=True)
+    calle = preparar_arte(tapa, 1300, 2300, caja=(952, 715, 1600, 1860), oscuridad=0.3, color=True)
+    fondo = preparar_arte(tapa, 1300, 2300, caja=(30, 715, 678, 1860), oscuridad=0.62, desenfoque=12, color=True)
+    R = fuente("rotulo", 34); T = fuente("titulo", 100); T2 = fuente("titulo", 80); C = fuente("cursiva", 58)
+    cab = capa_lineas([("Tres ingredientes", R, DORADO_CLARO, 0)], 230)
+    l1 = capa_lineas([("Un tapón de cristal.", T2, "oro", 108), ("No vale nada.", C, CREMA, 84),
+                      ("Ya ha costado una vida.", C, CREMA, 0)], 1330)
+    l2 = capa_lineas([("I. Un tapón", T2, "oro", 90), ("que desaparece de noche.", C, CREMA, 140),
+                      ("II. Una lista", T2, "oro", 90), ("con veintisiete nombres.", C, CREMA, 140),
+                      ("III. Una cabeza", T2, "oro", 90), ("camino de la guillotina.", C, CREMA, 0)], 640)
+    l3 = capa_lineas([("Por primera vez,", T2, "oro", 110), ("Arsène Lupin", T, "oro", 124),
+                      ("va un paso por detrás.", C, CREMA, 0)], 820)
+
+    def e1(tl, seg):  # gancho: la mano con el tapón, la frase ya en pantalla
+        img = base_rgba(acabar(encuadre(mano, tl / 4.6, 1.0, 1.14, (0.5, 0.45), (0.5, 0.3)), seg, int(seg * FPS)))
+        marco_v(img)
+        img.alpha_composite(cab[0])
+        revelar(img, l1, tl + 0.6, retardo=0.45)
+        return img
+
+    def e2(tl, seg):
+        img = base_rgba(acabar(encuadre(calle, tl / 5.6, 1.05, 1.16, (0.6, 0.4), (0.4, 0.55)) * 0.6, seg, int(seg * FPS)))
+        marco_v(img)
+        revelar(img, l2, tl - 0.2, retardo=0.5)
+        return img
+
+    def e3(tl, seg):
+        img = base_rgba(acabar(encuadre(fondo, tl / 3.4, 1.0, 1.06), seg, int(seg * FPS)))
+        marco_v(img)
+        revelar(img, l3, tl - 0.1, retardo=0.38)
+        return img
+
+    e4 = cierre_gabinete(fondo, tapa, None, "El tapón de cristal", "Archivo Lupin  ·  Dossier V",
+                         "En la tienda, enlace en la bio.")
+    return [(4.6, e1), (5.6, e2), (3.4, e3), (6.4, e4)], [(3, 2.3)]
+
+
 REELS = {
+    "tapon": (reel_tapon, "publicaciones/2027-01-04_semana/2027-01-07_reel_tapon_CONSULTA.mp4", 17.2),
     "amarillo": (reel_amarillo, "publicaciones/2026-12-28_semana/2026-12-28_reel_rey_amarillo.mp4", 16.8),
     "puertas": (reel_puertas, "publicaciones/2026-12-28_semana/2026-12-30_reel_cual_abririas.mp4", 16.0),
     "licantropos": (reel_licantropos, "publicaciones/2026-12-07_semana/2026-12-11_reel_licantropos.mp4", 15.0),

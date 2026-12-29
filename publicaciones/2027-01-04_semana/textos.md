@@ -7,7 +7,7 @@ Ficha 1678: https://elgabinetenegro.com/tienda/el-tapon-de-cristal/ · tapa blan
 Datos: folletín en *Le Journal*, del 25-9 al 9-11-1912 (Wikipedia en francés); el resto, de la ficha. No revelar dónde está la lista.
 
 ### Jueves 7, 19:00 · Reel «Tres ingredientes» · Buffer 6b33996520d34eac647f7155
-Vídeo: `2027-01-07_reel_tapon_CONSULTA.mp4`
+Vídeo: `2027-01-07_reel_tapon_v2.mp4` (29-12: el cierre invita a leer el principio en la web; sustituye a `2027-01-07_reel_tapon_CONSULTA.mp4`)
 
 Texto:
 Un tapón de cristal. No vale nada. Ya ha costado una vida.
@@ -16,7 +16,7 @@ Un robo en la villa del diputado Daubrecq sale mal: un criado muerto, dos hombre
 
 Maurice Leblanc la publicó por entregas en Le Journal, en otoño de 1912. Es la aventura en la que el caballero ladrón va siempre un paso por detrás.
 
-El tapón de cristal, quinto dossier de El Archivo Lupin. Traducción nueva e íntegra del francés. En la tienda, enlace en la bio.
+El tapón de cristal, quinto dossier de El Archivo Lupin. Traducción nueva e íntegra del francés. Puedes leer el principio en elgabinetenegro.com, enlace en la bio.
 
 ¿Lupin o Holmes? Y mándaselo a quien siempre elige al ladrón.
 

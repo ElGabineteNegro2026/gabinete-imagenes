@@ -625,12 +625,12 @@ def reel_tapon():
         return img
 
     e4 = cierre_gabinete(fondo, tapa, None, "El tapón de cristal", "Archivo Lupin  ·  Dossier V",
-                         "En la tienda, enlace en la bio.")
+                         "Lee el principio en elgabinetenegro.com")
     return [(4.6, e1), (5.6, e2), (3.4, e3), (6.4, e4)], [(3, 2.3)]
 
 
 REELS = {
-    "tapon": (reel_tapon, "publicaciones/2027-01-04_semana/2027-01-07_reel_tapon_CONSULTA.mp4", 17.2),
+    "tapon": (reel_tapon, "publicaciones/2027-01-04_semana/2027-01-07_reel_tapon_v2.mp4", 17.2),
     "amarillo": (reel_amarillo, "publicaciones/2026-12-28_semana/2026-12-28_reel_rey_amarillo.mp4", 16.8),
     "puertas": (reel_puertas, "publicaciones/2026-12-28_semana/2026-12-30_reel_cual_abririas.mp4", 16.0),
     "licantropos": (reel_licantropos, "publicaciones/2026-12-07_semana/2026-12-11_reel_licantropos.mp4", 15.0),

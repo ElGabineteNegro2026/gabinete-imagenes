@@ -21,7 +21,7 @@ if ( ! defined( 'GABINETE_VELOCIDAD_LETRAS' ) ) {
 }
 
 if ( ! defined( 'GABINETE_VELOCIDAD_PRUEBA' ) ) {
-	define( 'GABINETE_VELOCIDAD_PRUEBA', true ); // En prueba solo actúa en las direcciones con ?velocidad=1; con false, en toda la web.
+	define( 'GABINETE_VELOCIDAD_PRUEBA', false ); // En prueba solo actúa en las direcciones con ?velocidad=1; con false, en toda la web.
 }
 
 /** Carpeta propia dentro de uploads: ruta y dirección. */

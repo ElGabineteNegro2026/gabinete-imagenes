@@ -168,4 +168,4 @@ Más interacciones: 7-12 (12), 15-12 (9), 28-12 (7), 22-12 (6) y carrusel «Lect
 | Medir toques en el enlace | medido: 1 de 100 visitas | no convierte |
 
 Lectura: los reels ya son más de la mitad de lo visto y traen gente nueva. «Enlace en la bio» no lleva a la tienda.
-Propuesta para enero: 2 reels fijos por semana (lanzamientos, en reel), llamada «búscalo en Amazon por su título» a prueba, y metas de 200 cuentas por semana, 20 seguidores nuevos y 2 comentarios por semana.
+Propuesta para enero: 2 reels fijos por semana (lanzamientos, en reel), llevar siempre a la web y no a Amazon (decisión del responsable, 29-12), y metas de 200 cuentas por semana, 20 seguidores nuevos y 2 comentarios por semana.

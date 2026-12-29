@@ -57,6 +57,7 @@ Elige: ¿el hielo de la Antártida o el fondo del mar?
 Alt: Lovecraft, escrita en 1931. Título: La rechazaron por demasiado larga. El libro En las montañas de la locura, de H. P. Lovecraft, visto en tres dimensiones; en la portada, una expedición avanza por el hielo hacia una montaña coronada de torres. Debajo: Tardó casi cinco años en publicarse. Hoy es un clásico del horror cósmico.
 
 ## Domingo 3 · Historia con enlace: El libro de las momias · HABITUAL · PROGRAMADA el 24-12 (Buffer 6b2d5e1f61e424a9f8abb18a)
+Vídeo (29-12, pedido por el responsable): `2027-01-03_reel_fantasma_opera_v2.mp4`, que abre con el libro en la mano (vídeo generado con IA, `recursos/en-mano/`; etiqueta de IA desactivada por decisión del responsable) y la primera frase de la novela. Sustituye a `2027-01-03_reel_fantasma_opera.mp4` y a la imagen.
 Imagen: `2027-01-03_historia_momias.jpg` · Enlace: https://elgabinetenegro.com/tienda/el-libro-de-las-momias/
 
 ## Domingo 3 · El fantasma de la Ópera, ya disponible · APROBADA y PROGRAMADA el 25-12 (Buffer 6b2edf8db240e18b87aaf666); ficha 1503

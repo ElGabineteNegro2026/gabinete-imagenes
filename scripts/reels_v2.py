@@ -357,6 +357,19 @@ def cierre_gabinete(fondo, frente, lomo, titulo, linea1, linea2, alto_libro=950,
     return e
 
 
+def clip_en_mano(ruta, baja=150):
+    """Vídeo del libro en la mano (recursos/en-mano/), un fotograma del clip por fotograma del reel.
+    Se baja `baja` px, prolongando la cortina del fondo, para que el gancho quepa encima del libro."""
+    crudo = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(ruta), "-vf", f"scale={VW}:{VH}", "-f", "rawvideo",
+                            "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE, check=True).stdout
+    clip = np.frombuffer(crudo, np.uint8).reshape(-1, VH, VW, 3)
+
+    def cuadro(tl):
+        f = clip[min(int(round(tl * FPS)), len(clip) - 1)]
+        return np.concatenate([np.repeat(f[:1], baja, axis=0), f[:VH - baja]]).astype(np.float32)
+    return cuadro
+
+
 # ------------------------------------------------------------ reel: Lo que yace eternamente · formato «La primera línea»
 def reel_lovecraft():
     R3 = RECURSOS / "3d"
@@ -691,8 +704,18 @@ def reel_fantasma():
     l3 = capa_lineas([("Gaston Leroux", T2, "oro", 104), ("la convirtió en el lago", C, CREMA, 76),
                       ("del fantasma.", C, CREMA, 0)], 1290)
 
-    def e1(tl, seg):  # gancho: la barca y el farol rojo
-        img = base_rgba(acabar(encuadre(barca, tl / 4.4, 1.0, 1.14, (0.5, 0.45), (0.5, 0.42)), seg, int(seg * FPS)))
+    mano = clip_en_mano(RECURSOS / "en-mano" / "el-fantasma-de-la-opera.mp4")
+    l0 = capa_lineas([("«El fantasma de la Ópera", fuente("titulo", 70), "oro", 90), ("existió.»", fuente("titulo", 70), "oro", 0)], 235)
+
+    def e0(tl, seg):  # gancho: el libro en la mano y la primera frase de la novela
+        img = base_rgba(mano(tl) + GRANOS[int(seg * FPS) % len(GRANOS)] * 0.5)
+        marco_v(img)
+        revelar(img, l0[:1], tl + 0.8)
+        revelar(img, l0[1:], tl - 0.5)
+        return img
+
+    def e1(tl, seg):  # la barca y el farol rojo
+        img = base_rgba(acabar(encuadre(barca, tl / 3.8, 1.0, 1.14, (0.5, 0.45), (0.5, 0.42)), seg, int(seg * FPS)))
         marco_v(img)
         img.alpha_composite(cab[0])
         revelar(img, l1, tl + 0.8, retardo=0.35)
@@ -713,12 +736,12 @@ def reel_fantasma():
     e4 = cierre_gabinete(fondo, R3 / "el-fantasma-de-la-opera_frente_hd.jpg", R3 / "el-fantasma-de-la-opera_lomo.jpg",
                          "El fantasma de la Ópera", "Archivo Arcano VIII  ·  Tapa dura ilustrada",
                          "Lee el principio en elgabinetenegro.com")
-    return [(4.4, e1), (5.0, e2), (4.0, e3), (6.4, e4)], [(3, 2.3)]
+    return [(4.0, e0), (3.8, e1), (4.6, e2), (3.8, e3), (6.4, e4)], [(4, 2.3)]
 
 
 REELS = {
     "guerra": (reel_guerra, "publicaciones/2026-12-28_semana/2027-01-01_reel_guerra_mundos.mp4", 17.6),
-    "fantasma": (reel_fantasma, "publicaciones/2026-12-28_semana/2027-01-03_reel_fantasma_opera.mp4", 17.2),
+    "fantasma": (reel_fantasma, "publicaciones/2026-12-28_semana/2027-01-03_reel_fantasma_opera_v2.mp4", 19.6),
     "tapon": (reel_tapon, "publicaciones/2027-01-04_semana/2027-01-07_reel_tapon_v3.mp4", 17.2),
     "amarillo": (reel_amarillo, "publicaciones/2026-12-28_semana/2026-12-28_reel_rey_amarillo.mp4", 16.8),
     "puertas": (reel_puertas, "publicaciones/2026-12-28_semana/2026-12-30_reel_cual_abririas_v2.mp4", 16.0),

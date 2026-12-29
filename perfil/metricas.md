@@ -142,3 +142,30 @@ Agregado del canal (17-24 dic): 7 publicaciones, **149 cuentas alcanzadas** (met
 
 Lectura: los dos reels suman 108 de las 149 cuentas (72 %). Los lanzamientos en imagen fija alcanzan a 5-8 cuentas.
 Cambios: (1) los lanzamientos, en reel siempre que se pueda; (2) la petición de reseñas sale del muro y pasa a historias; (3) cierres de elección cerrada (I-IV, sí o no) para probar si llega el primer comentario.
+
+
+## Panel profesional de Instagram (capturas del responsable, 29-12-2026; la captura no indica el periodo, se supone el mismo de siempre: últimos 30 días)
+| Dato | 8-12 | 10-12 | **29-12** | Cambio desde el 10-12 |
+|---|---|---|---|---|
+| Seguidores totales | 40 | 46 | **63** | +17 |
+| Visualizaciones | 567 | 688 | **1014** (46,6 % seguidores, 53,4 % no seguidores) | +326 |
+| Espectadores (cuentas) | 112 | 183 | **342** | +159 |
+| Por tipo | public. 71,2 %, reels 21,6 %, historias 7,3 % | public. 60,8 %, reels 33,3 %, historias 5,9 % | **reels 51,2 %**, public. 44,6 %, historias 4,2 % | |
+| Interacciones | 52, de 14 cuentas | 62, de 18 cuentas | **100, de 36 cuentas** (60 % seguidores); reels 50 %, public. 48 %, historias 2 % | +38 |
+| Visitas al perfil | 75 | 88 | **100** | +12 |
+| Toques en el enlace externo | 4 | 4 | **1** | -3 |
+
+Más vistas (las cinco son reels): «Un regalo que se guarda» (7-12, 103), Lo que yace eternamente (15-12, 99), Makt myrkranna (22-12, 95), El Rey de Amarillo (28-12, 78 en menos de un día) y «Cuatro piezas para quien lee de noche» (1-12, 58).
+Más interacciones: 7-12 (12), 15-12 (9), 28-12 (7), 22-12 (6) y carrusel «Lectores de lo oscuro» (18-12, 5).
+
+## Balance de diciembre (Buffer, del 1 al 29-12): 29 publicaciones, 626 de alcance sumado, 908 vistas, 74 reacciones, 2 comentarios, 12 guardados, 1 envío
+| Meta del 31-12 | Resultado | |
+|---|---|---|
+| 150 cuentas por semana | 148, 137 y 149 en las semanas medidas | casi |
+| 10 seguidores nuevos al mes | +23 desde el 8-12 | cumplida |
+| 3 guardados por semana | 12 en el mes | cumplida |
+| 5 comentarios por semana | 2 en todo el mes (uno, en «Para leer en una sola noche», 27-12) | no |
+| Medir toques en el enlace | medido: 1 de 100 visitas | no convierte |
+
+Lectura: los reels ya son más de la mitad de lo visto y traen gente nueva. «Enlace en la bio» no lleva a la tienda.
+Propuesta para enero: 2 reels fijos por semana (lanzamientos, en reel), llamada «búscalo en Amazon por su título» a prueba, y metas de 200 cuentas por semana, 20 seguidores nuevos y 2 comentarios por semana.

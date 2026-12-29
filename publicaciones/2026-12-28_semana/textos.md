@@ -114,3 +114,11 @@ Si hubieras encendido la radio a mitad del programa, ¿te lo habrías creído? �
 #laguerradelosmundos #orsonwelles #hgwells #archivosprohibidos #podcastdeterror
 
 Alt: Archivos Prohibidos, episodio VII. Título: ¿De verdad huyó un país entero? Lámina de Warwick Goble en sepia: un trípode marciano avanza sobre unas patas de celosía y atrapa a personas con sus tentáculos. Debajo: Wells, sus marcianos y la noche de Orson Welles, 30 de octubre de 1938. El episodio ya está en iVoox.
+
+---
+# Cambios del 29-12 (aprobados por el responsable): portadas sin cortar y dos lanzamientos en reel
+La cuadrícula del perfil recorta los reels a 3:4 (se ve de y=240 a y=1680) y cortaba el título. Corregido en `cierre_gabinete` y `reel_puertas`.
+- Miércoles 30-12: el reel pasa a `2026-12-30_reel_cual_abririas_v2.mp4` (mismo texto).
+- Viernes 1-1: La guerra de los mundos pasa de imagen a reel, `2027-01-01_reel_guerra_mundos.mp4` («La primera línea», mismo texto).
+- Domingo 3-1: El fantasma de la Ópera pasa de imagen a reel, `2027-01-03_reel_fantasma_opera.mp4` («Expediente real», mismo texto).
+- Jueves 7-1: El tapón de cristal pasa a `2027-01-04_semana/2027-01-07_reel_tapon_v3.mp4` (mismo texto).

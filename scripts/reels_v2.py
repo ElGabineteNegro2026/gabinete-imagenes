@@ -329,12 +329,14 @@ def estampar(img, sello, cx, cy, tl):
     img.alpha_composite(s, (int(cx - s.width / 2), int(cy - s.height / 2)))
 
 
-def cierre_gabinete(fondo, frente, lomo, titulo, linea1, linea2, alto_libro=1000, y_libro=900, dur=6.0, t_sello=2.3):
+def cierre_gabinete(fondo, frente, lomo, titulo, linea1, linea2, alto_libro=950, y_libro=915, dur=6.0, t_sello=2.3):
     """Cierre común de todos los reels: el libro en 3D gira hasta quedar de frente (enseña el lomo de paso),
-    cae el sello de lacre y aparecen título, colección y llamada. Devuelve la función de escena."""
+    cae el sello de lacre y aparecen título, colección y llamada. Devuelve la función de escena.
+    La cuadrícula del perfil recorta la portada del reel a 3:4 y solo enseña de y=240 a y=1680: título, libro y
+    llamada van enteros dentro de esa franja, y el logotipo, fuera (29-12-2026)."""
     sello = sello_lacre(190)
-    l_t = capa_lineas([(titulo, fuente("titulo", 84 if len(titulo) < 24 else 70), "oro", 0)], 250)
-    l_b = capa_lineas([(linea1, fuente("rotulo", 34), DORADO_CLARO, 70), (linea2, fuente("cursiva", 56), CREMA, 0)], 1560)
+    l_t = capa_lineas([(titulo, fuente("titulo", 84 if len(titulo) < 24 else 70), "oro", 0)], 335)
+    l_b = capa_lineas([(linea1, fuente("rotulo", 34), DORADO_CLARO, 70), (linea2, fuente("cursiva", 56), CREMA, 0)], 1530)
 
     def e(tl, seg):
         img = base_rgba(acabar(encuadre(fondo, tl / dur, 1.0, 1.08), seg, int(seg * FPS)))
@@ -350,7 +352,7 @@ def cierre_gabinete(fondo, frente, lomo, titulo, linea1, linea2, alto_libro=1000
         revelar(img, l_t, tl - 0.6)
         estampar(img, sello, VW / 2 + alto_libro * 0.30, y_libro + alto_libro * 0.42, tl - t_sello)
         revelar(img, l_b, tl - 1.3, retardo=0.3)
-        logo_v(img, alfa=suave((tl - 2.8) / 0.5))
+        logo_v(img, y=1765, ancho=240, alfa=suave((tl - 2.8) / 0.5))
         return img
     return e
 
@@ -564,9 +566,9 @@ def reel_puertas():
             return img
         return e
 
-    l_t = capa_lineas([("¿Cuál abrirías?", T, "oro", 0)], 250)
-    l_b = capa_lineas([("Archivo Arcano  ·  Tapa dura", R, DORADO_CLARO, 74), ("Responde con un número: I, II, III o IV.", fuente("cursiva", 54), CREMA, 0)], 1550)
-    pos = [(300, 620), (780, 620), (300, 1150), (780, 1150)]
+    l_t = capa_lineas([("¿Cuál abrirías?", T, "oro", 0)], 335)
+    l_b = capa_lineas([("Archivo Arcano  ·  Tapa dura", R, DORADO_CLARO, 74), ("Responde con un número: I, II, III o IV.", fuente("cursiva", 54), CREMA, 0)], 1530)
+    pos = [(300, 655), (780, 655), (300, 1175), (780, 1175)]
 
     def e6(tl, seg):  # cierre: las cuatro piezas juntas y el sello
         img = base_rgba(acabar(encuadre(piezas[0][5], tl / 5.4, 1.0, 1.06), seg, int(seg * FPS)))
@@ -575,13 +577,13 @@ def reel_puertas():
             a = suave((tl + 0.25 - 0.12 * k) / 0.4)
             if a <= 0:
                 continue
-            lib = libro_3d(fr, lo, -24 + 3 * math.sin(tl * 1.2 + k), alto=470, grosor_rel=None if lo else 0.12)
+            lib = libro_3d(fr, lo, -24 + 3 * math.sin(tl * 1.2 + k), alto=455, grosor_rel=None if lo else 0.12)
             if a < 1:
                 lib.putalpha(lib.getchannel("A").point(lambda v: int(v * a)))
             img.alpha_composite(lib, (int(x - lib.width / 2), int(y - lib.height / 2)))
         marco_v(img)
         revelar(img, l_t, tl + 0.2)
-        estampar(img, sello, VW / 2, 885, tl - 1.6)
+        estampar(img, sello, VW / 2, 915, tl - 1.6)
         revelar(img, l_b, tl - 0.7, retardo=0.3)
         logo_v(img, y=1755, ancho=230, alfa=suave((tl - 1.8) / 0.5))
         return img
@@ -629,10 +631,97 @@ def reel_tapon():
     return [(4.6, e1), (5.6, e2), (3.4, e3), (6.4, e4)], [(3, 2.3)]
 
 
+# ------------------------------------------------------------ reel: La guerra de los mundos · serie «La primera línea» (1-1-2027)
+def reel_guerra():
+    R3 = RECURSOS / "3d"
+    rayo = preparar_arte(N / "la-guerra-de-los-mundos_lamina_rayo.jpg", 1300, 2300, caja=(60, 60, 1880, 2500), oscuridad=0.25)
+    marciano = preparar_arte(N / "la-guerra-de-los-mundos_lamina_marciano.jpg", 1300, 2300, oscuridad=0.35)
+    uno = preparar_arte(N / "la-guerra-de-los-mundos_lamina_uno_a_uno.jpg", 1300, 2300, oscuridad=0.45)
+    fondo = preparar_arte(N / "la-guerra-de-los-mundos_lamina_rayo.jpg", 1300, 2300, caja=(60, 60, 1880, 2500),
+                          oscuridad=0.74, desenfoque=16)
+    R = fuente("rotulo", 34); T2 = fuente("titulo", 76); T3 = fuente("titulo", 68); C = fuente("cursiva", 58)
+    cab = capa_lineas([("La primera línea", R, DORADO_CLARO, 0)], 300)
+    l1 = capa_lineas([("«Nadie habría creído,", T2, "oro", 100), ("en los últimos años", T3, "oro", 90),
+                      ("del siglo XIX,", T3, "oro", 90), ("que este mundo", T3, "oro", 90),
+                      ("estaba siendo observado…»", T3, "oro", 0)], 1130)
+    l2 = capa_lineas([("«…por inteligencias", T2, "oro", 100), ("superiores a la del hombre", T3, "oro", 120),
+                      ("y, sin embargo,", C, CREMA, 76), ("tan mortales como la suya.»", C, CREMA, 0)], 1180)
+    l3 = capa_lineas([("H. G. Wells, 1897.", T2, "oro", 120), ("Warwick Goble dibujó", C, CREMA, 76),
+                      ("a sus marcianos.", C, CREMA, 0)], 1230)
+
+    def e1(tl, seg):  # gancho: el rayo calórico, con la frase ya empezada en el fotograma 0
+        img = base_rgba(acabar(encuadre(rayo, tl / 5.4, 1.0, 1.14, (0.5, 0.4), (0.6, 0.35)), seg, int(seg * FPS)))
+        marco_v(img)
+        img.alpha_composite(cab[0])
+        revelar(img, l1, tl + 0.6, retardo=0.42)
+        return img
+
+    def e2(tl, seg):
+        img = base_rgba(acabar(encuadre(marciano, tl / 4.8, 1.05, 1.18, (0.5, 0.45), (0.6, 0.6)), seg, int(seg * FPS)))
+        marco_v(img)
+        revelar(img, l2, tl - 0.2, retardo=0.38)
+        return img
+
+    def e3(tl, seg):
+        img = base_rgba(acabar(encuadre(uno, tl / 3.6, 1.0, 1.08, (0.5, 0.3), (0.5, 0.35)), seg, int(seg * FPS)))
+        marco_v(img)
+        revelar(img, l3, tl - 0.1, retardo=0.38)
+        return img
+
+    e4 = cierre_gabinete(fondo, R3 / "la-guerra-de-los-mundos_frente.jpg", R3 / "la-guerra-de-los-mundos_lomo.jpg",
+                         "La guerra de los mundos", "Archivo Arcano VII  ·  Tapa dura ilustrada",
+                         "Lee el principio en elgabinetenegro.com")
+    return [(5.4, e1), (4.8, e2), (3.6, e3), (6.4, e4)], [(3, 2.3)]
+
+
+# ------------------------------------------------------------ reel: El fantasma de la Ópera · serie «Expediente real» (3-1-2027)
+def reel_fantasma():
+    R3 = RECURSOS / "3d"
+    ilu = N / "el-fantasma-de-la-opera_ilustracion.png"
+    barca = preparar_arte(ilu, 1300, 2300, caja=(130, 40, 890, 1385), oscuridad=0.05, color=True)
+    fuego = preparar_arte(N / "el-fantasma-de-la-opera_lamina_cabeza-de-fuego.jpg", 1300, 2300, oscuridad=0.25, color=True)
+    roja = preparar_arte(N / "el-fantasma-de-la-opera_lamina_muerte-roja.jpg", 1300, 2300, caja=(60, 60, 1640, 2855),
+                         oscuridad=0.42, color=True)
+    fondo = preparar_arte(ilu, 1300, 2300, caja=(130, 40, 890, 1385), oscuridad=0.6, desenfoque=16, color=True)
+    R = fuente("rotulo", 34); T2 = fuente("titulo", 76); C = fuente("cursiva", 58)
+    cab = capa_lineas([("Expediente real", R, DORADO_CLARO, 0)], 300)
+    l1 = capa_lineas([("Bajo la Ópera de París", T2, "oro", 102), ("hay agua de verdad.", T2, "oro", 0)], 1420)
+    l2 = capa_lineas([("Una enorme cisterna,", T2, "oro", 110), ("en el último sótano,", C, CREMA, 76),
+                      ("donde todavía entrenan", C, CREMA, 76), ("los bomberos.", C, CREMA, 0)], 1230)
+    l3 = capa_lineas([("Gaston Leroux", T2, "oro", 104), ("la convirtió en el lago", C, CREMA, 76),
+                      ("del fantasma.", C, CREMA, 0)], 1290)
+
+    def e1(tl, seg):  # gancho: la barca y el farol rojo
+        img = base_rgba(acabar(encuadre(barca, tl / 4.4, 1.0, 1.14, (0.5, 0.45), (0.5, 0.42)), seg, int(seg * FPS)))
+        marco_v(img)
+        img.alpha_composite(cab[0])
+        revelar(img, l1, tl + 0.8, retardo=0.35)
+        return img
+
+    def e2(tl, seg):
+        img = base_rgba(acabar(encuadre(fuego, tl / 5.0, 1.05, 1.18, (0.4, 0.3), (0.55, 0.35)), seg, int(seg * FPS)))
+        marco_v(img)
+        revelar(img, l2, tl - 0.2, retardo=0.38)
+        return img
+
+    def e3(tl, seg):
+        img = base_rgba(acabar(encuadre(roja, tl / 4.0, 1.0, 1.12, (0.45, 0.5), (0.4, 0.55)), seg, int(seg * FPS)))
+        marco_v(img)
+        revelar(img, l3, tl - 0.1, retardo=0.38)
+        return img
+
+    e4 = cierre_gabinete(fondo, R3 / "el-fantasma-de-la-opera_frente_hd.jpg", R3 / "el-fantasma-de-la-opera_lomo.jpg",
+                         "El fantasma de la Ópera", "Archivo Arcano VIII  ·  Tapa dura ilustrada",
+                         "Lee el principio en elgabinetenegro.com")
+    return [(4.4, e1), (5.0, e2), (4.0, e3), (6.4, e4)], [(3, 2.3)]
+
+
 REELS = {
-    "tapon": (reel_tapon, "publicaciones/2027-01-04_semana/2027-01-07_reel_tapon_v2.mp4", 17.2),
+    "guerra": (reel_guerra, "publicaciones/2026-12-28_semana/2027-01-01_reel_guerra_mundos.mp4", 17.6),
+    "fantasma": (reel_fantasma, "publicaciones/2026-12-28_semana/2027-01-03_reel_fantasma_opera.mp4", 17.2),
+    "tapon": (reel_tapon, "publicaciones/2027-01-04_semana/2027-01-07_reel_tapon_v3.mp4", 17.2),
     "amarillo": (reel_amarillo, "publicaciones/2026-12-28_semana/2026-12-28_reel_rey_amarillo.mp4", 16.8),
-    "puertas": (reel_puertas, "publicaciones/2026-12-28_semana/2026-12-30_reel_cual_abririas.mp4", 16.0),
+    "puertas": (reel_puertas, "publicaciones/2026-12-28_semana/2026-12-30_reel_cual_abririas_v2.mp4", 16.0),
     "licantropos": (reel_licantropos, "publicaciones/2026-12-07_semana/2026-12-11_reel_licantropos.mp4", 15.0),
     "lovecraft": (reel_lovecraft, "publicaciones/2026-12-14_semana/2026-12-14_reel_lovecraft.mp4", 16.5),
     "hoffmann": (reel_hoffmann, "publicaciones/2026-12-14_semana/2026-12-17_reel_hoffmann.mp4", 17.8),

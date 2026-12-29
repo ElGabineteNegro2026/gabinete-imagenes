@@ -7,7 +7,7 @@ Ficha 1678: https://elgabinetenegro.com/tienda/el-tapon-de-cristal/ · tapa blan
 Datos: folletín en *Le Journal*, del 25-9 al 9-11-1912 (Wikipedia en francés); el resto, de la ficha. No revelar dónde está la lista.
 
 ### Jueves 7, 19:00 · Reel «Tres ingredientes» · Buffer 6b33996520d34eac647f7155
-Vídeo: `2027-01-07_reel_tapon_v2.mp4` (29-12: el cierre invita a leer el principio en la web; sustituye a `2027-01-07_reel_tapon_CONSULTA.mp4`)
+Vídeo: `2027-01-07_reel_tapon_v3.mp4` (29-12: título dentro del recorte de la cuadrícula; antes, `2027-01-07_reel_tapon_v2.mp4`: 29-12: el cierre invita a leer el principio en la web; sustituye a `2027-01-07_reel_tapon_CONSULTA.mp4`)
 
 Texto:
 Un tapón de cristal. No vale nada. Ya ha costado una vida.

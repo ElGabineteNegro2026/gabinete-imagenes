@@ -49,6 +49,7 @@ Todos los reels tienen la misma estructura y la misma firma, para que se reconoz
 - [ ] ¿Las imágenes de fondo son láminas o grabados del libro, o de dominio público con su crédito?
 - [ ] ¿Los datos y las citas están verificados (y las citas salen de nuestra traducción)?
 - [ ] ¿Dura entre 15 y 20 s y el .mp4 pesa menos de 30 MB?
+- [ ] ¿La portada se ve entera en la cuadrícula del perfil? Recorta a 3:4: título, libro y llamada, entre y=240 e y=1680.
 - [ ] ¿He revisado los fotogramas (gancho, escena central, giro del libro, sello)?
 
 ## 6. El libro en 3D

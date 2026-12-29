@@ -46,6 +46,21 @@ def guerra():
                      "Warwick Goble dibujó los primeros trípodes. Al autor no le convencieron.", 63)
 
 
+def lupin():
+    """Los cuatro primeros dosieres de El Archivo Lupin, en orden de lectura."""
+    img = fondo_ilustrado(RECURSOS / "lupin2.jpg", tam=(BW, BH), caja=(20, 300, 605, 629), oscuridad=0.62, desenfoque=2, arriba=0.5, abajo=0.6)
+    halo(img, (1130, 470), 560, fuerza=0.2)
+    filete(img)
+    libros = [RECURSOS / "lupin1.jpg", RECURSOS / "lupin2.jpg", RECURSOS / "lupin3.jpg", N / "813_portada.jpg"]
+    for i in (3, 2, 1, 0):
+        portada(img, libros[i], (925 + 145 * i, 470), 520 - 28 * i)
+    rotulo(img, (110, 250), "Guía de lectura", 24, color=DORADO_CLARO, anchor="lm")
+    titulo_legible(img, (105, 350), "Arsène Lupin:", fuente("titulo", 80), anchor="lm")
+    titulo_legible(img, (105, 445), "por dónde empezar", fuente("titulo", 64), anchor="lm")
+    parrafo(img, 110, 525, "Los libros de Maurice Leblanc, uno a uno y en orden.", fuente("cursiva", 38), color=CREMA, ancho_max=480, anchor="la")
+    return acabado(img, semilla=64)
+
+
 if __name__ == "__main__":
     SALIDA.mkdir(parents=True, exist_ok=True)
     for n in sys.argv[1:] or ["huesped", "carmilla"]:

@@ -79,3 +79,10 @@ Hecho en cada ficha: producto externo, botón «Tapa blanda | precio», descripc
 | 1505 | Bajo la luz roja. Cuentos crueles | Cámara Sellada XVIII | 14,95 € | **publicada**: https://elgabinetenegro.com/tienda/bajo-la-luz-roja/ (tapa blanda B0HX49YKC9; botón eBook 4,99 € B0HX134B6F) | portada en mayor resolución (625×1000); confirmar que ya se puede comprar en Amazon |
 
 - Copia de lo enviado: `web/fichas/*_alta_2026-12-25.json`. Amazon pide captcha desde aquí: la disponibilidad no se pudo comprobar.
+
+## 29-12-2026: alta de El tapón de cristal (ASIN enviados por el responsable)
+| ID | Producto | Colección | Precio | Estado | Falta |
+|---|---|---|---|---|---|
+| 1678 | El tapón de cristal (El Archivo Lupin nº 5) | Archivo Lupin, Dossier V | 14,95 € | **publicada el 29-12** (tapa blanda B0HY44WH9L; botones eBook 3,99 € B0HY4FPF5M y Audio Libro 4,99 € B0HY3WSCZ3; precios comprobados en KDP el 29-12: 3,99 € y 4,99 $) | — |
+
+- Al publicar: poner en `GABINETE_FICHA_VERSION` el SHA con este catálogo, vaciar cachés y añadir el libro a la página de Archivo Lupin.

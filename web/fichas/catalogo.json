@@ -1977,5 +1977,44 @@
    ]
   ],
   "dentro": "Así se ven el texto y el apéndice en el libro impreso."
+ },
+ "1678": {
+  "titulo": "El tapón de cristal",
+  "autor": "Maurice Leblanc",
+  "subtitulo": "Una aventura de Arsène Lupin",
+  "volumen": "Dossier V",
+  "sinopsis": "",
+  "fragmento": {
+   "titulo": "I. Detenciones",
+   "texto": "<p>Las dos barcas se balanceaban en la sombra, amarradas al pequeño muelle que asomaba del jardín. A través de la espesa bruma se distinguían aquí y allá, en las orillas del lago, algunas ventanas iluminadas. Enfrente, el casino de Enghien chorreaba luz, aunque ya se estaba en los últimos días de septiembre. Unas cuantas estrellas asomaban entre las nubes. Una brisa ligera rizaba la superficie del agua.</p><p>Arsène Lupin salió del quiosco en que fumaba un cigarrillo y, inclinándose desde el extremo del muelle, llamó:</p><p>—¿Grognard? ¿Le Ballu?… ¿Estáis ahí?</p><p>De cada una de las barcas surgió un hombre, y uno de ellos respondió:</p><p>—Sí, jefe.</p><p>—Preparaos. Oigo el coche que vuelve con Gilbert y Vaucheray.</p>"
+  },
+  "datos": {
+   "Colección": "Archivo Lupin, Dossier V",
+   "Páginas": "268",
+   "Título original": "Le Bouchon de cristal (1912)",
+   "Traducción": "El Gabinete Negro",
+   "Incluye": "Prólogo y apéndice",
+   "ISBN": "9798158074868"
+  },
+  "libro": [
+   "el-tapon-de-cristal_libro-3d.webp",
+   800,
+   1123
+  ],
+  "laminas": [
+   [
+    "el-tapon-de-cristal_pagina-11.webp",
+    900,
+    1350,
+    "Primera página de la novela"
+   ],
+   [
+    "el-tapon-de-cristal_pagina-261.webp",
+    900,
+    1350,
+    "Comienzo del apéndice"
+   ]
+  ],
+  "dentro": "Así se ven el texto y el apéndice en el libro impreso."
  }
 }

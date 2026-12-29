@@ -83,7 +83,7 @@ Texto:
 
 Así empieza La guerra de los mundos. H. G. Wells la publicó por entregas en Pearson's Magazine en 1897, con las ilustraciones de Warwick Goble: las primeras imágenes de los trípodes marcianos. Más de cuarenta años antes de la emisión de radio de Orson Welles, estuvo el libro.
 
-Archivo Arcano, volumen VII: tapa dura, traducción nueva de El Gabinete Negro, texto íntegro y las dieciséis láminas de Goble. También en ebook y audiolibro. Ya disponible: enlace en la bio.
+Archivo Arcano, volumen VII: tapa dura, traducción nueva de El Gabinete Negro, texto íntegro y las dieciséis láminas de Goble. También en ebook y audiolibro. Ya disponible. Puedes leer el principio en elgabinetenegro.com, enlace en la bio.
 
 ¿La has leído, o solo conoces las películas?
 

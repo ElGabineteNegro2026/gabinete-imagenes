@@ -48,7 +48,7 @@ En julio de 1931, la revista Weird Tales rechazó una novela corta de H. P. Love
 
 Lovecraft se lo tomó tan mal que la dejó guardada durante años. En las montañas de la locura no se publicó hasta 1936, por entregas, en Astounding Stories, y con cortes que lo enfurecieron. Es la historia de una expedición a la Antártida que encuentra, detrás de una cordillera más alta de lo que debería, una ciudad que nadie humano construyó.
 
-Está en Límite Abisal. En la tienda, enlace en la bio.
+Está en Límite Abisal. Puedes leer el principio en elgabinetenegro.com, enlace en la bio.
 
 Elige: ¿el hielo de la Antártida o el fondo del mar?
 
@@ -67,7 +67,7 @@ Bajo la Ópera de París hay agua de verdad: una enorme cisterna, en el último 
 
 Gaston Leroux la convirtió en el lago de Erik. Publicó El fantasma de la Ópera por entregas en el diario Le Gaulois, entre septiembre de 1909 y enero de 1910, y se empeñó en contarla como si fuera una investigación: con testigos, papeles y un narrador convencido de que el fantasma existió.
 
-Archivo Arcano, volumen VIII: tapa dura, traducción nueva y las ilustraciones de André Castaigne. Ya disponible. En la tienda, enlace en la bio.
+Archivo Arcano, volumen VIII: tapa dura, traducción nueva y las ilustraciones de André Castaigne. Ya disponible. Puedes leer el principio en elgabinetenegro.com, enlace en la bio.
 
 ¿El libro o el musical?
 
@@ -83,7 +83,7 @@ Aquí no hay fantasmas. Hay maridos, médicos, vecinos. Y da más miedo.
 
 Maurice Level estudió medicina, se dedicó al periodismo y publicó sus cuentos crueles en los diarios de París. Muchos acabaron en el Grand-Guignol, el teatro del terror por excelencia. Lovecraft lo leyó y lo elogió.
 
-Bajo la luz roja. Cuentos crueles, en Cámara Sellada, volumen XVIII. Ya disponible. En la tienda, enlace en la bio.
+Bajo la luz roja. Cuentos crueles, en Cámara Sellada, volumen XVIII. Ya disponible. Puedes leer el principio en elgabinetenegro.com, enlace en la bio.
 
 ¿Qué te da más miedo: un fantasma o un vecino?
 

@@ -2016,5 +2016,43 @@
    ]
   ],
   "dentro": "Así se ven el texto y el apéndice en el libro impreso."
+ },
+ "1694": {
+  "titulo": "El libro de las brujas",
+  "autor": "Gógol, Hawthorne, Stevenson, Cervantes, Bécquer y otros",
+  "subtitulo": "De Zugarramurdi a Salem",
+  "volumen": "volumen IX",
+  "sinopsis": "",
+  "fragmento": {
+   "titulo": "El joven Goodman Brown, de Nathaniel Hawthorne",
+   "texto": "<p>El joven Goodman Brown salió a la calle, en la aldea de Salem, a la puesta del sol; pero, cruzado ya el umbral, volvió a meter la cabeza para cambiar un beso de despedida con su joven esposa. Y Faith, que así se llamaba ella, Fe, y con mucha razón, asomó a la calle la linda cabeza y dejó que el viento jugara con las cintas rosas de la cofia mientras llamaba a Goodman Brown.</p><p>—Corazón mío —susurró, bajito y con un punto de tristeza, cuando tuvo los labios junto a su oído—, te ruego que dejes el viaje para cuando salga el sol y duermas esta noche en tu cama. A una mujer sola la inquietan tales sueños y tales pensamientos que a veces tiene miedo de sí misma. Quédate conmigo esta noche, esposo querido, precisamente esta entre todas las del año.</p><p>—Mi amor y mi Faith —respondió el joven Goodman Brown—, precisamente esta, entre todas las noches del año, tengo que pasarla lejos de ti.</p>"
+  },
+  "datos": {
+   "Colección": "Archivo Arcano, volumen IX",
+   "Páginas": "246",
+   "Traducción": "El Gabinete Negro",
+   "Incluye": "Prólogo, notas y apéndice",
+   "ISBN": "9798158924729"
+  },
+  "libro": [
+   "el-libro-de-las-brujas_libro-3d.webp",
+   800,
+   1111
+  ],
+  "laminas": [
+   [
+    "el-libro-de-las-brujas_lamina-goya.webp",
+    900,
+    1291,
+    "«Aquellos polvos», Francisco de Goya, Caprichos, 23, 1799"
+   ],
+   [
+    "el-libro-de-las-brujas_lamina-pyle.webp",
+    900,
+    1340,
+    "«La niña de la puerta», Howard Pyle para Harper’s, 1892"
+   ]
+  ],
+  "dentro": "Diecinueve imágenes de época acompañan los textos: caprichos de Goya, grabados de Durero y Baldung, y las ilustraciones que Landseer y Howard Pyle hicieron para Burns y para Freeman."
  }
 }

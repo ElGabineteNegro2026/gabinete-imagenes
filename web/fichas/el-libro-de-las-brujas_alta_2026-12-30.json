@@ -1,0 +1,73 @@
+{
+ "producto": {
+  "name": "El libro de las brujas: De Zugarramurdi a Salem",
+  "slug": "el-libro-de-las-brujas",
+  "type": "external",
+  "status": "draft",
+  "regular_price": "24.95",
+  "external_url": "https://www.amazon.es/dp/B0HYCXZTTM",
+  "button_text": "Tapa dura | 24,95€",
+  "categories": [
+   {
+    "id": 24
+   }
+  ],
+  "images": [
+   {
+    "src": "https://raw.githubusercontent.com/ElGabineteNegro2026/gabinete-imagenes/0e944ef9030bbca6cd6355c2029571f546c3f075/recursos/3d/el-libro-de-las-brujas_frente.jpg",
+    "name": "el-libro-de-las-brujas_portada",
+    "alt": "Portada de El libro de las brujas, Archivo Arcano IX, tapa dura negra con marco de bronce: un macho cabrío sentado ante la luna llena, rodeado de figuras, con brujas volando."
+   }
+  ],
+  "short_description": "<p>Unos campesinos de Navarra confiesan ante la Inquisición sus noches en el prado del cabrón. Un estudiante glotón vela durante tres noches a la hija de un cosaco en una iglesia que nadie quiere pisar. Un joven puritano sale de casa al ponerse el sol, porque tiene una cita en el bosque. Y en una casa vacía de Salem, una niña espera en la puerta a que alguien vuelva.</p>\n<p><strong><em>El libro de las brujas</em></strong> reúne once textos, de 1611 a 1906: los que creyeron en las brujas, los que se rieron de ellas y los que tuvieron miedo de sus jueces. Tapa dura, con diecinueve imágenes de época, prólogo y apéndice.</p>",
+  "description": "<p><strong>Antes de la bruja está la vecina.</strong></p>\n<p>Unos campesinos de Navarra confiesan ante la Inquisición sus noches en el prado del cabrón. Un estudiante glotón vela durante tres noches a la hija de un cosaco en una iglesia que nadie quiere pisar. Un joven puritano sale de casa al ponerse el sol, porque tiene una cita en el bosque. Y en una casa vacía de Salem, una niña espera en la puerta a que alguien vuelva.</p>\n<p><strong><em>El libro de las brujas</em></strong> reúne once textos sobre brujería, del auto de fe de Zugarramurdi a los procesos de Salem: los que creyeron en las brujas, los que se rieron de ellas y los que tuvieron miedo de sus jueces.</p>\n<p><strong>Este volumen incluye:</strong></p>\n<ul>\n<li><em>Auto de fe de Logroño</em> (1610), íntegro, con las notas satíricas de Leandro Fernández de Moratín</li>\n<li>Miguel de Cervantes, «La Cañizares», de <em>El coloquio de los perros</em></li>\n<li>Cotton Mather, «El proceso de Bridget Bishop» (Salem, 1692)</li>\n<li>Robert Burns, «Tam o’ Shanter», en verso</li>\n<li>Prosper Mérimée, «Las brujas españolas»</li>\n<li>Nikolái Gógol, «El Viy»</li>\n<li>Nathaniel Hawthorne, «El joven Goodman Brown»</li>\n<li>Gustavo Adolfo Bécquer, «La tía Casca»</li>\n<li>Robert Louis Stevenson, «Janet la Torcida»</li>\n<li>Mary E. Wilkins Freeman, «La niña de la puerta»</li>\n<li>E. F. Benson, «La Noche de Gavon»</li>\n</ul>\n<p>Las traducciones del ruso, el inglés, el escocés y el francés son nuevas. Cada texto lleva delante unas líneas sobre su origen, y un apéndice reúne noticias de los procesos reales.</p>\n<p><strong>Ficha:</strong> Colección Archivo Arcano, vol. IX · 246 páginas · 15,24 × 22,86 cm · tapa dura, papel crema · 19 imágenes de época · ISBN 9798158924729 · Traducción: El Gabinete Negro.</p>",
+  "meta_data": [
+   {
+    "key": "_yoast_wpseo_metadesc",
+    "value": "Once textos sobre brujas, de Zugarramurdi a Salem: Gógol, Hawthorne, Cervantes, Bécquer y Stevenson. Tapa dura con láminas de Goya y Durero."
+   },
+   {
+    "key": "_yoast_wpseo_focuskw",
+    "value": "El libro de las brujas"
+   }
+  ]
+ },
+ "ficha": {
+  "titulo": "El libro de las brujas",
+  "autor": "Gógol, Hawthorne, Stevenson, Cervantes, Bécquer y otros",
+  "subtitulo": "De Zugarramurdi a Salem",
+  "volumen": "volumen IX",
+  "sinopsis": "",
+  "fragmento": {
+   "titulo": "El joven Goodman Brown, de Nathaniel Hawthorne",
+   "texto": "<p>El joven Goodman Brown salió a la calle, en la aldea de Salem, a la puesta del sol; pero, cruzado ya el umbral, volvió a meter la cabeza para cambiar un beso de despedida con su joven esposa. Y Faith, que así se llamaba ella, Fe, y con mucha razón, asomó a la calle la linda cabeza y dejó que el viento jugara con las cintas rosas de la cofia mientras llamaba a Goodman Brown.</p><p>—Corazón mío —susurró, bajito y con un punto de tristeza, cuando tuvo los labios junto a su oído—, te ruego que dejes el viaje para cuando salga el sol y duermas esta noche en tu cama. A una mujer sola la inquietan tales sueños y tales pensamientos que a veces tiene miedo de sí misma. Quédate conmigo esta noche, esposo querido, precisamente esta entre todas las del año.</p><p>—Mi amor y mi Faith —respondió el joven Goodman Brown—, precisamente esta, entre todas las noches del año, tengo que pasarla lejos de ti.</p>"
+  },
+  "datos": {
+   "Colección": "Archivo Arcano, volumen IX",
+   "Páginas": "246",
+   "Traducción": "El Gabinete Negro",
+   "Incluye": "Prólogo, notas y apéndice",
+   "ISBN": "9798158924729"
+  },
+  "libro": [
+   "el-libro-de-las-brujas_libro-3d.webp",
+   800,
+   1111
+  ],
+  "laminas": [
+   [
+    "el-libro-de-las-brujas_lamina-goya.webp",
+    900,
+    1291,
+    "«Aquellos polvos», Francisco de Goya, Caprichos, 23, 1799"
+   ],
+   [
+    "el-libro-de-las-brujas_lamina-pyle.webp",
+    900,
+    1340,
+    "«La niña de la puerta», Howard Pyle para Harper’s, 1892"
+   ]
+  ],
+  "dentro": "Diecinueve imágenes de época acompañan los textos: caprichos de Goya, grabados de Durero y Baldung, y las ilustraciones que Landseer y Howard Pyle hicieron para Burns y para Freeman."
+ }
+}

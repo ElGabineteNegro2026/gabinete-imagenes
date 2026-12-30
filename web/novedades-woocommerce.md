@@ -92,4 +92,4 @@ Hecho en cada ficha: producto externo, botón «Tapa blanda | precio», descripc
 |---|---|---|---|---|---|
 | 1694 | El libro de las brujas: De Zugarramurdi a Salem | Archivo Arcano IX | 24,95 € | **publicada el 30-12**: https://elgabinetenegro.com/tienda/el-libro-de-las-brujas/ (tapa dura B0HYCXZTTM) | comprobar el enlace de Amazon cuando acabe la revisión; botón de eBook (5,99 €) cuando exista |
 
-- La página de Archivo Arcano (1115) no lleva todavía *El fantasma de la Ópera* (VIII) ni *El libro de las brujas* (IX): pendiente de aprobación.
+- Página de Archivo Arcano (1115): añadidos el 30-12 *El fantasma de la Ópera* (VIII) y *El libro de las brujas* (IX), por encargo del responsable; «Siete expedientes» y «Siete piezas» pasan a «Nueve». El diseño anterior está en el meta `_gabinete_elementor_copia` de la página.

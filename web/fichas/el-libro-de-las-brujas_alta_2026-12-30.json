@@ -3,7 +3,7 @@
   "name": "El libro de las brujas: De Zugarramurdi a Salem",
   "slug": "el-libro-de-las-brujas",
   "type": "external",
-  "status": "draft",
+  "status": "publish",
   "regular_price": "24.95",
   "external_url": "https://www.amazon.es/dp/B0HYCXZTTM",
   "button_text": "Tapa dura | 24,95€",
@@ -30,7 +30,8 @@
     "key": "_yoast_wpseo_focuskw",
     "value": "El libro de las brujas"
    }
-  ]
+  ],
+  "id": 1694
  },
  "ficha": {
   "titulo": "El libro de las brujas",

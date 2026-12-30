@@ -86,3 +86,10 @@ Hecho en cada ficha: producto externo, botón «Tapa blanda | precio», descripc
 | 1678 | El tapón de cristal (El Archivo Lupin nº 5) | Archivo Lupin, Dossier V | 14,95 € | **publicada el 29-12** (tapa blanda B0HY44WH9L; botones eBook 3,99 € B0HY4FPF5M y Audio Libro 4,99 € B0HY3WSCZ3; precios comprobados en KDP el 29-12: 3,99 € y 4,99 $) | — |
 
 - Al publicar: poner en `GABINETE_FICHA_VERSION` el SHA con este catálogo, vaciar cachés y añadir el libro a la página de Archivo Lupin.
+
+## 30-12-2026: alta de El libro de las brujas (aprobada por el responsable)
+| ID | Producto | Colección | Precio | Estado | Falta |
+|---|---|---|---|---|---|
+| 1694 | El libro de las brujas: De Zugarramurdi a Salem | Archivo Arcano IX | 24,95 € | **publicada el 30-12**: https://elgabinetenegro.com/tienda/el-libro-de-las-brujas/ (tapa dura B0HYCXZTTM) | comprobar el enlace de Amazon cuando acabe la revisión; botón de eBook (5,99 €) cuando exista |
+
+- La página de Archivo Arcano (1115) no lleva todavía *El fantasma de la Ópera* (VIII) ni *El libro de las brujas* (IX): pendiente de aprobación.

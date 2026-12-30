@@ -1,0 +1,108 @@
+{
+    "id": 624,
+    "name": "Cómo escribir relatos de horror cósmico",
+    "slug": "como-escribir-relatos-de-horror-cosmico",
+    "parent": 0,
+    "type": "simple",
+    "variation": "",
+    "permalink": "https://elgabinetenegro.com/tienda/como-escribir-relatos-de-horror-cosmico/",
+    "sku": "",
+    "global_unique_id": "",
+    "short_description": "",
+    "description": "",
+    "on_sale": true,
+    "prices": {
+        "price": "2900",
+        "regular_price": "3900",
+        "sale_price": "2900",
+        "price_range": null,
+        "currency_code": "EUR",
+        "currency_symbol": "€",
+        "currency_minor_unit": 2,
+        "currency_decimal_separator": ".",
+        "currency_thousand_separator": ",",
+        "currency_prefix": "",
+        "currency_suffix": "€"
+    },
+    "price_html": "<del aria-hidden=\"true\"><span class=\"woocommerce-Price-amount amount\">39.00<span class=\"woocommerce-Price-currencySymbol\">&euro;</span></span></del> <span class=\"screen-reader-text\">El precio original era: 39.00&euro;.</span><ins aria-hidden=\"true\"><span class=\"woocommerce-Price-amount amount\">29.00<span class=\"woocommerce-Price-currencySymbol\">&euro;</span></span></ins><span class=\"screen-reader-text\">El precio actual es: 29.00&euro;.</span>",
+    "average_rating": "0",
+    "review_count": 0,
+    "images": [
+        {
+            "id": 409,
+            "src": "https://elgabinetenegro.com/wp-content/uploads/2026/04/ChatGPT-Image-22-abr-2026-17_17_39.png",
+            "thumbnail": "https://elgabinetenegro.com/wp-content/uploads/2026/04/ChatGPT-Image-22-abr-2026-17_17_39-150x100.png",
+            "srcset": "https://elgabinetenegro.com/wp-content/uploads/2026/04/ChatGPT-Image-22-abr-2026-17_17_39.png 1536w, https://elgabinetenegro.com/wp-content/uploads/2026/04/ChatGPT-Image-22-abr-2026-17_17_39-150x100.png 150w, https://elgabinetenegro.com/wp-content/uploads/2026/04/ChatGPT-Image-22-abr-2026-17_17_39-300x200.png 300w, https://elgabinetenegro.com/wp-content/uploads/2026/04/ChatGPT-Image-22-abr-2026-17_17_39-1024x683.png 1024w, https://elgabinetenegro.com/wp-content/uploads/2026/04/ChatGPT-Image-22-abr-2026-17_17_39-768x512.png 768w",
+            "sizes": "(max-width: 1536px) 100vw, 1536px",
+            "thumbnail_srcset": "https://elgabinetenegro.com/wp-content/uploads/2026/04/ChatGPT-Image-22-abr-2026-17_17_39-150x100.png 150w, https://elgabinetenegro.com/wp-content/uploads/2026/04/ChatGPT-Image-22-abr-2026-17_17_39-300x200.png 300w, https://elgabinetenegro.com/wp-content/uploads/2026/04/ChatGPT-Image-22-abr-2026-17_17_39-1024x683.png 1024w, https://elgabinetenegro.com/wp-content/uploads/2026/04/ChatGPT-Image-22-abr-2026-17_17_39-768x512.png 768w, https://elgabinetenegro.com/wp-content/uploads/2026/04/ChatGPT-Image-22-abr-2026-17_17_39.png 1536w",
+            "thumbnail_sizes": "(max-width: 150px) 100vw, 150px",
+            "name": "Cómo escribir relatos de horror cósmico",
+            "alt": "Portada del curso Cómo escribir relatos de horror cósmico (El Gabinete Negro)"
+        }
+    ],
+    "categories": [
+        {
+            "id": 27,
+            "name": "Cursos",
+            "slug": "cursos",
+            "link": "https://elgabinetenegro.com/categoria-producto/cursos/"
+        }
+    ],
+    "tags": [],
+    "brands": [],
+    "attributes": [],
+    "variations": [],
+    "grouped_products": [],
+    "has_options": false,
+    "is_purchasable": true,
+    "is_in_stock": true,
+    "is_on_backorder": false,
+    "low_stock_remaining": null,
+    "stock_availability": {
+        "text": "",
+        "class": "in-stock"
+    },
+    "sold_individually": false,
+    "weight": "",
+    "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+    },
+    "formatted_weight": "N/D",
+    "formatted_dimensions": "N/D",
+    "add_to_cart": {
+        "text": "Añadir al carrito",
+        "description": "Añadir al carrito: &ldquo;Cómo escribir relatos de horror cósmico&rdquo;",
+        "url": "https://elgabinetenegro.com/tienda/como-escribir-relatos-de-horror-cosmico/?add-to-cart=624",
+        "single_text": "Añadir al carrito",
+        "minimum": 1,
+        "maximum": 9999,
+        "multiple_of": 1
+    },
+    "is_password_protected": false,
+    "extensions": {},
+    "_links": {
+        "self": [
+            {
+                "href": "https://elgabinetenegro.com/wp-json/wc/store/v1/products/624",
+                "targetHints": {
+                    "allow": [
+                        "GET"
+                    ]
+                }
+            }
+        ],
+        "collection": [
+            {
+                "href": "https://elgabinetenegro.com/wp-json/wc/store/v1/products"
+            }
+        ],
+        "related": [
+            {
+                "embeddable": true,
+                "href": "https://elgabinetenegro.com/wp-json/wc/store/v1/products?related=624&per_page=10"
+            }
+        ]
+    }
+}

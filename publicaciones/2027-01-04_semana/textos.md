@@ -2,12 +2,12 @@
 
 | Día | Publicación | Estado |
 |---|---|---|
-| lun 4, 12:00 | Historia: Drácula para Reyes | HABITUAL (@@D) |
+| lun 4, 12:00 | Historia: Drácula para Reyes | **programada el 31-12** (Buffer 6b36987a2d966fc1e3528664) |
 | mar 5, 19:00 | Bajo la luz roja | programada el 25-12 |
-| mié 6, 19:00 | Hoy cumple años Sherlock Holmes | HABITUAL (@@H) |
+| mié 6, 19:00 | Hoy cumple años Sherlock Holmes | **programada el 31-12** (Buffer 6b36986e897ea29066330a1f) |
 | jue 7, 19:00 | Reel: El tapón de cristal | programada el 29-12 |
 | vie 8, 12:00 | Historia: El tapón de cristal | programada el 29-12 |
-| sáb 9, 19:00 | Reel: El libro de los objetos malditos | HABITUAL (@@O) |
+| sáb 9, 19:00 | Reel: El libro de los objetos malditos | **programada el 31-12** (Buffer 6b36987bbb0f54f22d019954) |
 | dom 10, 19:00 | El libro de las brujas | **CONSULTA**, sin programar |
 
 Martes 5: *Bajo la luz roja* (ya programada, ver `2026-12-28_semana/textos.md`).

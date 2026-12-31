@@ -77,7 +77,7 @@ def hist_momias():
 
 NOMBRES = {"montanas": "2027-01-02_montanas.jpg", "fantasma": "2027-01-03_fantasma_opera_CONSULTA.jpg",
            "luzroja": "2027-01-05_luz_roja_CONSULTA.jpg", "hist_licantropos": "2026-12-29_historia_licantropos.jpg",
-           "hist_momias": "2027-01-03_historia_momias.jpg"}
+           "hist_momias": "2027-01-03_historia_momias_v2.jpg"}
 
 if __name__ == "__main__":
     import sys

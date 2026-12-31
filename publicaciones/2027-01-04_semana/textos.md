@@ -8,7 +8,7 @@
 | jue 7, 19:00 | Reel: El tapón de cristal | programada el 29-12 |
 | vie 8, 12:00 | Historia: El tapón de cristal | programada el 29-12 |
 | sáb 9, 19:00 | Reel: El libro de los objetos malditos | **programada el 31-12** (Buffer 6b36987bbb0f54f22d019954) |
-| dom 10, 19:00 | El libro de las brujas | **CONSULTA**, sin programar |
+| dom 10, 19:00 | El libro de las brujas | **APROBADA el 31-12**, a la espera de hueco en Buffer (límite de 10) |
 
 Martes 5: *Bajo la luz roja* (ya programada, ver `2026-12-28_semana/textos.md`).
 
@@ -67,7 +67,7 @@ El duelo completo está en Arsène Lupin contra Herlock Sholmès, segundo dossie
 Alt: 6 de enero, Día de Reyes. Título: Hoy cumple años Sherlock Holmes. El libro Arsène Lupin contra Herlock Sholmès, de Maurice Leblanc, visto en tres dimensiones; en la portada, un hombre con capa y bastón sobre los tejados de París, de noche. Debajo: En 1906 se cruzó con Arsène Lupin. Conan Doyle protestó, y el detective tuvo que cambiar de nombre.
 
 ## Sábado 9 · Reel: El libro de los objetos malditos, serie «Tres ingredientes» · HABITUAL
-Vídeo: `2027-01-09_reel_objetos.mp4`. Imágenes: recortes de nuestra cubierta. Los tres relatos están en el índice del libro (fichas AA-002 y AA-014 y fragmento de la web).
+Vídeo: `2027-01-09_reel_objetos_v2.mp4` (31-12: portada nueva de título grande; sustituye a `2027-01-09_reel_objetos.mp4`). Imágenes: recortes de nuestra cubierta. Los tres relatos están en el índice del libro (fichas AA-002 y AA-014 y fragmento de la web).
 
 Texto:
 Tres objetos. No aceptes ninguno.
@@ -82,8 +82,8 @@ Si tuvieras que quedarte uno, ¿cuál: I, II o III? Y mándaselo a quien compra 
 
 #objetosmalditos #lapatademono #relatosdeterror #archivoarcano #hgwells
 
-## Domingo 10 · El libro de las brujas, ya disponible · CONSULTA (lanzamiento sin aprobar)
-Imagen: `2027-01-10_brujas_CONSULTA.jpg`. Antes de programar: visto bueno del responsable, comprobar que B0HYCXZTTM ya se puede comprar en Amazon y decidir si se espera a la portada nueva (aprobada el 31-12, pendiente de subir a KDP; si se usa, hay que rehacer la imagen). Ficha 1694. Datos: Wikipedia en español e inglés (Brujas de Zugarramurdi; Alonso de Salazar y Frías). Fondo: Goya, «Aquellos polvos», *Caprichos*, 23.
+## Domingo 10 · El libro de las brujas, ya disponible · APROBADA el 31-12 · FALTA PROGRAMAR
+Imagen: `2027-01-10_brujas.jpg`, con la portada nueva de título grande. Ficha 1694. Datos: Wikipedia en español e inglés (Brujas de Zugarramurdi; Alonso de Salazar y Frías). Fondo: Goya, «Aquellos polvos», *Caprichos*, 23.
 
 Texto:
 En 1610, Logroño quemó a las brujas de Zugarramurdi. Uno de los inquisidores que firmó la sentencia no se quedó tranquilo.
@@ -97,3 +97,9 @@ El libro de las brujas reúne once textos, de aquel auto de fe a los procesos de
 #zugarramurdi #brujas #salem #archivoarcano #librosdeterror
 
 Alt: Archivo Arcano, vol. IX, ya disponible. Título: El inquisidor que no creyó en las brujas. El libro de las brujas en tapa dura, visto en tres dimensiones, sobre un grabado de Goya con una mujer sentada con coroza ante el tribunal. Debajo: «No hubo brujas ni embrujados en el lugar hasta que se comenzó a tratar y escribir de ellos.»
+
+## Lunes 11, 19:00 · Podcast VII: ¿De verdad huyó un país entero? · APROBADA el 31-12 · FALTA PROGRAMAR
+Imagen, texto y alt en `publicaciones/2026-12-28_semana/textos.md` (era la del martes 29-12, que no llegó a salir): `2026-12-28_semana/2026-12-29_podcast_ep07.jpg`.
+
+## Portadas nuevas de Archivo Arcano (31-12, encargo del responsable)
+Rehechos y sustituidos en Buffer: reel de La guerra de los mundos (1-1, `_v2`), historia de Momias (3-1, `_v2`), reel de El fantasma de la Ópera (3-1, `_v3`; la tapa del vídeo en mano se cambió con `scripts/tapa_en_mano.py`) y reel de Objetos malditos (9-1, `_v2`).

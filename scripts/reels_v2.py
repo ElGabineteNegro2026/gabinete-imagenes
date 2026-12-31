@@ -704,7 +704,7 @@ def reel_fantasma():
     l3 = capa_lineas([("Gaston Leroux", T2, "oro", 104), ("la convirtió en el lago", C, CREMA, 76),
                       ("del fantasma.", C, CREMA, 0)], 1290)
 
-    mano = clip_en_mano(RECURSOS / "en-mano" / "el-fantasma-de-la-opera.mp4")
+    mano = clip_en_mano(RECURSOS / "en-mano" / "el-fantasma-de-la-opera_tg.mp4")
     l0 = capa_lineas([("«El fantasma de la Ópera", fuente("titulo", 70), "oro", 90), ("existió.»", fuente("titulo", 70), "oro", 0)], 235)
 
     def e0(tl, seg):  # gancho: el libro en la mano y la primera frase de la novela
@@ -733,7 +733,7 @@ def reel_fantasma():
         revelar(img, l3, tl - 0.1, retardo=0.38)
         return img
 
-    e4 = cierre_gabinete(fondo, R3 / "el-fantasma-de-la-opera_frente_hd.jpg", R3 / "el-fantasma-de-la-opera_lomo.jpg",
+    e4 = cierre_gabinete(fondo, R3 / "el-fantasma-de-la-opera_frente.jpg", R3 / "el-fantasma-de-la-opera_lomo.jpg",
                          "El fantasma de la Ópera", "Archivo Arcano VIII  ·  Tapa dura ilustrada",
                          "Lee el principio en elgabinetenegro.com")
     return [(4.0, e0), (3.8, e1), (4.6, e2), (3.8, e3), (6.4, e4)], [(4, 2.3)]
@@ -742,12 +742,13 @@ def reel_fantasma():
 # ------------------------------------------------------------ reel: El libro de los objetos malditos · serie «Tres ingredientes» (9-1-2027)
 def reel_objetos():
     R3 = RECURSOS / "3d"
-    tapa = R3 / "el-libro-de-los-objetos-malditos_frente.jpg"  # recortes de la ilustración de cubierta
-    todo = preparar_arte(tapa, 1300, 2300, caja=(480, 740, 1420, 2400), oscuridad=0.25, color=True)
-    pata = preparar_arte(tapa, 1300, 2300, caja=(640, 1420, 1220, 2446), oscuridad=0.12, color=True)
-    botella = preparar_arte(tapa, 1300, 2300, caja=(130, 1160, 600, 1992), oscuridad=0.12, color=True)
-    huevo = preparar_arte(tapa, 1300, 2300, caja=(1190, 1650, 1560, 2305), oscuridad=0.12, color=True)
-    fondo = preparar_arte(tapa, 1300, 2300, caja=(480, 740, 1420, 2400), oscuridad=0.6, desenfoque=16, color=True)
+    tapa = R3 / "el-libro-de-los-objetos-malditos_frente.jpg"
+    ilu = N / "el-libro-de-los-objetos-malditos_ilustracion.jpg"  # la ilustración de cubierta, sin rótulos
+    todo = preparar_arte(ilu, 1300, 2300, caja=(380, 40, 1320, 1700), oscuridad=0.25, color=True)
+    pata = preparar_arte(ilu, 1300, 2300, caja=(540, 720, 1120, 1746), oscuridad=0.12, color=True)
+    botella = preparar_arte(ilu, 1300, 2300, caja=(30, 460, 500, 1292), oscuridad=0.12, color=True)
+    huevo = preparar_arte(ilu, 1300, 2300, caja=(1090, 950, 1460, 1605), oscuridad=0.12, color=True)
+    fondo = preparar_arte(ilu, 1300, 2300, caja=(380, 40, 1320, 1700), oscuridad=0.6, desenfoque=16, color=True)
     R = fuente("rotulo", 34); T1 = fuente("titulo", 92); T2 = fuente("titulo", 78); C = fuente("cursiva", 58)
     l0 = capa_lineas([("Tres objetos.", T1, "oro", 116), ("No aceptes ninguno.", T1, "oro", 0)], 420)
 
@@ -780,9 +781,9 @@ def reel_objetos():
 
 
 REELS = {
-    "objetos": (reel_objetos, "publicaciones/2027-01-04_semana/2027-01-09_reel_objetos.mp4", 18.4),
-    "guerra": (reel_guerra, "publicaciones/2026-12-28_semana/2027-01-01_reel_guerra_mundos.mp4", 17.6),
-    "fantasma": (reel_fantasma, "publicaciones/2026-12-28_semana/2027-01-03_reel_fantasma_opera_v2.mp4", 19.6),
+    "objetos": (reel_objetos, "publicaciones/2027-01-04_semana/2027-01-09_reel_objetos_v2.mp4", 18.4),
+    "guerra": (reel_guerra, "publicaciones/2026-12-28_semana/2027-01-01_reel_guerra_mundos_v2.mp4", 17.6),
+    "fantasma": (reel_fantasma, "publicaciones/2026-12-28_semana/2027-01-03_reel_fantasma_opera_v3.mp4", 19.6),
     "tapon": (reel_tapon, "publicaciones/2027-01-04_semana/2027-01-07_reel_tapon_v3.mp4", 17.2),
     "amarillo": (reel_amarillo, "publicaciones/2026-12-28_semana/2026-12-28_reel_rey_amarillo.mp4", 16.8),
     "puertas": (reel_puertas, "publicaciones/2026-12-28_semana/2026-12-30_reel_cual_abririas_v2.mp4", 16.0),

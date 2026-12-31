@@ -61,7 +61,7 @@ def hist_dracula():
 
 
 NOMBRES = {"hist_dracula": "2027-01-04_historia_dracula.jpg", "holmes": "2027-01-06_cumple_holmes.jpg",
-           "brujas": "2027-01-10_brujas_CONSULTA.jpg"}
+           "brujas": "2027-01-10_brujas.jpg"}
 if __name__ == "__main__":
     import sys
     for q in sys.argv[1:] or NOMBRES:

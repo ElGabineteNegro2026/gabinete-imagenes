@@ -13,7 +13,7 @@
  */
 
 if ( ! defined( 'GABINETE_FICHA_VERSION' ) ) {
-	define( 'GABINETE_FICHA_VERSION', '4046fb1187abc98d7477c2475d0f05969d02cd19' ); // Commit de gabinete-imagenes con el catálogo y las imágenes.
+	define( 'GABINETE_FICHA_VERSION', '0f3206d8d868e6b83dcc98c363538caf46144f36' ); // Commit de gabinete-imagenes con el catálogo y las imágenes.
 }
 
 function gabinete_ficha_base() {

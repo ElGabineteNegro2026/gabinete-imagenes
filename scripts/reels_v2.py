@@ -739,7 +739,48 @@ def reel_fantasma():
     return [(4.0, e0), (3.8, e1), (4.6, e2), (3.8, e3), (6.4, e4)], [(4, 2.3)]
 
 
+# ------------------------------------------------------------ reel: El libro de los objetos malditos · serie «Tres ingredientes» (9-1-2027)
+def reel_objetos():
+    R3 = RECURSOS / "3d"
+    tapa = R3 / "el-libro-de-los-objetos-malditos_frente.jpg"  # recortes de la ilustración de cubierta
+    todo = preparar_arte(tapa, 1300, 2300, caja=(480, 740, 1420, 2400), oscuridad=0.25, color=True)
+    pata = preparar_arte(tapa, 1300, 2300, caja=(640, 1420, 1220, 2446), oscuridad=0.12, color=True)
+    botella = preparar_arte(tapa, 1300, 2300, caja=(130, 1160, 600, 1992), oscuridad=0.12, color=True)
+    huevo = preparar_arte(tapa, 1300, 2300, caja=(1190, 1650, 1560, 2305), oscuridad=0.12, color=True)
+    fondo = preparar_arte(tapa, 1300, 2300, caja=(480, 740, 1420, 2400), oscuridad=0.6, desenfoque=16, color=True)
+    R = fuente("rotulo", 34); T1 = fuente("titulo", 92); T2 = fuente("titulo", 78); C = fuente("cursiva", 58)
+    l0 = capa_lineas([("Tres objetos.", T1, "oro", 116), ("No aceptes ninguno.", T1, "oro", 0)], 420)
+
+    def texto(num, titulo, a, b, autor):
+        return capa_lineas([(num, fuente("titulo", 70), DORADO_CLARO, 100), (titulo, T2, "oro", 108), (a, C, CREMA, 76),
+                            (b, C, CREMA, 88), (autor, R, DORADO_CLARO, 0)], 1290)
+
+    ls = [texto("I", "La pata de mono", "Concede tres deseos.", "Y los cobra.", "W. W. Jacobs"),
+          texto("II", "La botella del diablo", "Hay que venderla siempre", "por menos de lo que costó.", "R. L. Stevenson"),
+          texto("III", "El huevo de cristal", "Dentro se ve otro mundo.", "Y algo que devuelve la mirada.", "H. G. Wells")]
+
+    def e0(tl, seg):
+        img = base_rgba(acabar(encuadre(todo, tl / 3.4, 1.0, 1.14, (0.5, 0.5), (0.5, 0.55)), seg, int(seg * FPS)))
+        marco_v(img)
+        revelar(img, l0, tl + 0.8, retardo=0.6)
+        return img
+
+    def objeto(arte, capas, z0, z1):
+        def e(tl, seg):
+            img = base_rgba(acabar(encuadre(arte, tl / 4.2, z0, z1, (0.5, 0.5), (0.5, 0.56)), seg, int(seg * FPS)))
+            marco_v(img)
+            revelar(img, capas, tl - 0.1, retardo=0.3)
+            return img
+        return e
+
+    e4 = cierre_gabinete(fondo, tapa, R3 / "el-libro-de-los-objetos-malditos_lomo.jpg", "El libro de los objetos malditos",
+                         "Archivo Arcano III  ·  Tapa dura ilustrada", "Lee el principio en elgabinetenegro.com")
+    return [(3.0, e0), (3.9, objeto(pata, ls[0], 1.0, 1.12)), (4.1, objeto(botella, ls[1], 1.12, 1.0)),
+            (4.1, objeto(huevo, ls[2], 1.0, 1.12)), (6.4, e4)], [(4, 2.3)]
+
+
 REELS = {
+    "objetos": (reel_objetos, "publicaciones/2027-01-04_semana/2027-01-09_reel_objetos.mp4", 18.4),
     "guerra": (reel_guerra, "publicaciones/2026-12-28_semana/2027-01-01_reel_guerra_mundos.mp4", 17.6),
     "fantasma": (reel_fantasma, "publicaciones/2026-12-28_semana/2027-01-03_reel_fantasma_opera_v2.mp4", 19.6),
     "tapon": (reel_tapon, "publicaciones/2027-01-04_semana/2027-01-07_reel_tapon_v3.mp4", 17.2),

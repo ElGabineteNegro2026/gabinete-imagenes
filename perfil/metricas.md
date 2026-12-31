@@ -169,3 +169,20 @@ Más interacciones: 7-12 (12), 15-12 (9), 28-12 (7), 22-12 (6) y carrusel «Lect
 
 Lectura: los reels ya son más de la mitad de lo visto y traen gente nueva. «Enlace en la bio» no lleva a la tienda.
 Propuesta para enero: 2 reels fijos por semana (lanzamientos, en reel), llevar siempre a la web y no a Amazon (decisión del responsable, 29-12), y metas de 200 cuentas por semana, 20 seguidores nuevos y 2 comentarios por semana.
+
+
+## Por publicación (datos a 31-12, Buffer; semana del 24 al 31-12)
+Agregado del canal (24-31 dic): 6 publicaciones, **159 de alcance** (meta de enero: 200; la semana anterior, 149), 197 vistas, 23 reacciones, **5 comentarios** (récord; meta de enero: 2), 3 guardados, 0 envíos. Media de visionado en reels: 4,3 s.
+
+| Fecha | Publicación | Formato | Vistas | Alcance | Reacciones | Notas |
+|---|---|---|---|---|---|---|
+| 24-12 | Nochebuena, Maese Pérez | imagen | 13 | 9 | 2 | |
+| 27-12 | Para leer en una sola noche | imagen | 26 | 14 | 7 | **5 comentarios**: la mejor fija |
+| 27-12 | Podcast VII | historia | 7 | 6 | 0 | |
+| 28-12 | El Rey de Amarillo, «Si te gustó…» | **reel** | **101** | **88** | **11** | 3 guardados; 4,4 s: la mejor |
+| 29-12 | Licántropos | historia | 6 | 5 | 1 | |
+| 30-12 | ¿Cuál abrirías? | **reel** | 44 | 37 | 2 | 4,3 s; solo 1 día de datos |
+
+Lectura: los dos reels suman 125 de 159 (79 %). La lista de cuatro libros breves trajo los 5 comentarios de la semana. El reel que parte de una serie conocida (True Detective) dobla de sobra al de catálogo.
+Cambios: (1) los reels, con un gancho que ya conozca quien no nos sigue (Holmes, la pata de mono), y el libro al final; (2) una publicación fija por semana con respuesta de una palabra.
+Sin dato: la publicación del podcast VII prevista para el 29-12 no figura entre las enviadas ni entre las programadas de Buffer.

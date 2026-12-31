@@ -93,3 +93,6 @@ Hecho en cada ficha: producto externo, botón «Tapa blanda | precio», descripc
 | 1694 | El libro de las brujas: De Zugarramurdi a Salem | Archivo Arcano IX | 24,95 € | **publicada el 30-12**: https://elgabinetenegro.com/tienda/el-libro-de-las-brujas/ (tapa dura B0HYCXZTTM) | comprobar el enlace de Amazon cuando acabe la revisión; botón de eBook (5,99 €) cuando exista |
 
 - Página de Archivo Arcano (1115): añadidos el 30-12 *El fantasma de la Ópera* (VIII) y *El libro de las brujas* (IX), por encargo del responsable; «Siete expedientes» y «Siete piezas» pasan a «Nueve». El diseño anterior está en el meta `_gabinete_elementor_copia` de la página.
+
+## 31-12-2026 · Archivo Arcano con título grande
+- Cubiertas nuevas en ficha (libro 3D), Librería, página 1115 e inicio (7): Brujas (1694, imagen 1703), Casas encantadas (572, 1705), Objetos malditos (1277, 1706), Licántropos (1349, 1711), Momias (1402, 1712), La guerra de los mundos (1435, 1713) y El fantasma (1503, 1714). Cultos prohibidos ya la tenía; Drácula conserva su diseño. Aprobadas por el responsable.

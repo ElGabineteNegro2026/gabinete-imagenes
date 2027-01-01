@@ -22,3 +22,6 @@ El fragmento de texto no debe desvelar la trama. Las láminas de los expedientes
 
 Si una imagen se queda sin copiar (WooCommerce → Estado → Acciones programadas → «gabinete_ficha_copiar», fallida), basta con repetir los
 pasos 3 y 4 con un commit más reciente: vuelve a lanzar la copia y se salta las que ya están.
+
+Al sustituir una imagen que ya se publicó (por ejemplo, el libro en 3D de una reedición), hay que darle un nombre nuevo: las copias se
+guardan por nombre de archivo y, con el mismo nombre, la web seguiría enseñando la anterior.

@@ -1371,20 +1371,21 @@
   "volumen": "volumen IV",
   "sinopsis": "En 1897, Bram Stoker publicó Drácula, pero la novela que llegó a las librerías no conserva todas las huellas de su escritura. Esta edición ofrece el texto íntegro y, a su lado, El huésped de Drácula, el desenlace suprimido y las notas preparatorias.",
   "fragmento": {
-   "titulo": "Capítulo 1. Del diario de Jonathan Harker",
-   "texto": "<p>Bistritz, 3 de mayo. Salí de Múnich a las 8:35 de la noche del primero de mayo, llegué a Viena a la mañana siguiente, temprano; debí haber llegado a las seis cuarenta y seis; el tren llevaba una hora de retraso. Budapest parece un lugar maravilloso, a juzgar por lo poco que pude ver de ella desde el tren y por la pequeña caminata que di por sus calles. Temí alejarme mucho de la estación, ya que, como habíamos llegado tarde, saldríamos lo más cerca posible de la hora fijada. La impresión que tuve fue que estábamos saliendo del oeste y entrando al este. Por el más occidental de los espléndidos puentes sobre el Danubio, que aquí es de gran anchura y profundidad, llegamos a los lugares en otro tiempo sujetos al dominio de los turcos.</p>"
+   "titulo": "Capítulo I. Del diario de Jonathan Harker",
+   "texto": "<p><em>3 de mayo. Bistritz.</em> Salí de Múnich a las 8:35 de la noche del 1 de mayo y llegué a Viena a primera hora de la mañana siguiente; debíamos haber llegado a las 6:46, pero el tren llevaba una hora de retraso. Budapest parece una ciudad maravillosa, a juzgar por lo que alcancé a ver desde el tren y por lo poco que pude caminar por sus calles. No me atreví a alejarme mucho de la estación, pues habíamos llegado tarde y saldríamos lo más cerca posible de la hora fijada. Tuve la impresión de que dejábamos Occidente y entrábamos en Oriente: el más occidental de los espléndidos puentes sobre el Danubio, que aquí tiene una anchura y una hondura majestuosas, nos llevó entre las tradiciones de la dominación turca.</p>"
   },
   "datos": {
    "Colección": "Archivo Arcano, volumen IV",
    "Páginas": "522",
    "Título original": "Dracula (1897)",
-   "Incluye": "Prólogo y apéndice",
-   "ISBN": "9798167979758"
+   "Incluye": "Prólogo, expediente documental, tres facsímiles y un esquema",
+   "ISBN": "9798167979758",
+   "Traducción": "Cotejada con los originales ingleses, revisada y corregida por El Gabinete Negro"
   },
   "libro": [
-   "dracula-los-manuscritos-perdidos_libro-3d.webp",
+   "dracula-los-manuscritos-perdidos_libro-3d-2027.webp",
    800,
-   1117
+   1051
   ],
   "laminas": [
    [
@@ -1400,7 +1401,7 @@
     "«Harker en los muros»"
    ]
   ],
-  "dentro": "Dieciséis láminas en blanco y negro acompañan la novela, los textos descartados y los documentos preparatorios."
+  "dentro": "Once láminas en blanco y negro acompañan la novela, los textos descartados y los documentos preparatorios, con tres notas manuscritas de Stoker en facsímil."
  },
  "1300": {
   "titulo": "Makt myrkranna",
